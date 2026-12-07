@@ -1333,8 +1333,8 @@ Automatisch bijgewerkt op {}.
 
 | repo | pathtofile | respecvariant | bron | ReSpec versie | script | organisatieconfiguratie | domeinpad |
 | ---- | ---------- | ------------- | ---- | ------------- | ------ | ----------------------- | --------- |
-"""
-                ).format(table_text(organisation))
+""".format(table_text(organisation)),
+                )
 
             organisation_configs = document.get("organisation_configs", [])
             config_scripts = "<br>".join(config.get("script", "") for config in organisation_configs)
