@@ -1315,15 +1315,11 @@ Automatisch bijgewerkt op {}.
         )
         for org, count in counts_by_org.most_common():
             f.write("| {} | {} |\n".format(table_text(org), count))
-
-organisation = ''
+        organisation = ''
 
         f.write(
             """
 ## organisatie respecvariants
-
-| organisatie | repo | path-to-file | respecvariant | bron | ReSpec versie | script | organisatieconfiguratie | domeinpad |
-| ----------- | ---- | ------------ | ------------- | ---- | ------------- | ------ | ----------------------- | --------- |
 """
         )
 
@@ -1332,6 +1328,7 @@ organisation = ''
                 organisation = document["organization"]
                 f.write(
                     """
+
 ### {}
 
 | repo | pathtofile | respecvariant | bron | ReSpec versie | script | organisatieconfiguratie | domeinpad |
