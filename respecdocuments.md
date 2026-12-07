@@ -37,8 +37,8 @@ Automatisch bijgewerkt op 2026-12-07.
 | Geonovum | 294 |
 | BROprogramma | 26 |
 
-| organisatie | repo | file | respecvariant | bron | onderliggende ReSpec versie | script | organisatieconfiguratie | domeinpad |
-| ----------- | ---- | ---- | ------------- | ---- | --------------------------- | ------ | ----------------------- | --------- |
+| organisatie | repo | path-to-file | respecvariant | bron | ReSpec versie | script | organisatieconfiguratie | domeinpad |
+| ----------- | ---- | ------------ | ------------- | ---- | ------------- | ------ | ----------------------- | --------- |
 | BROprogramma | BHR-AG | https://github.com/BROprogramma/BHR-AG | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
 | BROprogramma | BHR-G | https://github.com/BROprogramma/BHR-G | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/bro-config.js |  |
 | BROprogramma | BHR-GT | https://github.com/BROprogramma/BHR-GT | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/bro-config.js |  |
