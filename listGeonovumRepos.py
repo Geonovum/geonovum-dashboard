@@ -1324,7 +1324,7 @@ Automatisch bijgewerkt op {}.
         )
 
         for document in documents:
-            if organisation <> document["organization"]:
+            if organisation != document["organization"]:
                 organisation = document["organization"]
                 f.write(
                     """
