@@ -1125,6 +1125,7 @@ Repos die afgelopen jaar zijn bijgewerkt, maar nog beheerbestanden missen.
                 )
             )
 
+# ? waarom `tools.geostandaarden` ?
         f.write(
             """
 **ReSpec migratie-aandacht**
@@ -1315,20 +1316,35 @@ Automatisch bijgewerkt op {}.
         for org, count in counts_by_org.most_common():
             f.write("| {} | {} |\n".format(table_text(org), count))
 
+organisation = ''
+
         f.write(
             """
+## organisatie respecvariants
+
 | organisatie | repo | path-to-file | respecvariant | bron | ReSpec versie | script | organisatieconfiguratie | domeinpad |
 | ----------- | ---- | ------------ | ------------- | ---- | ------------- | ------ | ----------------------- | --------- |
 """
         )
 
         for document in documents:
+            if organisation <> document["organization"]:
+                organisation = document["organization"]
+                f.write(
+                    """
+### {}
+
+| repo | pathtofile | respecvariant | bron | ReSpec versie | script | organisatieconfiguratie | domeinpad |
+| ---- | ---------- | ------------- | ---- | ------------- | ------ | ----------------------- | --------- |
+"""
+                ).format(table_text(organisation))
+
             organisation_configs = document.get("organisation_configs", [])
             config_scripts = "<br>".join(config.get("script", "") for config in organisation_configs)
             domain_paths = "<br>".join(config.get("domain", "") for config in organisation_configs)
             f.write(
-                "| {} | {} | {} | {} | {} | {} | {} | {} | {} |\n".format(
-                    table_text(document["organization"]),
+                "| {} | {} | {} | {} | {} | {} | {} | {} |\n".format(
+                    # table_text(document["organization"]),
                     table_text(document["repository"]),
                     table_text(document["location"]),
                     table_text(respec_variant(document)),
