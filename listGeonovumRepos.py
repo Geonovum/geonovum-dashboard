@@ -1317,8 +1317,8 @@ Automatisch bijgewerkt op {}.
 
         f.write(
             """
-| organisatie | repo | file | respecvariant | bron | onderliggende ReSpec versie | script | organisatieconfiguratie | domeinpad |
-| ----------- | ---- | ---- | ------------- | ---- | --------------------------- | ------ | ----------------------- | --------- |
+| organisatie | repo | path-to-file | respecvariant | bron | ReSpec versie | script | organisatieconfiguratie | domeinpad |
+| ----------- | ---- | ------------ | ------------- | ---- | ------------- | ------ | ----------------------- | --------- |
 """
         )
 
