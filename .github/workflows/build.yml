@@ -6,6 +6,7 @@ env:
 jobs:
   build:
     name: Snapshot + Checks
+    # keep older ubuntu for now
     runs-on: ubuntu-22.04
     permissions:
       contents: write
@@ -114,47 +115,6 @@ jobs:
           disable_external: true
           check_external_hash: false
           enforce_https: false
-
-      - name: Check for alternateFormats via Node
-        id: config
-        run: |
-          # Maak config require-baar
-          cp ./js/config.js config.js
-          echo "module.exports = { respecConfig };" >> config.js
-
-          # Laat Node bepalen of er een PDF entry is (en exitcode gebruiken)
-          if node -e "const {respecConfig}=require('./config.js');
-            const ok = Array.isArray(respecConfig.alternateFormats)
-              && respecConfig.alternateFormats.some(f => f && f.label==='pdf' && f.uri);
-            if (!ok) process.exit(1);" ; then
-            echo "grep=true" >> $GITHUB_OUTPUT
-          else
-            echo "grep=false" >> $GITHUB_OUTPUT
-          fi
-
-      - name: Copy pdf.js if needed
-        if: ${{ steps.config.outputs.grep == 'true' }}
-        run: cp .github/workflows/pdf.js .
-
-      - name: Generate PDF(s)
-        if: ${{ steps.config.outputs.grep == 'true' }}
-        run: |
-          cp ./js/config.js config.js
-          echo "module.exports = { respecConfig };" >> config.js
-          echo "var window = {respecMermaid:{createFigures:null}};" | cat - config.js > temp && mv temp config.js
-          npm install puppeteer
-          python3 -m http.server 8081 >/dev/null 2>&1 &
-          # wacht tot de lokale server draait
-          for i in {1..30}; do
-            if curl -sf http://localhost:8081/snapshot.html > /dev/null; then
-              break
-            fi
-            sleep 1
-          done
-          curl -sf http://localhost:8081/snapshot.html > /dev/null || (echo "Local HTTP server on 8081 not reachable"; exit 1)
-          rm -f *.pdf
-          PDF_SNAPSHOT_URL=http://localhost:8081/snapshot.html node pdf.js
-          mv *.pdf static/
 
       - name: Serve snapshot over HTTP
         run: |

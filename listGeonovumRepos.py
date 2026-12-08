@@ -344,6 +344,8 @@ def extract_script_sources(html):
 def extract_respec_build_urls(html):
     build_urls = []
 
+    # exclude known scripts which are NOT ReSpec (only supporting)
+
     for candidate in extract_script_sources(html):
         lower_candidate = candidate.lower()
         script_name = urllib.parse.urlparse(lower_candidate).path.rsplit("/", 1)[-1]
@@ -358,7 +360,7 @@ def extract_respec_build_urls(html):
             continue
         if script_name == "fixup.js":
             continue
-        if lower_candidate.endswith(("easy-button.js", "leaflet.js", "rules.js")):
+        if lower_candidate.endswith(("easy-button.js", "leaflet.js", "rules.js", "modeldesk-respec.js", "modeldesk-respec.js?v=3")):
             continue
 
         build_urls.append(candidate)
@@ -1331,9 +1333,9 @@ Automatisch bijgewerkt op {}.
 
 ### {}
 
-| repo | pathtofile | respecvariant | bron | ReSpec versie | script | organisatieconfiguratie | domeinpad |
-| ---- | ---------- | ------------- | ---- | ------------- | ------ | ----------------------- | --------- |
-""".format(table_text(organisation)),
+| repo | path_to_file | ReSpec_variant | bron | ReSpec versie | ReSpec_script_url | organisatieconfig | domeinpad |
+| ---- | ------------ | -------------- | ---- | ------------- | ----------------- | ----------------- | --------- |
+""".format(table_text(organisation))
                 )
 
             organisation_configs = document.get("organisation_configs", [])
