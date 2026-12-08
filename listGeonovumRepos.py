@@ -908,7 +908,7 @@ def write_pages_urls(repos):
             f.write("{}\n".format(url))
 
 
-def repo_link(repo, location):
+def repo_loc_link(repo, location):
     return "[{}]({})".format(repo, location)
 
 
@@ -1346,7 +1346,7 @@ Automatisch bijgewerkt op {}.
             domain_paths = "<br>".join(config.get("domain", "") for config in organisation_configs)
             f.write(
                 "| {} | {} | {} | {} | {} | {} | {} |\n".format(
-                    table_text(repo_link(document["repository"], document["location"])),
+                    table_text(repo_loc_link(document["repository"], document["location"])),
                     table_text(respec_variant(document)),
                     table_text(document.get("source", "")),
                     table_text(document.get("respec_version", "")),
