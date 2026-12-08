@@ -1,17 +1,13 @@
 # Welke versie van respec zit in welk repo
 
-Automatisch bijgewerkt op 2026-12-07.
+Automatisch bijgewerkt op 2026-12-08.
 
 | respec variant | aantal | bron | onderliggende ReSpec versie | script |
 | -------------- | ------ | ---- | --------------------------- | ------ |
 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | 158 | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js |
 | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | 142 | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |
-| js/modeldesk-respec.js?v=3 @ lokaal | 12 | lokaal |  | js/modeldesk-respec.js?v=3 |
-| https://cdn.jsdelivr.net/npm/@modeldesk/respec@0.1.0/dist/modeldesk-respec.js @ cdn.jsdelivr.net | 2 | cdn.jsdelivr.net |  | https://cdn.jsdelivr.net/npm/@modeldesk/respec@0.1.0/dist/modeldesk-respec.js |
 | https://www.w3.org/Tools/respec/respec-w3c @ www.w3.org (37.8.0) | 2 | www.w3.org | 37.8.0 | https://www.w3.org/Tools/respec/respec-w3c |
 | respec-nlgov @ logius-standaarden.github.io (37.2.0) | 2 | logius-standaarden.github.io | 37.2.0 | https://logius-standaarden.github.io/publicatie/respec/builds/respec-nlgov.js |
-| https://cdn.jsdelivr.net/npm/@modeldesk/respec@0.4.0/dist/modeldesk-respec.js @ cdn.jsdelivr.net | 1 | cdn.jsdelivr.net |  | https://cdn.jsdelivr.net/npm/@modeldesk/respec@0.4.0/dist/modeldesk-respec.js |
-| js/modeldesk-respec.js @ lokaal | 1 | lokaal |  | js/modeldesk-respec.js |
 
 ## Organisatieconfiguraties
 
@@ -34,7 +30,7 @@ Automatisch bijgewerkt op 2026-12-07.
 
 | organisatie | aantal documenten |
 | ----------- | ----------------- |
-| Geonovum | 294 |
+| Geonovum | 278 |
 | BROprogramma | 26 |
 
 ## organisatie respecvariants
@@ -42,8 +38,8 @@ Automatisch bijgewerkt op 2026-12-07.
 
 ### BROprogramma
 
-| repo | pathtofile | respecvariant | bron | ReSpec versie | script | organisatieconfiguratie | domeinpad |
-| ---- | ---------- | ------------- | ---- | ------------- | ------ | ----------------------- | --------- |
+| repo | path_to_file | ReSpec_variant | bron | ReSpec versie | ReSpec_script_url | organisatieconfig | domeinpad |
+| ---- | ------------ | -------------- | ---- | ------------- | ----------------- | ----------------- | --------- |
 | BHR-AG | https://github.com/BROprogramma/BHR-AG | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
 | BHR-G | https://github.com/BROprogramma/BHR-G | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/bro-config.js |  |
 | BHR-GT | https://github.com/BROprogramma/BHR-GT | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/bro-config.js |  |
@@ -74,32 +70,19 @@ Automatisch bijgewerkt op 2026-12-07.
 
 ### Geonovum
 
-| repo | pathtofile | respecvariant | bron | ReSpec versie | script | organisatieconfiguratie | domeinpad |
-| ---- | ---------- | ------------- | ---- | ------------- | ------ | ----------------------- | --------- |
+| repo | path_to_file | ReSpec_variant | bron | ReSpec versie | ReSpec_script_url | organisatieconfig | domeinpad |
+| ---- | ------------ | -------------- | ---- | ------------- | ----------------- | ----------------- | --------- |
 | 3d-standaard-onderzoek | https://github.com/Geonovum/3d-standaard-onderzoek | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | 3d-standaard-rapport | https://github.com/Geonovum/3d-standaard-rapport | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | 3d-tiling | https://github.com/Geonovum/3d-tiling | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
-| bestuurlijke-gebieden-cm | https://github.com/Geonovum/bestuurlijke-gebieden-cm | https://cdn.jsdelivr.net/npm/@modeldesk/respec@0.1.0/dist/modeldesk-respec.js @ cdn.jsdelivr.net | cdn.jsdelivr.net |  | https://cdn.jsdelivr.net/npm/@modeldesk/respec@0.1.0/dist/modeldesk-respec.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | bestuurlijke-gebieden-cm | https://github.com/Geonovum/bestuurlijke-gebieden-cm | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
-| bestuurlijke-gebieden-lm | https://github.com/Geonovum/bestuurlijke-gebieden-lm | https://cdn.jsdelivr.net/npm/@modeldesk/respec@0.1.0/dist/modeldesk-respec.js @ cdn.jsdelivr.net | cdn.jsdelivr.net |  | https://cdn.jsdelivr.net/npm/@modeldesk/respec@0.1.0/dist/modeldesk-respec.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | bestuurlijke-gebieden-lm | https://github.com/Geonovum/bestuurlijke-gebieden-lm | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | bgtwerkafspraakoverbouwenonderbouw | https://github.com/Geonovum/bgtwerkafspraakoverbouwenonderbouw | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | checks-and-deploy | https://github.com/Geonovum/checks-and-deploy | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/publication/domain/wp/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/wp/ |
-| CIM-Funderingen | https://github.com/Geonovum/CIM-Funderingen | https://cdn.jsdelivr.net/npm/@modeldesk/respec@0.4.0/dist/modeldesk-respec.js @ cdn.jsdelivr.net | cdn.jsdelivr.net |  | https://cdn.jsdelivr.net/npm/@modeldesk/respec@0.4.0/dist/modeldesk-respec.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | CIM-Funderingen | https://github.com/Geonovum/CIM-Funderingen | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | dcat-ap-nl-wijzigingsprotocol | https://github.com/Geonovum/dcat-ap-nl-wijzigingsprotocol | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | DCAT-AP-NL30 | https://github.com/Geonovum/DCAT-AP-NL30 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
-| docs.geostandaarden.nl | https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/bg/def-im-cim-bg-20260324 | js/modeldesk-respec.js?v=3 @ lokaal | lokaal |  | js/modeldesk-respec.js?v=3 |  |  |
-| docs.geostandaarden.nl | https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/bg/def-im-lgm-bg-20260326 | js/modeldesk-respec.js?v=3 @ lokaal | lokaal |  | js/modeldesk-respec.js?v=3 |  |  |
-| docs.geostandaarden.nl | https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/bg/vv-im-cim-bg-20260204 | js/modeldesk-respec.js?v=3 @ lokaal | lokaal |  | js/modeldesk-respec.js?v=3 |  |  |
-| docs.geostandaarden.nl | https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/disgeo/cv-im-imsor-20251017 | js/modeldesk-respec.js?v=3 @ lokaal | lokaal |  | js/modeldesk-respec.js?v=3 |  |  |
 | docs.geostandaarden.nl | https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/eu/VerkenningDataspaces | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| docs.geostandaarden.nl | https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ibro/cv-im-ibro-cm-20250519 | js/modeldesk-respec.js @ lokaal | lokaal |  | js/modeldesk-respec.js |  |  |
-| docs.geostandaarden.nl | https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ibro/def-im-ibro-cm-20250929 | js/modeldesk-respec.js?v=3 @ lokaal | lokaal |  | js/modeldesk-respec.js?v=3 |  |  |
-| docs.geostandaarden.nl | https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ibro/def-im-ibro-lm-20260211 | js/modeldesk-respec.js?v=3 @ lokaal | lokaal |  | js/modeldesk-respec.js?v=3 |  |  |
-| docs.geostandaarden.nl | https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ibro/vv-im-ibro-cm-20250630 | js/modeldesk-respec.js?v=3 @ lokaal | lokaal |  | js/modeldesk-respec.js?v=3 |  |  |
-| docs.geostandaarden.nl | https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ibro/vv-im-ibro-lm-20251002 | js/modeldesk-respec.js?v=3 @ lokaal | lokaal |  | js/modeldesk-respec.js?v=3 |  |  |
-| docs.geostandaarden.nl | https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ibro/vv-im-ibro-lm-20251105 | js/modeldesk-respec.js?v=3 @ lokaal | lokaal |  | js/modeldesk-respec.js?v=3 |  |  |
 | docs.geostandaarden.nl | https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/imev/cv-bd-IMEV-wijzigingsprotocol-20221212 | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
 | docs.geostandaarden.nl | https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/imev/def-bd-IMEV-wijzigingsprotocol-20230208 | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
 | docs.geostandaarden.nl | https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/imev/vv-bd-IMEV-wijzigingsprotocol-20230208 | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
@@ -203,9 +186,7 @@ Automatisch bijgewerkt op 2026-12-07.
 | hr-3d-standaarden | https://github.com/Geonovum/hr-3d-standaarden | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | HR-CRS-Gebruik | https://github.com/Geonovum/HR-CRS-Gebruik | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | hvd | https://github.com/Geonovum/hvd | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
-| ibro-cm | https://github.com/Geonovum/ibro-cm | js/modeldesk-respec.js?v=3 @ lokaal | lokaal |  | js/modeldesk-respec.js?v=3 | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | ibro-cm | https://github.com/Geonovum/ibro-cm | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
-| ibro-lm | https://github.com/Geonovum/ibro-lm | js/modeldesk-respec.js?v=3 @ lokaal | lokaal |  | js/modeldesk-respec.js?v=3 | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | ibro-lm | https://github.com/Geonovum/ibro-lm | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | ibro-scope | https://github.com/Geonovum/ibro-scope | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | imbag | https://github.com/Geonovum/imbag | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
@@ -289,7 +270,6 @@ Automatisch bijgewerkt op 2026-12-07.
 | mim-metamodel | https://github.com/Geonovum/mim-metamodel | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | mim-metamodel | https://github.com/Geonovum/mim-metamodel/tree/main/modellen/dienstbetrekking | https://www.w3.org/Tools/respec/respec-w3c @ www.w3.org (37.8.0) | www.w3.org | 37.8.0 | https://www.w3.org/Tools/respec/respec-w3c |  |  |
 | mim-metamodel | https://github.com/Geonovum/mim-metamodel/tree/main/modellen/fietsenwinkel | https://www.w3.org/Tools/respec/respec-w3c @ www.w3.org (37.8.0) | www.w3.org | 37.8.0 | https://www.w3.org/Tools/respec/respec-w3c |  |  |
-| mim-metamodel | https://github.com/Geonovum/mim-metamodel/tree/main/werkomgeving/voorbeeldmodel/doc | js/modeldesk-respec.js?v=3 @ lokaal | lokaal |  | js/modeldesk-respec.js?v=3 | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | mim-metamodel | https://github.com/Geonovum/mim-metamodel/tree/main/werkomgeving/voorbeeldmodel/doc | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | mim-ontouml | https://github.com/Geonovum/mim-ontouml | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | mim-uml | https://github.com/Geonovum/mim-uml | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
