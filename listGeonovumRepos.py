@@ -908,6 +908,10 @@ def write_pages_urls(repos):
             f.write("{}\n".format(url))
 
 
+def repo_link(repo, location):
+    return "[{}]({})".format(repo, location)
+
+
 def repo_open_work(metadata):
     issues = (metadata.get("issues") or {}).get("totalCount", 0)
     pull_requests = (metadata.get("pullRequests") or {}).get("totalCount", 0)
@@ -1330,11 +1334,10 @@ Automatisch bijgewerkt op {}.
                 organisation = document["organization"]
                 f.write(
                     """
-
 ### {}
 
-| repo | path_to_file | ReSpec_variant | bron | ReSpec versie | ReSpec_script_url | organisatieconfig | domeinpad |
-| ---- | ------------ | -------------- | ---- | ------------- | ----------------- | ----------------- | --------- |
+| repository_as_link | ReSpec_variant | bron | ReSpec versie | ReSpec_script_url | organisatieconfig | domeinpad |
+| ---------- | -------------- | ---- | ------------- | ----------------- | ----------------- | --------- |
 """.format(table_text(organisation))
                 )
 
@@ -1342,10 +1345,8 @@ Automatisch bijgewerkt op {}.
             config_scripts = "<br>".join(config.get("script", "") for config in organisation_configs)
             domain_paths = "<br>".join(config.get("domain", "") for config in organisation_configs)
             f.write(
-                "| {} | {} | {} | {} | {} | {} | {} | {} |\n".format(
-                    # table_text(document["organization"]),
-                    table_text(document["repository"]),
-                    table_text(document["location"]),
+                "| {} | {} | {} | {} | {} | {} | {} |\n".format(
+                    table_text(repo_link(document["repository"], document["location"])),
                     table_text(respec_variant(document)),
                     table_text(document.get("source", "")),
                     table_text(document.get("respec_version", "")),
