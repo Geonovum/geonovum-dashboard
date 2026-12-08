@@ -61,7 +61,6 @@ https://geonovum.github.io/NLDT-Architectuur/
 https://geonovum.github.io/NLDT-Wijzigingsprotocol/
 https://geonovum.github.io/ROST/
 https://geonovum.github.io/ReSpec-debug/
-https://geonovum.github.io/ReSpec-oefen/
 https://geonovum.github.io/SAMPLE/
 https://geonovum.github.io/SEO-test-snapshot/
 https://geonovum.github.io/SEO-test/
@@ -153,6 +152,7 @@ https://geonovum.github.io/ogc-api-workshops/
 https://geonovum.github.io/ogc-checker/
 https://geonovum.github.io/ow-IMOW/
 https://geonovum.github.io/praktijkrichtlijn-vector-tiling/
+https://geonovum.github.io/presentatie_template/
 https://geonovum.github.io/raamwerk-geostandaarden/
 https://geonovum.github.io/ro-handreiiking/
 https://geonovum.github.io/rwgs-wijzigingsprotocol/

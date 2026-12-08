@@ -4,11 +4,11 @@ Automatisch bijgewerkt op 2026-12-08.
 
 <div class="dashboard-kpis">
 <div><strong>206</strong><span>repos</span></div>
-<div><strong>304</strong><span>ReSpec documenten</span></div>
-<div><strong>1345</strong><span>open issues</span></div>
+<div><strong>303</strong><span>ReSpec documenten</span></div>
+<div><strong>1310</strong><span>open issues</span></div>
 <div><strong>128</strong><span>open PR's</span></div>
 <div><strong>172 / 206 (83%)</strong><span>Pages repos</span></div>
-<div><strong>140 / 206 (68%)</strong><span>met workflow</span></div>
+<div><strong>139 / 206 (67%)</strong><span>met workflow</span></div>
 </div>
 
 | Organisatie | repos |
@@ -62,11 +62,11 @@ Automatisch bijgewerkt op 2026-12-08.
 
 | Indicator | aantal | aandeel |
 | --------- | ------ | ------- |
-| Repos stiler dan 1 jaar | 63 | 31% |
+| Repos stiler dan 1 jaar | 62 | 30% |
 | Repos stiler dan 2 jaar | 16 | 8% |
-| Niet-ReSpec repos zonder SECURITY.md | 46 | 98% |
-| Niet-ReSpec repos zonder publiccode.yml | 43 | 91% |
-| ReSpec documenten met migratie-aandacht | 162 | 53% |
+| Niet-ReSpec repos zonder SECURITY.md | 47 | 98% |
+| Niet-ReSpec repos zonder publiccode.yml | 44 | 92% |
+| ReSpec documenten met migratie-aandacht | 161 | 53% |
 
 ## Actielijsten
 
@@ -95,18 +95,18 @@ Repos die afgelopen jaar zijn bijgewerkt, maar nog beheerbestanden missen.
 
 | Organisatie | repo | laatste wijziging | contact | beheerbestanden |
 | ----------- | ---- | ----------------- | ------- | --------------- |
-| Geonovum | [IoT-Workshop](https://github.com/Geonovum/IoT-Workshop) | 2026-12-04 | [lathoub](https://github.com/lathoub) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
-| Geonovum | [imro-dev](https://github.com/Geonovum/imro-dev) | 2026-12-07 | [wilkoquak](https://github.com/wilkoquak) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
+| Geonovum | [IoT-Workshop](https://github.com/Geonovum/IoT-Workshop) | 2026-12-08 | [lathoub](https://github.com/lathoub) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
+| Geonovum | [imro-dev](https://github.com/Geonovum/imro-dev) | 2026-12-08 | [wilkoquak](https://github.com/wilkoquak) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [TPOD](https://github.com/Geonovum/TPOD) | 2026-11-13 | [RubenvanHarn](https://github.com/RubenvanHarn) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | BROprogramma | [generiek](https://github.com/BROprogramma/generiek) | 2026-11-09 | [theunissenr](https://github.com/theunissenr) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [imev](https://github.com/Geonovum/imev) | 2026-12-08 | [PalmJanssen](https://github.com/PalmJanssen) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
+| Geonovum | [presentatie_template](https://github.com/Geonovum/presentatie_template) | 2026-12-08 | [zoot-inge](https://github.com/zoot-inge) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [imkl](https://github.com/Geonovum/imkl) | 2026-11-20 | [PalmJanssen](https://github.com/PalmJanssen) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [zon-kaderstelling](https://github.com/Geonovum/zon-kaderstelling) | 2026-11-17 | [RubenvanHarn](https://github.com/RubenvanHarn) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [TPOD-waardelijsten](https://github.com/Geonovum/TPOD-waardelijsten) | 2026-11-13 | [RubenvanHarn](https://github.com/RubenvanHarn) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [ogc-api-workshops](https://github.com/Geonovum/ogc-api-workshops) | 2026-11-12 | [RolfJonker](https://github.com/RolfJonker) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [nLDT-Cook](https://github.com/Geonovum/nLDT-Cook) | 2026-10-02 | [lathoub](https://github.com/lathoub) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [nLDT-CookBook](https://github.com/Geonovum/nLDT-CookBook) | 2026-10-01 | [lathoub](https://github.com/lathoub) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
-| Geonovum | [ogc-api-kennissessie](https://github.com/Geonovum/ogc-api-kennissessie) | 2026-09-19 | [lathoub](https://github.com/lathoub) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 
 **ReSpec migratie-aandacht**
 
