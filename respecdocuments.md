@@ -1,6 +1,6 @@
 # Welke versie van respec zit in welk repo
 
-Automatisch bijgewerkt op 2026-12-08.
+Automatisch bijgewerkt op 2026-12-09.
 
 | respec variant | aantal | bron | onderliggende ReSpec versie | script |
 | -------------- | ------ | ---- | --------------------------- | ------ |
@@ -13,7 +13,7 @@ Automatisch bijgewerkt op 2026-12-08.
 
 | organisatieconfiguratie | domeinpad | documenten |
 | ----------------------- | --------- | ---------- |
-| https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  | 113 |
+| https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  | 114 |
 | https://tools.geostandaarden.nl/respec/config/bro-config.js |  | 16 |
 | js/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/ro/ | 12 |
 | ../../media/respec/organisation-config.js |  | 4 |
@@ -22,7 +22,6 @@ Automatisch bijgewerkt op 2026-12-08.
 | https://tools.geostandaarden.nl/publication/domain/ro/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/ro/ | 2 |
 | js/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/geen/ | 2 |
 | ./respec/js/organisatie-config.js |  | 1 |
-| https://tools.geostandaarden.nl/publication/domain/geen/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/geen/ | 1 |
 | https://tools.geostandaarden.nl/publication/domain/wp/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/wp/ | 1 |
 | js/geonovum-config.js |  | 1 |
 | js/organisation-config.js |  | 1 |
@@ -156,7 +155,7 @@ Automatisch bijgewerkt op 2026-12-08.
 | [eu](https://github.com/Geonovum/eu) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [eu-DataspaceProtocolconnectorexperiment](https://github.com/Geonovum/eu-DataspaceProtocolconnectorexperiment) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | js/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/eu/ |
 | [eu_regelingen_datastrategie](https://github.com/Geonovum/eu_regelingen_datastrategie) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [geen-hrldto](https://github.com/Geonovum/geen-hrldto) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/publication/domain/geen/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/geen/ |
+| [geen-hrldto](https://github.com/Geonovum/geen-hrldto) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [Geo-standaarden-beheerplan](https://github.com/Geonovum/Geo-standaarden-beheerplan) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [Geo-standaarden-wijzigingsprotocol](https://github.com/Geonovum/Geo-standaarden-wijzigingsprotocol) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [geobag-berichtenverkeer](https://github.com/Geonovum/geobag-berichtenverkeer) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
