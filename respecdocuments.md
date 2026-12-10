@@ -1,12 +1,12 @@
 # Welke versie van respec zit in welk repo
 
-Automatisch bijgewerkt op 2026-12-09.
+Automatisch bijgewerkt op 2026-12-10.
 
 | respec variant | aantal | bron | onderliggende ReSpec versie | script |
 | -------------- | ------ | ---- | --------------------------- | ------ |
 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | 157 | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js |
 | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | 142 | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |
-| https://www.w3.org/Tools/respec/respec-w3c @ www.w3.org (37.8.0) | 2 | www.w3.org | 37.8.0 | https://www.w3.org/Tools/respec/respec-w3c |
+| https://www.w3.org/Tools/respec/respec-w3c @ www.w3.org | 2 | www.w3.org |  | https://www.w3.org/Tools/respec/respec-w3c |
 | respec-nlgov @ logius-standaarden.github.io (37.2.0) | 2 | logius-standaarden.github.io | 37.2.0 | https://logius-standaarden.github.io/publicatie/respec/builds/respec-nlgov.js |
 
 ## Organisatieconfiguraties
@@ -265,8 +265,8 @@ Automatisch bijgewerkt op 2026-12-09.
 | [mim-lineage](https://github.com/Geonovum/mim-lineage) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [mim-logisch](https://github.com/Geonovum/mim-logisch) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [mim-metamodel](https://github.com/Geonovum/mim-metamodel) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
-| [mim-metamodel](https://github.com/Geonovum/mim-metamodel/tree/main/modellen/dienstbetrekking) | https://www.w3.org/Tools/respec/respec-w3c @ www.w3.org (37.8.0) | www.w3.org | 37.8.0 | https://www.w3.org/Tools/respec/respec-w3c |  |  |
-| [mim-metamodel](https://github.com/Geonovum/mim-metamodel/tree/main/modellen/fietsenwinkel) | https://www.w3.org/Tools/respec/respec-w3c @ www.w3.org (37.8.0) | www.w3.org | 37.8.0 | https://www.w3.org/Tools/respec/respec-w3c |  |  |
+| [mim-metamodel](https://github.com/Geonovum/mim-metamodel/tree/main/modellen/dienstbetrekking) | https://www.w3.org/Tools/respec/respec-w3c @ www.w3.org | www.w3.org |  | https://www.w3.org/Tools/respec/respec-w3c |  |  |
+| [mim-metamodel](https://github.com/Geonovum/mim-metamodel/tree/main/modellen/fietsenwinkel) | https://www.w3.org/Tools/respec/respec-w3c @ www.w3.org | www.w3.org |  | https://www.w3.org/Tools/respec/respec-w3c |  |  |
 | [mim-metamodel](https://github.com/Geonovum/mim-metamodel/tree/main/werkomgeving/voorbeeldmodel/doc) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [mim-ontouml](https://github.com/Geonovum/mim-ontouml) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [mim-uml](https://github.com/Geonovum/mim-uml) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
