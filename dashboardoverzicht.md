@@ -1,6 +1,6 @@
 # Dashboard overzicht
 
-Automatisch bijgewerkt op 2026-12-11.
+Automatisch bijgewerkt op 2026-12-12.
 
 <div class="dashboard-kpis">
 <div><strong>207</strong><span>repos</span></div>
@@ -63,7 +63,7 @@ Automatisch bijgewerkt op 2026-12-11.
 | Indicator | aantal | aandeel |
 | --------- | ------ | ------- |
 | Repos stiler dan 1 jaar | 61 | 29% |
-| Repos stiler dan 2 jaar | 17 | 8% |
+| Repos stiler dan 2 jaar | 19 | 9% |
 | Niet-ReSpec repos zonder SECURITY.md | 48 | 98% |
 | Niet-ReSpec repos zonder publiccode.yml | 45 | 92% |
 | ReSpec documenten met migratie-aandacht | 161 | 53% |
