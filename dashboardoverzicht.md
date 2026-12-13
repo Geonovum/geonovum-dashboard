@@ -1,6 +1,6 @@
 # Dashboard overzicht
 
-Automatisch bijgewerkt op 2026-12-12.
+Automatisch bijgewerkt op 2026-12-13.
 
 <div class="dashboard-kpis">
 <div><strong>207</strong><span>repos</span></div>
