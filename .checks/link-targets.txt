@@ -36,6 +36,7 @@ https://geonovum.github.io/DTaaS-Testbed2026-Phase2/
 https://geonovum.github.io/Geo-standaarden-beheerplan/
 https://geonovum.github.io/Geo-standaarden-wijzigingsprotocol/
 https://geonovum.github.io/GeoBAG/
+https://geonovum.github.io/Geonovum_presentatie_template/
 https://geonovum.github.io/HR-CRS-Gebruik/
 https://geonovum.github.io/HTML-validatie/
 https://geonovum.github.io/IMG-wijzigingsprotocol/
@@ -154,7 +155,6 @@ https://geonovum.github.io/ogc-checker/
 https://geonovum.github.io/ow-IMOW/
 https://geonovum.github.io/praktijkrichtlijn-vector-tiling/
 https://geonovum.github.io/presentatie_kennissessie_publicatieproces/
-https://geonovum.github.io/presentatie_template/
 https://geonovum.github.io/raamwerk-geostandaarden/
 https://geonovum.github.io/ro-handreiiking/
 https://geonovum.github.io/rwgs-wijzigingsprotocol/
