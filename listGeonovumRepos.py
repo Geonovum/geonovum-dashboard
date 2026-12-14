@@ -356,6 +356,8 @@ def extract_respec_build_urls(html):
             continue
         if "/config/" in lower_candidate:
             continue
+        if lower_candidate.endswith("colofon.js"):
+            continue
         if lower_candidate.endswith("config.js"):
             continue
         if script_name == "fixup.js":
@@ -374,6 +376,7 @@ def extract_respec_organisation_config_urls(html):
     for candidate in extract_script_sources(html):
         config_path = urllib.parse.urlparse(candidate).path.lower()
         script_name = config_path.rsplit("/", 1)[-1]
+        # "respec-geonovum.js" also contains config settings
         if script_name in ("organisation-config.js", "organisatie-config.js", "geonovum-config.js"):
             config_urls.append(candidate)
             continue
@@ -760,7 +763,9 @@ def respec_documents(repos):
             for document in future.result():
                 append_document(document)
 
-    return sorted(documents, key=lambda document: document["location"].lower())
+    return sorted(documents, key=lambda document: 
+        (document["organization"], document["respec_version"], document["location"].lower())
+        )
 
 
 def batched(items, size):
@@ -1294,11 +1299,11 @@ Automatisch bijgewerkt op {}.
 
         f.write(
             """
-## Organisatieconfiguraties
+## Organisatieconfiguraties (#{}, exclusief `builds/respec-geonovum.js`)
 
 | organisatieconfiguratie | domeinpad | documenten |
 | ----------------------- | --------- | ---------- |
-"""
+""".format(counts_by_org.total())
         )
         organisation_config_rows = sorted(
             documents_by_organisation_config.items(),
