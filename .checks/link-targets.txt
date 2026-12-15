@@ -115,6 +115,8 @@ https://geonovum.github.io/ibro-lm/
 https://geonovum.github.io/ibro-scope/
 https://geonovum.github.io/imbag/
 https://geonovum.github.io/imev-beheerplan/
+https://geonovum.github.io/imev-handreiking/
+https://geonovum.github.io/imev-praktijkrichtlijn/
 https://geonovum.github.io/imev-werkafspraken/
 https://geonovum.github.io/imev-werkomgeving/
 https://geonovum.github.io/imev-wijzigingsprotocol/
@@ -131,7 +133,6 @@ https://geonovum.github.io/kl-pmkl30/
 https://geonovum.github.io/kl-pmkl30rc2/
 https://geonovum.github.io/ldt-citiverse-edic-ba/
 https://geonovum.github.io/ldt-citiverse-edic-ra/
-https://geonovum.github.io/leegdocument/
 https://geonovum.github.io/logboek-dataverwerkingen-voor-objecten/
 https://geonovum.github.io/mim-archimate/
 https://geonovum.github.io/mim-begrippenkader/
