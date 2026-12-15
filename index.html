@@ -4,6 +4,8 @@
 <head>
   <meta content="text/html; charset=utf-8" http-equiv="content-type">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <!-- favicon -->
+  <link rel="shortcut icon" type="image/x-icon" href="https://docs.geostandaarden.nl/media/Geonovum.ico" />
   <script src="https://cdn.jsdelivr.net/gh/digitalbazaar/respec-mermaid@1.0.1/dist/main.js" class="remove"></script>
   <script src="https://tools.geostandaarden.nl/respec/config/geonovum-config.js" class="remove"></script>
   <script src="js/config.js" class="remove"></script>
@@ -17,14 +19,8 @@
       ...respecConfig,
       localBiblio: mergedLocalBiblio
     };
+    document.title = respecConfig.title;
   </script>
-
-  <title>Dashboard Geonovum informatiemodellen</title>
-  <script>document.title = respecConfig.title</script>
-
-  <!-- favicon -->
-  <link rel="shortcut icon" type="image/x-icon" href="https://tools.geostandaarden.nl/respec/style/logos/Geonovum.ico" />
-
   <script src="https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js" class="remove" async></script>
 
   <!-- De volgende regel zorgt ervoor dat plaatjes uit Imvertor niet geschaald
@@ -177,9 +173,16 @@
       outline-offset: 2px;
     }
 
+    /* niet overschrijven door base met !important */
     .sidelabel {
       color: white !important;
       background: #245c0d !important;
+    }
+
+    table {
+      max-width: unset !important;
+      overflow-x: unset !important;
+      width: max-content !important;
     }
   </style>
 </head>
