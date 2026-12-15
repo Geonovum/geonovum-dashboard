@@ -56,7 +56,7 @@ let respecConfig = {
     ],
   // TODO: Vul de github URL in.
   //neem hier de URL van de github repository op waar het respec document in staat
-  github: "https://github.com/Geonovum/geonovum-architectuur",
+  github: "https://github.com/Geonovum/geonovum-dashboard",
 
   // Lokale lijst voor bibliografie
   // - Kijk eerst naar de beschikbare www.specref.org .
