@@ -4,26 +4,27 @@ Automatisch bijgewerkt op 2026-12-16.
 
 | respec variant | aantal | bron | onderliggende ReSpec versie | script |
 | -------------- | ------ | ---- | --------------------------- | ------ |
-| respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | 159 | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js |
-| tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | 83 | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |
+| respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | 148 | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js |
+| tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | 54 | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |
 | https://www.w3.org/Tools/respec/respec-w3c @ www.w3.org | 2 | www.w3.org |  | https://www.w3.org/Tools/respec/respec-w3c |
 | respec-nlgov @ logius-standaarden.github.io (37.2.0) | 2 | logius-standaarden.github.io | 37.2.0 | https://logius-standaarden.github.io/publicatie/respec/builds/respec-nlgov.js |
 
-## Organisatieconfiguraties (# 246 / 246, exclusief `builds/respec-geonovum.js`)
-
-IGNORED_REPOS: ROST, docs.geostandaarden.nl, GEOBAG
+## Organisatieconfiguraties  
+- 206 / 206
+- exclusief `builds/respec-geonovum.js`
+- IGNORED_REPOS: rost, geobag, docs.geostandaarden.nl
 
 | organisatieconfiguratie | domeinpad | documenten |
 | ----------------------- | --------- | ---------- |
 | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  | 116 |
 | https://tools.geostandaarden.nl/respec/config/bro-config.js |  | 16 |
-| js/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/ro/ | 12 |
 | ../../media/respec/organisation-config.js |  | 4 |
 | ./js/organisatie-config.js |  | 2 |
 | https://tools.geostandaarden.nl/publication/domain/kl//organisation-config.js | https://tools.geostandaarden.nl/publication/domain/kl/ | 2 |
-| https://tools.geostandaarden.nl/publication/domain/ro/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/ro/ | 2 |
 | js/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/geen/ | 2 |
+| js/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/ro/ | 2 |
 | ./respec/js/organisatie-config.js |  | 1 |
+| https://tools.geostandaarden.nl/publication/domain/ro/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/ro/ | 1 |
 | https://tools.geostandaarden.nl/publication/domain/wp/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/wp/ | 1 |
 | js/geonovum-config.js |  | 1 |
 | js/organisation-config.js |  | 1 |
@@ -31,7 +32,7 @@ IGNORED_REPOS: ROST, docs.geostandaarden.nl, GEOBAG
 
 | organisatie | aantal documenten |
 | ----------- | ----------------- |
-| Geonovum | 220 |
+| Geonovum | 180 |
 | BROprogramma | 26 |
 
 ## organisatie respecvariants
@@ -74,12 +75,6 @@ IGNORED_REPOS: ROST, docs.geostandaarden.nl, GEOBAG
 | [mim-metamodel](https://github.com/Geonovum/mim-metamodel/tree/main/modellen/dienstbetrekking) | https://www.w3.org/Tools/respec/respec-w3c @ www.w3.org | www.w3.org |  | https://www.w3.org/Tools/respec/respec-w3c |  |  |
 | [mim-metamodel](https://github.com/Geonovum/mim-metamodel/tree/main/modellen/fietsenwinkel) | https://www.w3.org/Tools/respec/respec-w3c @ www.w3.org | www.w3.org |  | https://www.w3.org/Tools/respec/respec-w3c |  |  |
 | [eu_regelingen_datastrategie](https://github.com/Geonovum/eu_regelingen_datastrategie) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [GeoBAG](https://github.com/Geonovum/GeoBAG/tree/master/documentatie/1.0.1) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [GeoBAG](https://github.com/Geonovum/GeoBAG/tree/master/documentatie/1.0.2) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [GeoBAG](https://github.com/Geonovum/GeoBAG/tree/master/documentatie/1.1) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [GeoBAG](https://github.com/Geonovum/GeoBAG/tree/master/documentatie/1.1.1) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [GeoBAG](https://github.com/Geonovum/GeoBAG/tree/master/documentatie/praktijkrichtlijnen/identificaties%20in%20berichten) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [GeoBAG](https://github.com/Geonovum/GeoBAG/tree/master/documentatie/praktijkrichtlijnen/n-m%20berichtenverkeer) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
 | [geox](https://github.com/Geonovum/geox) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
 | [gimeg](https://github.com/Geonovum/gimeg) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
 | [gitcursus](https://github.com/Geonovum/gitcursus/tree/main/catalogus/bgt) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
@@ -119,29 +114,6 @@ IGNORED_REPOS: ROST, docs.geostandaarden.nl, GEOBAG
 | [Metadata-ISO19119](https://github.com/Geonovum/Metadata-ISO19119) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
 | [MIM-Werkomgeving](https://github.com/Geonovum/MIM-Werkomgeving/tree/master/MIM-NEN2660) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
 | [nen3610-werkomgeving](https://github.com/Geonovum/nen3610-werkomgeving) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/HRTAMomplan) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/HRTAMomver) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/HRTAMpbesluit) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/HRWIJZPROT) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/PRAMvB/PR%20met%20png%20tabellen) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/PRBP/PR%20met%20png%20tabellen) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/PRGB/PR%20met%20png%20tabellen) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/PRPCP) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/PRPT/PR%20met%20png%20tabellen) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/PRPV/PR%20met%20png%20tabellen) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/PRSV/PR%20met%20png%20tabellen) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/STRI2006) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/waBEVRP) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/waCHWbp) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/waIMROPT) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/waSTRIIMRO) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/waSTRIxml) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/waTAMinstr) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/waTAMomplan) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/waTAMomver) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/waTAMpbesluit) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/waTAMreaint) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/waTAMvbbesluit) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
 | [SAMPLE](https://github.com/Geonovum/SAMPLE) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
 | [tools.geostandaarden.nl](https://github.com/Geonovum/tools.geostandaarden.nl/tree/main/respec/test/whitepaper) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/test/builds/respec-geonovum.js |  |  |
 | [vector-tiling-best-practices](https://github.com/Geonovum/vector-tiling-best-practices) | tools.geostandaarden @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |  |
@@ -262,17 +234,6 @@ IGNORED_REPOS: ROST, docs.geostandaarden.nl, GEOBAG
 | [raamwerk-geostandaarden](https://github.com/Geonovum/raamwerk-geostandaarden) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [ReSpec-debug](https://github.com/Geonovum/ReSpec-debug) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [ro-handreiiking](https://github.com/Geonovum/ro-handreiiking) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/publication/domain/ro/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/ro/ |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/HRARP) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | js/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/ro/ |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/HRDoO) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/publication/domain/ro/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/ro/ |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/PRABPK) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | js/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/ro/ |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/PRAMvB) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | js/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/ro/ |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/PRBP) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | js/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/ro/ |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/PRGB) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | js/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/ro/ |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/PRPT) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | js/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/ro/ |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/PRPV) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | js/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/ro/ |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/PRSV) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | js/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/ro/ |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/PRTRI) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | js/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/ro/ |
-| [ROST](https://github.com/Geonovum/ROST/tree/master/SVBPfuntielijst) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | js/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/ro/ |
 | [rwgs-wijzigingsprotocol](https://github.com/Geonovum/rwgs-wijzigingsprotocol) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [specref.geostandaarden.nl](https://github.com/Geonovum/specref.geostandaarden.nl) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [stri](https://github.com/Geonovum/stri) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | js/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/ro/ |

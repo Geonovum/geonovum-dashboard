@@ -3,17 +3,17 @@
 Automatisch bijgewerkt op 2026-12-16.
 
 <div class="dashboard-kpis">
-<div><strong>208</strong><span>repos</span></div>
-<div><strong>246</strong><span>ReSpec documenten</span></div>
-<div><strong>1303</strong><span>open issues</span></div>
+<div><strong>206</strong><span>repos</span></div>
+<div><strong>206</strong><span>ReSpec documenten</span></div>
+<div><strong>1293</strong><span>open issues</span></div>
 <div><strong>122</strong><span>open PR's</span></div>
-<div><strong>175 / 208 (84%)</strong><span>Pages repos</span></div>
-<div><strong>140 / 208 (67%)</strong><span>met workflow</span></div>
+<div><strong>173 / 206 (84%)</strong><span>Pages repos</span></div>
+<div><strong>140 / 206 (68%)</strong><span>met workflow</span></div>
 </div>
 
 | Organisatie | repos |
 | ----------- | ----- |
-| Geonovum | 182 |
+| Geonovum | 180 |
 | BROprogramma | 26 |
 
 | GitHub team | repos |
@@ -25,11 +25,11 @@ Automatisch bijgewerkt op 2026-12-16.
 | [Basisprogramma team](https://github.com/orgs/Geonovum/teams/basisprogramma-team) | 7 |
 | [Digital Twins team](https://github.com/orgs/Geonovum/teams/digital-twins-team) | 4 |
 | [DTAAS team](https://github.com/orgs/Geonovum/teams/dtaas-team) | 4 |
-| [ro-beheerteam](https://github.com/orgs/Geonovum/teams/ro-beheerteam) | 4 |
 | [beheerportaal-test](https://github.com/orgs/Geonovum/teams/beheerportaal-test) | 3 |
 | [IBRO team](https://github.com/orgs/Geonovum/teams/ibro-team) | 3 |
 | [IMKL Team](https://github.com/orgs/Geonovum/teams/imkl-team) | 3 |
 | [RaamwerkGeostandaarden](https://github.com/orgs/Geonovum/teams/raamwerkgeostandaarden) | 3 |
+| [ro-beheerteam](https://github.com/orgs/Geonovum/teams/ro-beheerteam) | 3 |
 | [technisch register](https://github.com/orgs/Geonovum/teams/technisch-register) | 3 |
 | [TransparantieApp](https://github.com/orgs/Geonovum/teams/transparantieapp) | 3 |
 | [EU team](https://github.com/orgs/Geonovum/teams/eu-team) | 2 |
@@ -57,15 +57,15 @@ Automatisch bijgewerkt op 2026-12-16.
 | [WaU](https://github.com/orgs/Geonovum/teams/wau) | 1 |
 | [ZoN team](https://github.com/orgs/Geonovum/teams/zon-team) | 1 |
 | [ZON-DA](https://github.com/orgs/Geonovum/teams/zon-da) | 1 |
-| zonder GitHub team | 122 |
+| zonder GitHub team | 121 |
 
 | Indicator | aantal | aandeel |
 | --------- | ------ | ------- |
-| Repos stiler dan 1 jaar | 61 | 29% |
+| Repos stiler dan 1 jaar | 61 | 30% |
 | Repos stiler dan 2 jaar | 19 | 9% |
 | Niet-ReSpec repos zonder SECURITY.md | 48 | 98% |
 | Niet-ReSpec repos zonder publiccode.yml | 45 | 92% |
-| ReSpec documenten met migratie-aandacht | 163 | 66% |
+| ReSpec documenten met migratie-aandacht | 152 | 74% |
 
 ## Actielijsten
 
@@ -113,7 +113,6 @@ Repos met ReSpec-documenten die niet op `tools.geostandaarden` staan.
 
 | Organisatie | repo | documenten | gevonden ReSpec-versies |
 | ----------- | ---- | ---------- | ----------------------- |
-| Geonovum | [ROST](https://github.com/Geonovum/ROST) | 11 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) |
 | Geonovum | [KP-APIs](https://github.com/Geonovum/KP-APIs) | 8 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) |
 | Geonovum | [IMGeo](https://github.com/Geonovum/IMGeo) | 5 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) |
 | Geonovum | [mim-metamodel](https://github.com/Geonovum/mim-metamodel) | 4 | https://www.w3.org/Tools/respec/respec-w3c @ www.w3.org, respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) |
@@ -125,3 +124,4 @@ Repos met ReSpec-documenten die niet op `tools.geostandaarden` staan.
 | BROprogramma | [BHR-P](https://github.com/BROprogramma/BHR-P) | 1 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) |
 | BROprogramma | [CPT](https://github.com/BROprogramma/CPT) | 1 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) |
 | BROprogramma | [EPC](https://github.com/BROprogramma/EPC) | 1 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) |
+| BROprogramma | [EPL](https://github.com/BROprogramma/EPL) | 1 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) |

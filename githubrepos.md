@@ -17,7 +17,6 @@ De tabellen zijn opgesplitst, zodat beheer, publicatie en releases apart te scan
 | Geonovum | [IMGeo](https://github.com/Geonovum/IMGeo) | [IMGeo team](https://github.com/orgs/Geonovum/teams/imgeo-team), [technisch register](https://github.com/orgs/Geonovum/teams/technisch-register) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-11 | 5 | [zoot-inge](https://github.com/zoot-inge) (commit) | 0 | 1 | <span class="dashboard-badge dashboard-badge--attention">2/3</span> mist CODEOWNERS |
 | Geonovum | [etf-test-projects-nl](https://github.com/Geonovum/etf-test-projects-nl) | [ETF Validatie projecten NL](https://github.com/orgs/Geonovum/teams/etf-validatie-projecten-nl) | <span class="dashboard-badge dashboard-badge--warning">stil</span> | 2025-01-08 | 707 | [wilkoquak](https://github.com/wilkoquak) (commit) | 22 | 0 | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [imro-dev](https://github.com/Geonovum/imro-dev) | [ro-beheerteam](https://github.com/orgs/Geonovum/teams/ro-beheerteam), [technisch register](https://github.com/orgs/Geonovum/teams/technisch-register) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-15 | 1 | [MVS11](https://github.com/MVS11) (commit) | 1 | 0 | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
-| Geonovum | [GeoBAG](https://github.com/Geonovum/GeoBAG) |  | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-10-20 | 57 | [zoot-inge](https://github.com/zoot-inge) (commit) | 10 | 0 | <span class="dashboard-badge dashboard-badge--attention">1/3</span> mist LICENSE, CODEOWNERS |
 | Geonovum | [IMGeo-dev](https://github.com/Geonovum/IMGeo-dev) | [IMGeo team](https://github.com/orgs/Geonovum/teams/imgeo-team) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-11 | 5 | [zoot-inge](https://github.com/zoot-inge) (commit) | 180 | 4 | <span class="dashboard-badge dashboard-badge--attention">1/3</span> mist LICENSE, CODEOWNERS |
 | Geonovum | [KP-APIs](https://github.com/Geonovum/KP-APIs) |  | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-15 | 1 | [fterpstra](https://github.com/fterpstra) (commit) | 120 | 5 | <span class="dashboard-badge dashboard-badge--attention">2/3</span> mist CODEOWNERS |
 | Geonovum | [respec-utils](https://github.com/Geonovum/respec-utils) | [ReSpec team](https://github.com/orgs/Geonovum/teams/respec-team) | <span class="dashboard-badge dashboard-badge--warning">stil</span> | 2025-10-15 | 427 | [wilkoquak](https://github.com/wilkoquak) (commit) | 5 | 0 | <span class="dashboard-badge dashboard-badge--warning">2/7</span> mist CONTRIBUTING, SECURITY, publiccode ... |
@@ -29,7 +28,6 @@ De tabellen zijn opgesplitst, zodat beheer, publicatie en releases apart te scan
 | Geonovum | [geox](https://github.com/Geonovum/geox) |  | <span class="dashboard-badge dashboard-badge--warning">stil</span> | 2025-10-10 | 432 | [lvdbrink](https://github.com/lvdbrink) (commit) | 0 | 1 | <span class="dashboard-badge dashboard-badge--attention">1/3</span> mist LICENSE, CODEOWNERS |
 | Geonovum | [technisch-register-2019](https://github.com/Geonovum/technisch-register-2019) |  | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-11-19 | 27 | [fterpstra](https://github.com/fterpstra) (commit) | 5 | 4 | <span class="dashboard-badge dashboard-badge--warning">4/7</span> mist CONTRIBUTING, SECURITY, CODEOWNERS ... |
 | Geonovum | [IMGolf](https://github.com/Geonovum/IMGolf) |  | <span class="dashboard-badge dashboard-badge--attention">rustig</span> | 2026-03-19 | 272 | [PalmJanssen](https://github.com/PalmJanssen) (commit) | 0 | 0 | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
-| Geonovum | [ROST](https://github.com/Geonovum/ROST) | [ro-beheerteam](https://github.com/orgs/Geonovum/teams/ro-beheerteam) | <span class="dashboard-badge dashboard-badge--attention">rustig</span> | 2025-12-17 | 364 | [wilkoquak](https://github.com/wilkoquak) (commit) | 0 | 0 | <span class="dashboard-badge dashboard-badge--attention">1/3</span> mist LICENSE, CODEOWNERS |
 | Geonovum | [Metadata-handreiking](https://github.com/Geonovum/Metadata-handreiking) |  | <span class="dashboard-badge dashboard-badge--attention">rustig</span> | 2026-03-26 | 265 | [NielsHoffmann](https://github.com/NielsHoffmann) (commit) | 0 | 0 | <span class="dashboard-badge dashboard-badge--attention">1/3</span> mist LICENSE, CODEOWNERS |
 | Geonovum | [xml_xslt](https://github.com/Geonovum/xml_xslt) | [DSO team](https://github.com/orgs/Geonovum/teams/dso-team) | <span class="dashboard-badge dashboard-badge--warning">stil</span> | 2025-09-09 | 463 | [wilkoquak](https://github.com/wilkoquak) (commit) | 0 | 0 | <span class="dashboard-badge dashboard-badge--attention">1/3</span> mist LICENSE, CODEOWNERS |
 | Geonovum | [SAMPLE](https://github.com/Geonovum/SAMPLE) |  | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-11-05 | 41 | [gn-bot](https://github.com/gn-bot) (commit) | 0 | 1 | <span class="dashboard-badge dashboard-badge--attention">1/3</span> mist LICENSE, CODEOWNERS |
@@ -230,7 +228,6 @@ De tabellen zijn opgesplitst, zodat beheer, publicatie en releases apart te scan
 | Geonovum | [IMGeo](https://github.com/Geonovum/IMGeo) | [pages](https://geonovum.github.io/IMGeo/) | 0 | 2026-12-11 |
 | Geonovum | [etf-test-projects-nl](https://github.com/Geonovum/etf-test-projects-nl) |  | 0 | 2025-01-08 |
 | Geonovum | [imro-dev](https://github.com/Geonovum/imro-dev) |  | 0 | 2026-12-15 |
-| Geonovum | [GeoBAG](https://github.com/Geonovum/GeoBAG) | [pages](https://geonovum.github.io/GeoBAG/) | 0 | 2026-10-20 |
 | Geonovum | [IMGeo-dev](https://github.com/Geonovum/IMGeo-dev) | [pages](https://geonovum.github.io/IMGeo-dev/) | 0 | 2026-12-11 |
 | Geonovum | [KP-APIs](https://github.com/Geonovum/KP-APIs) | [pages](https://geonovum.github.io/KP-APIs/) | 0 | 2026-12-15 |
 | Geonovum | [respec-utils](https://github.com/Geonovum/respec-utils) |  | 0 | 2025-10-15 |
@@ -242,7 +239,6 @@ De tabellen zijn opgesplitst, zodat beheer, publicatie en releases apart te scan
 | Geonovum | [geox](https://github.com/Geonovum/geox) | [pages](https://geonovum.github.io/geox/) | 0 | 2025-10-10 |
 | Geonovum | [technisch-register-2019](https://github.com/Geonovum/technisch-register-2019) |  | 4 | 2026-11-19 |
 | Geonovum | [IMGolf](https://github.com/Geonovum/IMGolf) |  | 0 | 2026-03-19 |
-| Geonovum | [ROST](https://github.com/Geonovum/ROST) | [pages](https://geonovum.github.io/ROST/) | 0 | 2025-12-17 |
 | Geonovum | [Metadata-handreiking](https://github.com/Geonovum/Metadata-handreiking) | [pages](https://geonovum.github.io/Metadata-handreiking/) | 2 | 2026-03-26 |
 | Geonovum | [xml_xslt](https://github.com/Geonovum/xml_xslt) |  | 0 | 2025-09-09 |
 | Geonovum | [SAMPLE](https://github.com/Geonovum/SAMPLE) | [pages](https://geonovum.github.io/SAMPLE/) | 0 | 2026-11-05 |
@@ -446,7 +442,6 @@ De tabellen zijn opgesplitst, zodat beheer, publicatie en releases apart te scan
 | Geonovum | [IMG](https://github.com/Geonovum/IMG) | 2026-10-14 | def-im-img-20261015 vv-im-img-20260925 def-im-img-20231006 def-im-img-20230623 def-im-img-20221025 vv-im-img-2022-10-07 def-im-img-20220705 vv-im-img-2022-06-17 def-im-img-20211115 def-im-img-20210521 ... |
 | Geonovum | [technisch-register-2019](https://github.com/Geonovum/technisch-register-2019) | 2026-11-19 | v1.0.1 v1.0.0 |
 | Geonovum | [IMGolf](https://github.com/Geonovum/IMGolf) | 2020-10-29 | testv0.0.1_wh v0.0.2 testv0.0.2 |
-| Geonovum | [ROST](https://github.com/Geonovum/ROST) | 2025-12-16 | def-TAMs-20251216 def-pr-tri2012-20250516 hr-arp+hr-doo-20240403 20240214 def-wa+hr-TAM-20240110 PRTRI+PCP2008+waCHWbp def-TAMs-20230530 def-wa-waTAMinstr-20230510+def-hr-HRTAMpbesluit-20230510 def-hr-HRTAMomver-20230313 def-waTAMs ... |
 | Geonovum | [toegankelijke-locatiedata](https://github.com/Geonovum/toegankelijke-locatiedata) | 2021-08-30 | def-hr-toeg-20210802 v20-beta-respec v20-beta |
 | Geonovum | [imkl](https://github.com/Geonovum/imkl) | 2026-11-20 | v3.0.1.rc2.inspire.schema v3.0.1.rc.inspire.schema v3.0.0bf-vis v3.0.1-b v3.0.1 3.0.0vv-2 v3.0.0vv v3.0.0-newrelease v3.0.0 v3.0.0rc2 ... |
 | Geonovum | [inspire-handreiking](https://github.com/Geonovum/inspire-handreiking) | 2024-06-05 | ld-hr-INSPIRE-handreiking-20240605 |
@@ -531,7 +526,6 @@ De tabellen zijn opgesplitst, zodat beheer, publicatie en releases apart te scan
 | Geonovum | [IMGeo](https://github.com/Geonovum/IMGeo) | IMGeo volgens mappenstructuur op register.geostandaarden.nl |
 | Geonovum | [etf-test-projects-nl](https://github.com/Geonovum/etf-test-projects-nl) | De validatie projecten om data, metadata en services te testen op voldoen aan INSPIRE eisen en Nederlandse profielen. |
 | Geonovum | [imro-dev](https://github.com/Geonovum/imro-dev) | Het Informatiemodel Ruimtelijke Ordening (IMRO) is het model waarin je de terminologie en visualisatie van plannen, visies en besluiten en hun objecten vindt. |
-| Geonovum | [GeoBAG](https://github.com/Geonovum/GeoBAG) | Dit is de online werkruimte voor het Geo-BAG koppelvlak |
 | Geonovum | [IMGeo-dev](https://github.com/Geonovum/IMGeo-dev) | Online werkruimte voor de ontwikkeling van een nieuwe versie van IMGeo |
 | Geonovum | [KP-APIs](https://github.com/Geonovum/KP-APIs) |  |
 | Geonovum | [respec-utils](https://github.com/Geonovum/respec-utils) | Geonovum utilities for (ReSpec) documents |
@@ -543,7 +537,6 @@ De tabellen zijn opgesplitst, zodat beheer, publicatie en releases apart te scan
 | Geonovum | [geox](https://github.com/Geonovum/geox) | Repository voor het ontwikkelen van een handreiking over het uitwisselen van geometrie.  |
 | Geonovum | [technisch-register-2019](https://github.com/Geonovum/technisch-register-2019) | Technisch register 2019 in PHP |
 | Geonovum | [IMGolf](https://github.com/Geonovum/IMGolf) | Test informatiemodel Geonovum |
-| Geonovum | [ROST](https://github.com/Geonovum/ROST) | Repository voor beheer van de verschillende onderdelen van de RO Standaarden. |
 | Geonovum | [Metadata-handreiking](https://github.com/Geonovum/Metadata-handreiking) | Handreiking voor toepassen van de metadata profielen versie 2 |
 | Geonovum | [xml_xslt](https://github.com/Geonovum/xml_xslt) | XML Tooling voor het DSO |
 | Geonovum | [SAMPLE](https://github.com/Geonovum/SAMPLE) | Test repository voor Imvertor |

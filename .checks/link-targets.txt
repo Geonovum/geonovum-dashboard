@@ -35,7 +35,6 @@ https://geonovum.github.io/DTaaS-Testbed2/
 https://geonovum.github.io/DTaaS-Testbed2026-Phase2/
 https://geonovum.github.io/Geo-standaarden-beheerplan/
 https://geonovum.github.io/Geo-standaarden-wijzigingsprotocol/
-https://geonovum.github.io/GeoBAG/
 https://geonovum.github.io/Geonovum_presentatie_template/
 https://geonovum.github.io/HR-CRS-Gebruik/
 https://geonovum.github.io/HTML-validatie/
@@ -61,7 +60,6 @@ https://geonovum.github.io/NL-ReSpec-template/
 https://geonovum.github.io/NL-SBB/
 https://geonovum.github.io/NLDT-Architectuur/
 https://geonovum.github.io/NLDT-Wijzigingsprotocol/
-https://geonovum.github.io/ROST/
 https://geonovum.github.io/ReSpec-debug/
 https://geonovum.github.io/SAMPLE/
 https://geonovum.github.io/SEO-test-snapshot/

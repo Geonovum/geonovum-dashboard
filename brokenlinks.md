@@ -1,6 +1,6 @@
 # Broken links
 
-Laatst bijgewerkt: 2026-12-16 07:33 UTC.
+Laatst bijgewerkt: 2026-12-16 07:41 UTC.
 
 Controleert het dashboard en de GitHub Pages-startpagina's van repositories. Volledige sites worden niet gecrawld.
 
@@ -8,7 +8,7 @@ Controleert het dashboard en de GitHub Pages-startpagina's van repositories. Vol
 <div><strong>0</strong><span>kapotte links</span></div>
 <div><strong>0</strong><span>tijdelijke meldingen</span></div>
 <div><strong>0</strong><span>meldingen totaal</span></div>
-<div><strong>176</strong><span>gecontroleerde startpagina's</span></div>
+<div><strong>174</strong><span>gecontroleerde startpagina's</span></div>
 </div>
 
 **Kapotte links**
