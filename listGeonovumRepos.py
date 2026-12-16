@@ -436,11 +436,11 @@ def respec_label(build_url):
     lower_url = build_url.lower()
 
     if "respec-geonovum" in lower_url:
-        return "tools.geostandaarden"
+        return "respec-geonovum"
     if "respec-nlgov" in lower_url:
         return "respec-nlgov"
-    if "fixup.js" in lower_url:
-        return "fixup"
+    if "respec-w3c" in lower_url:
+        return "respec-w3c"
     if "respec-logius" in lower_url:
         return "respec-logius"
 
@@ -672,7 +672,7 @@ def team_distribution(teams_by_repo):
 
     rows = sorted(counts.items(), key=lambda item: (-item[1], item[0][0].lower()))
     if without_team:
-        rows.append((("zonder GitHub team", ""), without_team))
+        rows.insert(0, (("GEEN GitHub team", ""), without_team))
 
     return rows
 
@@ -990,7 +990,7 @@ def write_dashboard_summary(repos, metadata_by_repo, flags_by_repo, documents, t
     old_respec_documents = [
         document
         for document in documents
-        if document["label"] not in ("tools.geostandaarden",)
+        if document["label"] not in ("respec-nlgov",)   # respec-nlgov is actual
     ]
     open_work_repos = sorted(
         [
@@ -1139,12 +1139,12 @@ Repos die afgelopen jaar zijn bijgewerkt, maar nog beheerbestanden missen.
                 )
             )
 
-# ? waarom `tools.geostandaarden` ?
+# waarom `tools.geostandaarden`? m/z 'respec-nlgov'
         f.write(
             """
 **ReSpec migratie-aandacht**
 
-Repos met ReSpec-documenten die niet op `tools.geostandaarden` staan.
+Repos met ReSpec-documenten die geen `respec-nlgov` hebben.
 
 | Organisatie | repo | documenten | gevonden ReSpec-versies |
 | ----------- | ---- | ---------- | ----------------------- |
