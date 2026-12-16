@@ -22,7 +22,7 @@ TREE_CACHE = {}
 RESPEC_VERSION_CACHE = {}
 TODAY = date.today()
 CHECK_DIR = os.environ.get("CHECK_DIR", ".checks")
-IGNORED_REPOS = {"docs.geostandaarden.nl", "GEOBAG", "ROST"}
+IGNORED_REPOS = {"docs.geostandaarden.nl", "geobag", "rost"}
 IGNORED_ACTIVITY_LOGINS = {"pasibun", "github-actions[bot]", "github-action[bot]"}
 GRAPHQL_REPO_BATCH_SIZE = 10
 FULL_MANAGEMENT_KEYS = ("readme", "license", "contributing", "security", "publiccode", "dependabot", "codeowners")
@@ -1302,9 +1302,10 @@ Automatisch bijgewerkt op {}.
 
         f.write(
             """
-## Organisatieconfiguraties (# {} / {}, exclusief `builds/respec-geonovum.js`)
-
-IGNORED_REPOS: {}
+## Organisatieconfiguraties  
+- {} / {}
+- exclusief `builds/respec-geonovum.js`
+- IGNORED_REPOS: {}
 
 | organisatieconfiguratie | domeinpad | documenten |
 | ----------------------- | --------- | ---------- |
