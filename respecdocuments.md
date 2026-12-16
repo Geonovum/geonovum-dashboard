@@ -9,7 +9,9 @@ Automatisch bijgewerkt op 2026-12-16.
 | https://www.w3.org/Tools/respec/respec-w3c @ www.w3.org | 2 | www.w3.org |  | https://www.w3.org/Tools/respec/respec-w3c |
 | respec-nlgov @ logius-standaarden.github.io (37.2.0) | 2 | logius-standaarden.github.io | 37.2.0 | https://logius-standaarden.github.io/publicatie/respec/builds/respec-nlgov.js |
 
-## Organisatieconfiguraties (#246, exclusief `builds/respec-geonovum.js`)
+## Organisatieconfiguraties (# 246 / 246, exclusief `builds/respec-geonovum.js`)
+
+IGNORED_REPOS: ROST, docs.geostandaarden.nl, GEOBAG
 
 | organisatieconfiguratie | domeinpad | documenten |
 | ----------------------- | --------- | ---------- |
