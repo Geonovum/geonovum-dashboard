@@ -1279,13 +1279,14 @@ def write_respec_documents(documents):
 
     with open("respecdocuments.md", "w") as f:
         f.write(
-            """# Welke versie van respec zit in welk repo
-
-Automatisch bijgewerkt op {}.
+            """# Welke versie van respec zit in welk repo  
+- Automatisch bijgewerkt op {}. 
+- Aantal documenten {}
+- IGNORED_REPOS: {}
 
 | respec variant | aantal | bron | onderliggende ReSpec versie | script |
 | -------------- | ------ | ---- | --------------------------- | ------ |
-""".format(date.today().isoformat())
+""".format(date.today().isoformat(), counts.total(), ", ".join(IGNORED_REPOS))
         )
 
         for variant, count in counts.most_common():
@@ -1302,14 +1303,11 @@ Automatisch bijgewerkt op {}.
 
         f.write(
             """
-## Organisatieconfiguraties  
-- aantal documenten {}
-- IGNORED_REPOS: {}
-- exclusief `builds/respec-geonovum.js` (geen aparte config)
+## Organisatieconfiguraties 
 
 | organisatieconfiguratie | domeinpad | documenten |
 | ----------------------- | --------- | ---------- |
-""".format(counts.total(), ", ".join(IGNORED_REPOS),)
+"""
         )
         organisation_config_rows = sorted(
             documents_by_organisation_config.items(),
