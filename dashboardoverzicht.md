@@ -5,8 +5,8 @@ Automatisch bijgewerkt op 2026-12-16.
 <div class="dashboard-kpis">
 <div><strong>206</strong><span>repos</span></div>
 <div><strong>206</strong><span>ReSpec documenten</span></div>
-<div><strong>1293</strong><span>open issues</span></div>
-<div><strong>122</strong><span>open PR's</span></div>
+<div><strong>1294</strong><span>open issues</span></div>
+<div><strong>129</strong><span>open PR's</span></div>
 <div><strong>173 / 206 (84%)</strong><span>Pages repos</span></div>
 <div><strong>140 / 206 (68%)</strong><span>met workflow</span></div>
 </div>
@@ -18,6 +18,7 @@ Automatisch bijgewerkt op 2026-12-16.
 
 | GitHub team | repos |
 | ----------- | ----- |
+| GEEN GitHub team | 121 |
 | [TPOD team](https://github.com/orgs/Geonovum/teams/tpod-team) | 13 |
 | [DSO CIM team](https://github.com/orgs/Geonovum/teams/dso-cim-team) | 11 |
 | [mim2.0](https://github.com/orgs/Geonovum/teams/mim2-0) | 10 |
@@ -57,7 +58,6 @@ Automatisch bijgewerkt op 2026-12-16.
 | [WaU](https://github.com/orgs/Geonovum/teams/wau) | 1 |
 | [ZoN team](https://github.com/orgs/Geonovum/teams/zon-team) | 1 |
 | [ZON-DA](https://github.com/orgs/Geonovum/teams/zon-da) | 1 |
-| zonder GitHub team | 121 |
 
 | Indicator | aantal | aandeel |
 | --------- | ------ | ------- |
@@ -65,7 +65,7 @@ Automatisch bijgewerkt op 2026-12-16.
 | Repos stiler dan 2 jaar | 19 | 9% |
 | Niet-ReSpec repos zonder SECURITY.md | 48 | 98% |
 | Niet-ReSpec repos zonder publiccode.yml | 45 | 92% |
-| ReSpec documenten met migratie-aandacht | 152 | 74% |
+| ReSpec documenten met migratie-aandacht | 56 | 27% |
 
 ## Actielijsten
 
@@ -82,10 +82,10 @@ Repos met de meeste open pull requests en issues.
 | Geonovum | [KP-APIs](https://github.com/Geonovum/KP-APIs) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-15 | [fterpstra](https://github.com/fterpstra) (commit) | 120 | 5 |
 | Geonovum | [gitcursus](https://github.com/Geonovum/gitcursus) | <span class="dashboard-badge dashboard-badge--warning">stil</span> | 2025-10-08 | [SilvyGEONOVUM](https://github.com/SilvyGEONOVUM) (commit) | 0 | 5 |
 | Geonovum | [IMGeo-dev](https://github.com/Geonovum/IMGeo-dev) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-11 | [zoot-inge](https://github.com/zoot-inge) (commit) | 180 | 4 |
+| Geonovum | [mim-metamodel](https://github.com/Geonovum/mim-metamodel) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-16 | [PalmJanssen](https://github.com/PalmJanssen) (commit) | 63 | 4 |
 | Geonovum | [technisch-register-2019](https://github.com/Geonovum/technisch-register-2019) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-11-19 | [fterpstra](https://github.com/fterpstra) (commit) | 5 | 4 |
 | Geonovum | [imev-werkafspraken](https://github.com/Geonovum/imev-werkafspraken) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-15 | [MVS11](https://github.com/MVS11) (commit) | 0 | 4 |
 | Geonovum | [imgeo-3d](https://github.com/Geonovum/imgeo-3d) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-09-30 | [RolfJonker](https://github.com/RolfJonker) (commit) | 0 | 4 |
-| Geonovum | [mim-metamodel](https://github.com/Geonovum/mim-metamodel) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-05 | [architolk](https://github.com/architolk) (commit) | 63 | 3 |
 | Geonovum | [workflow-build-runner](https://github.com/Geonovum/workflow-build-runner) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-11-09 | [zoot-inge](https://github.com/zoot-inge) (commit) | 3 | 3 |
 
 **Actieve repos met ontbrekende beheerbestanden**
@@ -95,9 +95,9 @@ Repos die afgelopen jaar zijn bijgewerkt, maar nog beheerbestanden missen.
 | Organisatie | repo | laatste wijziging | contact | beheerbestanden |
 | ----------- | ---- | ----------------- | ------- | --------------- |
 | Geonovum | [IoT-Workshop](https://github.com/Geonovum/IoT-Workshop) | 2026-12-09 | [fterpstra](https://github.com/fterpstra) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
+| BROprogramma | [generiek](https://github.com/BROprogramma/generiek) | 2026-11-09 | [theunissenr](https://github.com/theunissenr) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [imro-dev](https://github.com/Geonovum/imro-dev) | 2026-12-15 | [MVS11](https://github.com/MVS11) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [TPOD](https://github.com/Geonovum/TPOD) | 2026-11-13 | [RubenvanHarn](https://github.com/RubenvanHarn) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
-| BROprogramma | [generiek](https://github.com/BROprogramma/generiek) | 2026-11-09 | [theunissenr](https://github.com/theunissenr) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [imev](https://github.com/Geonovum/imev) | 2026-12-15 | [PalmJanssen](https://github.com/PalmJanssen) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [presentatie_kennissessie_publicatieproces](https://github.com/Geonovum/presentatie_kennissessie_publicatieproces) | 2026-12-15 | [zoot-inge](https://github.com/zoot-inge) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [nLDT-Cook](https://github.com/Geonovum/nLDT-Cook) | 2026-12-10 | [lathoub](https://github.com/lathoub) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
@@ -109,19 +109,19 @@ Repos die afgelopen jaar zijn bijgewerkt, maar nog beheerbestanden missen.
 
 **ReSpec migratie-aandacht**
 
-Repos met ReSpec-documenten die niet op `tools.geostandaarden` staan.
+Repos met ReSpec-documenten die geen `respec-nlgov` hebben.
 
 | Organisatie | repo | documenten | gevonden ReSpec-versies |
 | ----------- | ---- | ---------- | ----------------------- |
-| Geonovum | [KP-APIs](https://github.com/Geonovum/KP-APIs) | 8 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) |
-| Geonovum | [IMGeo](https://github.com/Geonovum/IMGeo) | 5 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) |
-| Geonovum | [mim-metamodel](https://github.com/Geonovum/mim-metamodel) | 4 | https://www.w3.org/Tools/respec/respec-w3c @ www.w3.org, respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) |
-| Geonovum | [logboek-dataverwerkingen-voor-objecten](https://github.com/Geonovum/logboek-dataverwerkingen-voor-objecten) | 2 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) |
-| Geonovum | [MIM-Werkomgeving](https://github.com/Geonovum/MIM-Werkomgeving) | 2 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) |
-| Geonovum | [NLDT-Architectuur](https://github.com/Geonovum/NLDT-Architectuur) | 2 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) |
-| BROprogramma | [BHR-G](https://github.com/BROprogramma/BHR-G) | 1 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) |
-| BROprogramma | [BHR-GT](https://github.com/BROprogramma/BHR-GT) | 1 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) |
-| BROprogramma | [BHR-P](https://github.com/BROprogramma/BHR-P) | 1 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) |
-| BROprogramma | [CPT](https://github.com/BROprogramma/CPT) | 1 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) |
-| BROprogramma | [EPC](https://github.com/BROprogramma/EPC) | 1 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) |
-| BROprogramma | [EPL](https://github.com/BROprogramma/EPL) | 1 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) |
+| Geonovum | [IMGeo](https://github.com/Geonovum/IMGeo) | 10 | respec-geonovum @ tools.geostandaarden.nl (24.5.2) |
+| Geonovum | [IMGeo-dev](https://github.com/Geonovum/IMGeo-dev) | 7 | respec-geonovum @ tools.geostandaarden.nl (24.5.2) |
+| Geonovum | [gitcursus](https://github.com/Geonovum/gitcursus) | 6 | respec-geonovum @ tools.geostandaarden.nl (24.5.2) |
+| Geonovum | [KP-APIs](https://github.com/Geonovum/KP-APIs) | 6 | respec-geonovum @ tools.geostandaarden.nl (24.5.2) |
+| Geonovum | [mim-metamodel](https://github.com/Geonovum/mim-metamodel) | 2 | respec-w3c @ www.w3.org |
+| Geonovum | [IMG](https://github.com/Geonovum/IMG) | 2 | respec-geonovum @ tools.geostandaarden.nl (24.5.2) |
+| Geonovum | [imkl2015-review](https://github.com/Geonovum/imkl2015-review) | 2 | respec-geonovum @ tools.geostandaarden.nl (24.5.2) |
+| BROprogramma | [BHR-AG](https://github.com/BROprogramma/BHR-AG) | 1 | respec-geonovum @ tools.geostandaarden.nl (24.5.2) |
+| BROprogramma | [DGM](https://github.com/BROprogramma/DGM) | 1 | respec-geonovum @ tools.geostandaarden.nl (24.5.2) |
+| BROprogramma | [GMM](https://github.com/BROprogramma/GMM) | 1 | respec-geonovum @ tools.geostandaarden.nl (24.5.2) |
+| BROprogramma | [GMW](https://github.com/BROprogramma/GMW) | 1 | respec-geonovum @ tools.geostandaarden.nl (24.5.2) |
+| BROprogramma | [GTM](https://github.com/BROprogramma/GTM) | 1 | respec-geonovum @ tools.geostandaarden.nl (24.5.2) |
