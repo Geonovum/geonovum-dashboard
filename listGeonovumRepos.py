@@ -1273,8 +1273,9 @@ def write_respec_documents(documents):
     documents_by_organisation_config = defaultdict(set)
     for document in documents:
         documents_by_variant.setdefault(respec_variant(document), document)
-        for config in document.get("organisation_configs", []):
-            key = (config.get("script", ""), config.get("domain", ""))
+        # try empty config
+        for config in document.get("organisation_configs", [{}]):
+            key = (config.get("script", "-"), config.get("domain", "-"))
             documents_by_organisation_config[key].add(document["location"])
 
     with open("respecdocuments.md", "w") as f:
@@ -1303,13 +1304,13 @@ Automatisch bijgewerkt op {}.
         f.write(
             """
 ## Organisatieconfiguraties  
-- {} / {}
-- exclusief `builds/respec-geonovum.js`
+- aantal documenten {}
 - IGNORED_REPOS: {}
+- exclusief `builds/respec-geonovum.js` (geen aparte config)
 
 | organisatieconfiguratie | domeinpad | documenten |
 | ----------------------- | --------- | ---------- |
-""".format(counts_by_org.total(), counts.total(), ", ".join(IGNORED_REPOS),)
+""".format(counts.total(), ", ".join(IGNORED_REPOS),)
         )
         organisation_config_rows = sorted(
             documents_by_organisation_config.items(),
