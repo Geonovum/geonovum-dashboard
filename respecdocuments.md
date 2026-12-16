@@ -10,9 +10,9 @@ Automatisch bijgewerkt op 2026-12-16.
 | respec-nlgov @ logius-standaarden.github.io (37.2.0) | 2 | logius-standaarden.github.io | 37.2.0 | https://logius-standaarden.github.io/publicatie/respec/builds/respec-nlgov.js |
 
 ## Organisatieconfiguraties  
-- 206 / 206
-- exclusief `builds/respec-geonovum.js`
-- IGNORED_REPOS: rost, geobag, docs.geostandaarden.nl
+- aantal documenten 206
+- IGNORED_REPOS: docs.geostandaarden.nl, rost, geobag
+- exclusief `builds/respec-geonovum.js` (geen aparte config)
 
 | organisatieconfiguratie | domeinpad | documenten |
 | ----------------------- | --------- | ---------- |
