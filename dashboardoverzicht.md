@@ -1,12 +1,12 @@
 # Dashboard overzicht
 
-Automatisch bijgewerkt op 2026-12-15.
+Automatisch bijgewerkt op 2026-12-16.
 
 <div class="dashboard-kpis">
 <div><strong>208</strong><span>repos</span></div>
 <div><strong>246</strong><span>ReSpec documenten</span></div>
 <div><strong>1303</strong><span>open issues</span></div>
-<div><strong>118</strong><span>open PR's</span></div>
+<div><strong>122</strong><span>open PR's</span></div>
 <div><strong>175 / 208 (84%)</strong><span>Pages repos</span></div>
 <div><strong>140 / 208 (67%)</strong><span>met workflow</span></div>
 </div>
@@ -76,14 +76,14 @@ Repos met de meeste open pull requests en issues.
 | Organisatie | repo | gezondheid | laatste wijziging | contact | open issues | open PR's |
 | ----------- | ---- | ---------- | ----------------- | ------- | ----------- | --------- |
 | Geonovum | [NL-ReSpec-workflows](https://github.com/Geonovum/NL-ReSpec-workflows) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-14 | [zoot-inge](https://github.com/zoot-inge) (commit) | 9 | 11 |
-| Geonovum | [standards-checker](https://github.com/Geonovum/standards-checker) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-09 | [joostfarla](https://github.com/joostfarla) (commit) | 3 | 7 |
-| Geonovum | [ogc-checker](https://github.com/Geonovum/ogc-checker) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-09 | [joostfarla](https://github.com/joostfarla) (commit) | 10 | 6 |
+| Geonovum | [standards-checker](https://github.com/Geonovum/standards-checker) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-09 | [joostfarla](https://github.com/joostfarla) (commit) | 3 | 10 |
+| Geonovum | [ogc-checker](https://github.com/Geonovum/ogc-checker) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-09 | [joostfarla](https://github.com/joostfarla) (commit) | 10 | 7 |
 | Geonovum | [DTaaS-Testbed2026-Phase2](https://github.com/Geonovum/DTaaS-Testbed2026-Phase2) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-11-27 | [NielsHoffmann](https://github.com/NielsHoffmann) (commit) | 0 | 6 |
 | Geonovum | [KP-APIs](https://github.com/Geonovum/KP-APIs) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-15 | [fterpstra](https://github.com/fterpstra) (commit) | 120 | 5 |
 | Geonovum | [gitcursus](https://github.com/Geonovum/gitcursus) | <span class="dashboard-badge dashboard-badge--warning">stil</span> | 2025-10-08 | [SilvyGEONOVUM](https://github.com/SilvyGEONOVUM) (commit) | 0 | 5 |
 | Geonovum | [IMGeo-dev](https://github.com/Geonovum/IMGeo-dev) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-11 | [zoot-inge](https://github.com/zoot-inge) (commit) | 180 | 4 |
 | Geonovum | [technisch-register-2019](https://github.com/Geonovum/technisch-register-2019) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-11-19 | [fterpstra](https://github.com/fterpstra) (commit) | 5 | 4 |
-| Geonovum | [imev-werkafspraken](https://github.com/Geonovum/imev-werkafspraken) | <span class="dashboard-badge dashboard-badge--attention">rustig</span> | 2026-05-26 | [PB-GNM](https://github.com/PB-GNM) (commit) | 0 | 4 |
+| Geonovum | [imev-werkafspraken](https://github.com/Geonovum/imev-werkafspraken) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-15 | [MVS11](https://github.com/MVS11) (commit) | 0 | 4 |
 | Geonovum | [imgeo-3d](https://github.com/Geonovum/imgeo-3d) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-09-30 | [RolfJonker](https://github.com/RolfJonker) (commit) | 0 | 4 |
 | Geonovum | [mim-metamodel](https://github.com/Geonovum/mim-metamodel) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-05 | [architolk](https://github.com/architolk) (commit) | 63 | 3 |
 | Geonovum | [workflow-build-runner](https://github.com/Geonovum/workflow-build-runner) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-11-09 | [zoot-inge](https://github.com/zoot-inge) (commit) | 3 | 3 |
