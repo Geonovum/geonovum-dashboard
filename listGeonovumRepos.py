@@ -378,7 +378,7 @@ def extract_respec_organisation_config_urls(html):
         config_path = urllib.parse.urlparse(candidate).path.lower()
         script_name = config_path.rsplit("/", 1)[-1]
         # "respec-geonovum.js" also contains config settings
-        if script_name in ("organisation-config.js", "organisatie-config.js", "geonovum-config.js"):
+        if script_name in ("organisation-config.js", "organisatie-config.js", "geonovum-config.js", "respec-geonovum.js"):
             config_urls.append(candidate)
             continue
         if "/respec/config/" in config_path and script_name.endswith("config.js"):
@@ -1273,9 +1273,8 @@ def write_respec_documents(documents):
     documents_by_organisation_config = defaultdict(set)
     for document in documents:
         documents_by_variant.setdefault(respec_variant(document), document)
-        # try empty config
-        for config in document.get("organisation_configs", [{}]):
-            key = (config.get("script", "-"), config.get("domain", "-"))
+        for config in document.get("organisation_configs", []):
+            key = (config.get("script", ""), config.get("domain", ""))
             documents_by_organisation_config[key].add(document["location"])
 
     with open("respecdocuments.md", "w") as f:
