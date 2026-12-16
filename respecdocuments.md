@@ -1,6 +1,7 @@
-# Welke versie van respec zit in welk repo
-
-Automatisch bijgewerkt op 2026-12-16.
+# Welke versie van respec zit in welk repo  
+- Automatisch bijgewerkt op 2026-12-16. 
+- Aantal documenten 206
+- IGNORED_REPOS: docs.geostandaarden.nl, geobag, rost
 
 | respec variant | aantal | bron | onderliggende ReSpec versie | script |
 | -------------- | ------ | ---- | --------------------------- | ------ |
@@ -9,10 +10,7 @@ Automatisch bijgewerkt op 2026-12-16.
 | https://www.w3.org/Tools/respec/respec-w3c @ www.w3.org | 2 | www.w3.org |  | https://www.w3.org/Tools/respec/respec-w3c |
 | respec-nlgov @ logius-standaarden.github.io (37.2.0) | 2 | logius-standaarden.github.io | 37.2.0 | https://logius-standaarden.github.io/publicatie/respec/builds/respec-nlgov.js |
 
-## Organisatieconfiguraties  
-- aantal documenten 206
-- IGNORED_REPOS: rost, docs.geostandaarden.nl, geobag
-- exclusief `builds/respec-geonovum.js` (geen aparte config)
+## Organisatieconfiguraties 
 
 | organisatieconfiguratie | domeinpad | documenten |
 | ----------------------- | --------- | ---------- |
