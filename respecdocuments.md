@@ -1,12 +1,12 @@
 # Welke versie van respec zit in welk repo  
-- Automatisch bijgewerkt op 2026-12-16. 
-- Aantal documenten 206
+- Automatisch bijgewerkt op 2026-12-17. 
+- Aantal documenten 207
 - IGNORED_REPOS: geobag, docs.geostandaarden.nl, rost
 
 | respec variant | aantal | bron | onderliggende ReSpec versie | script |
 | -------------- | ------ | ---- | --------------------------- | ------ |
-| respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | 148 | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js |
-| respec-geonovum @ tools.geostandaarden.nl (24.5.2) | 54 | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |
+| respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | 150 | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js |
+| respec-geonovum @ tools.geostandaarden.nl (24.5.2) | 53 | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |
 | respec-w3c @ www.w3.org | 2 | www.w3.org |  | https://www.w3.org/Tools/respec/respec-w3c |
 | respec-nlgov @ logius-standaarden.github.io (37.2.0) | 2 | logius-standaarden.github.io | 37.2.0 | https://logius-standaarden.github.io/publicatie/respec/builds/respec-nlgov.js |
 
@@ -14,8 +14,8 @@
 
 | organisatieconfiguratie | domeinpad | documenten |
 | ----------------------- | --------- | ---------- |
-| https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  | 116 |
-| https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  | 53 |
+| https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  | 118 |
+| https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  | 52 |
 | https://tools.geostandaarden.nl/respec/config/bro-config.js |  | 16 |
 | ../../media/respec/organisation-config.js |  | 4 |
 | ./js/organisatie-config.js |  | 2 |
@@ -32,7 +32,7 @@
 
 | organisatie | aantal documenten |
 | ----------- | ----------------- |
-| Geonovum | 180 |
+| Geonovum | 181 |
 | BROprogramma | 26 |
 
 ## organisatie respecvariants
@@ -76,7 +76,6 @@
 | [mim-metamodel](https://github.com/Geonovum/mim-metamodel/tree/main/modellen/fietsenwinkel) | respec-w3c @ www.w3.org | www.w3.org |  | https://www.w3.org/Tools/respec/respec-w3c |  |  |
 | [eu_regelingen_datastrategie](https://github.com/Geonovum/eu_regelingen_datastrategie) | respec-geonovum @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |
 | [geox](https://github.com/Geonovum/geox) | respec-geonovum @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |
-| [gimeg](https://github.com/Geonovum/gimeg) | respec-geonovum @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |
 | [gitcursus](https://github.com/Geonovum/gitcursus/tree/main/catalogus/bgt) | respec-geonovum @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |
 | [gitcursus](https://github.com/Geonovum/gitcursus/tree/main/catalogus/imgeo) | respec-geonovum @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |
 | [gitcursus](https://github.com/Geonovum/gitcursus/tree/main/implementatieplan) | respec-geonovum @ tools.geostandaarden.nl (24.5.2) | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  |
@@ -154,6 +153,7 @@
 | [geonovum-dashboard](https://github.com/Geonovum/geonovum-dashboard) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [geonovum-datatypen](https://github.com/Geonovum/geonovum-datatypen) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [geooptijd](https://github.com/Geonovum/geooptijd) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
+| [gimeg](https://github.com/Geonovum/gimeg) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [handreiking-rasterdata](https://github.com/Geonovum/handreiking-rasterdata) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [hr-3d-standaarden](https://github.com/Geonovum/hr-3d-standaarden) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [HR-CRS-Gebruik](https://github.com/Geonovum/HR-CRS-Gebruik) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
@@ -190,6 +190,7 @@
 | [kl-pmkl30](https://github.com/Geonovum/kl-pmkl30) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/publication/domain/kl//organisation-config.js | https://tools.geostandaarden.nl/publication/domain/kl/ |
 | [kl-PMKL30rc](https://github.com/Geonovum/kl-PMKL30rc) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | js/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/geen/ |
 | [kl-pmkl30rc2](https://github.com/Geonovum/kl-pmkl30rc2) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/publication/domain/kl//organisation-config.js | https://tools.geostandaarden.nl/publication/domain/kl/ |
+| [kp-apis-ADR-batching](https://github.com/Geonovum/kp-apis-ADR-batching) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [KP-APIs](https://github.com/Geonovum/KP-APIs/tree/master/API-strategie-modules/_template) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | ../../media/respec/organisation-config.js |  |
 | [KP-APIs](https://github.com/Geonovum/KP-APIs/tree/master/API-strategie-modules/access-control) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [KP-APIs](https://github.com/Geonovum/KP-APIs/tree/master/API-strategie-modules/batching) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | ../../media/respec/organisation-config.js |  |

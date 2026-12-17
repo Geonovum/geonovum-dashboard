@@ -1,24 +1,24 @@
 # Dashboard overzicht
 
-Automatisch bijgewerkt op 2026-12-16.
+Automatisch bijgewerkt op 2026-12-17.
 
 <div class="dashboard-kpis">
-<div><strong>206</strong><span>repos</span></div>
-<div><strong>206</strong><span>ReSpec documenten</span></div>
+<div><strong>207</strong><span>repos</span></div>
+<div><strong>207</strong><span>ReSpec documenten</span></div>
 <div><strong>1294</strong><span>open issues</span></div>
-<div><strong>112</strong><span>open PR's</span></div>
-<div><strong>173 / 206 (84%)</strong><span>Pages repos</span></div>
-<div><strong>140 / 206 (68%)</strong><span>met workflow</span></div>
+<div><strong>113</strong><span>open PR's</span></div>
+<div><strong>173 / 207 (84%)</strong><span>Pages repos</span></div>
+<div><strong>141 / 207 (68%)</strong><span>met workflow</span></div>
 </div>
 
 | Organisatie | repos |
 | ----------- | ----- |
-| Geonovum | 180 |
+| Geonovum | 181 |
 | BROprogramma | 26 |
 
 | GitHub team | repos |
 | ----------- | ----- |
-| GEEN GitHub team | 121 |
+| GEEN GitHub team | 122 |
 | [TPOD team](https://github.com/orgs/Geonovum/teams/tpod-team) | 13 |
 | [DSO CIM team](https://github.com/orgs/Geonovum/teams/dso-cim-team) | 11 |
 | [mim2.0](https://github.com/orgs/Geonovum/teams/mim2-0) | 10 |
@@ -61,11 +61,11 @@ Automatisch bijgewerkt op 2026-12-16.
 
 | Indicator | aantal | aandeel |
 | --------- | ------ | ------- |
-| Repos stiler dan 1 jaar | 61 | 30% |
+| Repos stiler dan 1 jaar | 61 | 29% |
 | Repos stiler dan 2 jaar | 19 | 9% |
 | Niet-ReSpec repos zonder SECURITY.md | 48 | 98% |
 | Niet-ReSpec repos zonder publiccode.yml | 45 | 92% |
-| ReSpec documenten met migratie-aandacht | 56 | 27% |
+| ReSpec documenten met migratie-aandacht | 55 | 27% |
 
 ## Actielijsten
 
@@ -95,7 +95,7 @@ Repos die afgelopen jaar zijn bijgewerkt, maar nog beheerbestanden missen.
 | Organisatie | repo | laatste wijziging | contact | beheerbestanden |
 | ----------- | ---- | ----------------- | ------- | --------------- |
 | Geonovum | [IoT-Workshop](https://github.com/Geonovum/IoT-Workshop) | 2026-12-09 | [fterpstra](https://github.com/fterpstra) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
-| BROprogramma | [generiek](https://github.com/BROprogramma/generiek) | 2026-11-09 | [theunissenr](https://github.com/theunissenr) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
+| BROprogramma | [generiek](https://github.com/BROprogramma/generiek) | 2026-12-17 | [jacobvosimpronotion](https://github.com/jacobvosimpronotion) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [imro-dev](https://github.com/Geonovum/imro-dev) | 2026-12-15 | [MVS11](https://github.com/MVS11) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [TPOD](https://github.com/Geonovum/TPOD) | 2026-11-13 | [RubenvanHarn](https://github.com/RubenvanHarn) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [imev](https://github.com/Geonovum/imev) | 2026-12-15 | [PalmJanssen](https://github.com/PalmJanssen) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
