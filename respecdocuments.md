@@ -1,7 +1,7 @@
 # Welke versie van respec zit in welk repo  
-- Automatisch bijgewerkt op 2026-12-18. 
+- Automatisch bijgewerkt op 2026-12-19. 
 - Aantal documenten 207
-- IGNORED_REPOS: geobag, docs.geostandaarden.nl, rost
+- IGNORED_REPOS: rost, docs.geostandaarden.nl, geobag
 
 | respec variant | aantal | bron | onderliggende ReSpec versie | script |
 | -------------- | ------ | ---- | --------------------------- | ------ |
