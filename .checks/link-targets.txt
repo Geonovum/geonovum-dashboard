@@ -125,6 +125,7 @@ https://geonovum.github.io/imkl2015-review/
 https://geonovum.github.io/imro/
 https://geonovum.github.io/inspire-handreiking/
 https://geonovum.github.io/iso-19107-datatypen/
+https://geonovum.github.io/kaders-Zicht-op-Nederland/
 https://geonovum.github.io/kl-PMKL30rc-intern/
 https://geonovum.github.io/kl-PMKL30rc/
 https://geonovum.github.io/kl-pmkl30/

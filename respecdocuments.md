@@ -1,11 +1,11 @@
 # Welke versie van respec zit in welk repo  
-- Automatisch bijgewerkt op 2026-12-23. 
-- Aantal documenten 207
-- IGNORED_REPOS: docs.geostandaarden.nl, geobag, rost
+- Automatisch bijgewerkt op 2026-12-24. 
+- Aantal documenten 208
+- IGNORED_REPOS: docs.geostandaarden.nl, rost, geobag
 
 | respec variant | aantal | bron | onderliggende ReSpec versie | script |
 | -------------- | ------ | ---- | --------------------------- | ------ |
-| respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | 150 | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js |
+| respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | 151 | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js |
 | respec-geonovum @ tools.geostandaarden.nl (24.5.2) | 53 | tools.geostandaarden.nl | 24.5.2 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |
 | respec-w3c @ www.w3.org | 2 | www.w3.org |  | https://www.w3.org/Tools/respec/respec-w3c |
 | respec-nlgov @ logius-standaarden.github.io (37.2.0) | 2 | logius-standaarden.github.io | 37.2.0 | https://logius-standaarden.github.io/publicatie/respec/builds/respec-nlgov.js |
@@ -14,7 +14,7 @@
 
 | organisatieconfiguratie | domeinpad | documenten |
 | ----------------------- | --------- | ---------- |
-| https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  | 118 |
+| https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  | 119 |
 | https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js |  | 52 |
 | https://tools.geostandaarden.nl/respec/config/bro-config.js |  | 16 |
 | ../../media/respec/organisation-config.js |  | 4 |
@@ -32,7 +32,7 @@
 
 | organisatie | aantal documenten |
 | ----------- | ----------------- |
-| Geonovum | 181 |
+| Geonovum | 182 |
 | BROprogramma | 26 |
 
 ## organisatie respecvariants
@@ -186,6 +186,7 @@
 | [IMX-ModelMapping](https://github.com/Geonovum/IMX-ModelMapping) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [inspire-handreiking](https://github.com/Geonovum/inspire-handreiking) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [iso-19107-datatypen](https://github.com/Geonovum/iso-19107-datatypen) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
+| [kaders-Zicht-op-Nederland](https://github.com/Geonovum/kaders-Zicht-op-Nederland) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [KBI-WOZ-advies](https://github.com/Geonovum/KBI-WOZ-advies) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/respec/config/geonovum-config.js |  |
 | [kl-pmkl30](https://github.com/Geonovum/kl-pmkl30) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | https://tools.geostandaarden.nl/publication/domain/kl//organisation-config.js | https://tools.geostandaarden.nl/publication/domain/kl/ |
 | [kl-PMKL30rc](https://github.com/Geonovum/kl-PMKL30rc) | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js | js/organisation-config.js | https://tools.geostandaarden.nl/publication/domain/geen/ |
