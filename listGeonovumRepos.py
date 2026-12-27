@@ -776,6 +776,7 @@ def batched(items, size):
 
 def list_org_repositories(org):
     repos = []
+    ignored = []
     page = 1
 
     while True:
@@ -789,6 +790,7 @@ def list_org_repositories(org):
             if repo.get("private") or repo.get("archived") or repo.get("disabled"):
                 continue
             if repo.get("name").lower() in IGNORED_REPOS:
+                ignored.append(repo)
                 continue
             repos.append(repo)
 
@@ -796,14 +798,17 @@ def list_org_repositories(org):
             break
         page += 1
 
-    return repos
+    return repos, ignored
 
 
 def list_repositories():
     repos = []
+    ignored = []
     for org in ORGS:
-        repos.extend(list_org_repositories(org))
-    return repos
+        repopos, ignonos = list_org_repositories(org)
+        repos.extend(repopos)
+        ignored.extend(ignonos)
+    return repos, ignored
 
 
 def repository_metadata(repos):
@@ -1266,7 +1271,7 @@ De tabellen zijn opgesplitst, zodat beheer, publicatie en releases apart te scan
             )
 
 
-def write_respec_documents(documents):
+def write_respec_documents(documents, ignored = True):
     counts = Counter(respec_variant(document) for document in documents)
     counts_by_org = Counter(document["location"].split("/")[3] for document in documents if document["location"].startswith("https://github.com/"))
     documents_by_variant = {}
@@ -1276,19 +1281,33 @@ def write_respec_documents(documents):
         for config in document.get("organisation_configs", []):
             key = (config.get("script", ""), config.get("domain", ""))
             documents_by_organisation_config[key].add(document["location"])
+    mode = "a"
+    if ignored:
+        mode = "w"
 
-    with open("respecdocuments.md", "w") as f:
-        f.write(
-            """# Welke versie van respec zit in welk repo  
+    with open("respecdocuments.md", mode) as f:
+        if ignored:
+            f.write(
+                """# Welke versie van ReSpec zit in welk repo  
 - Automatisch bijgewerkt op {}. 
+
+## repos niet in IGNORED_REPOS
 - Aantal documenten {}
 - IGNORED_REPOS: {}
-
-| respec variant | aantal | bron | onderliggende ReSpec versie | script |
-| -------------- | ------ | ---- | --------------------------- | ------ |
 """.format(date.today().isoformat(), counts.total(), ", ".join(IGNORED_REPOS))
-        )
+            )
+        else:
+            f.write(
+                """## repos in IGNORED_REPOS
+- Aantal documenten {}
+""".format(counts.total())
+            )
 
+        f.write(
+            """| ReSpec variant | aantal | bron | onderliggende ReSpec versie | script |
+| -------------- | ------ | ---- | --------------------------- | ------ |
+""")
+ 
         for variant, count in counts.most_common():
             document = documents_by_variant[variant]
             f.write(
@@ -1303,7 +1322,7 @@ def write_respec_documents(documents):
 
         f.write(
             """
-## Organisatieconfiguraties 
+### Organisatieconfiguraties 
 
 | organisatieconfiguratie | domeinpad | documenten |
 | ----------------------- | --------- | ---------- |
@@ -1334,7 +1353,7 @@ def write_respec_documents(documents):
 
         f.write(
             """
-## organisatie respecvariants
+### organisatie ReSpec-variants
 """
         )
 
@@ -1367,15 +1386,17 @@ def write_respec_documents(documents):
 
 
 def main():
-    repos = list_repositories()
+    repos, ignored = list_repositories()
     metadata_by_repo = repository_metadata(repos)
     flags_by_repo = repository_file_flags(repos)
     teams_by_repo = repository_teams(repos)
     documents = respec_documents(repos)
+    igno_docs = respec_documents(ignored)
     apply_management_profiles(flags_by_repo, documents)
     write_dashboard_summary(repos, metadata_by_repo, flags_by_repo, documents, teams_by_repo)
     write_dashboard(repos, metadata_by_repo, flags_by_repo, teams_by_repo)
-    write_respec_documents(documents)
+    write_respec_documents(documents, True)
+    write_respec_documents(igno_docs, False)
     write_pages_urls(repos)
 
 
