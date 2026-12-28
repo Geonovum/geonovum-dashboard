@@ -6,7 +6,7 @@ Automatisch bijgewerkt op 2026-12-28.
 <div><strong>207</strong><span>repos</span></div>
 <div><strong>208</strong><span>ReSpec documenten</span></div>
 <div><strong>1281</strong><span>open issues</span></div>
-<div><strong>128</strong><span>open PR's</span></div>
+<div><strong>129</strong><span>open PR's</span></div>
 <div><strong>174 / 207 (84%)</strong><span>Pages repos</span></div>
 <div><strong>142 / 207 (69%)</strong><span>met workflow</span></div>
 </div>
