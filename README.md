@@ -39,7 +39,7 @@ gegenereerde data:
 
 De overige Markdown-bestanden, zoals `informatiemodellen.md`,
 `conceptenbibliotheken.md` en `svn.md`, bevatten aanvullende
-dashboardsecties.
+dashboardsecties. [waar vandaan?]
 
 ## Automatische workflow
 

@@ -922,7 +922,10 @@ def write_pages_urls(repos):
 
 
 def repo_loc_link(repo, location):
-    return "[{}]({})".format(repo, location)
+    if repo == "docs.geostandaarden.nl":
+        return "[{}_{}]({})".format(repo, location.split("/")[6], location)
+    else
+        return "[{}]({})".format(repo, location)
 
 
 def repo_open_work(metadata):
@@ -1362,9 +1365,9 @@ def write_respec_documents(documents, ignored = True):
                 organisation = document["organization"]
                 f.write(
                     """
-### {}
+#### {}
 
-| repository_as_link | ReSpec_variant | bron | ReSpec versie | ReSpec_script_url | organisatieconfig | domeinpad |
+| repo_doc_path_as_link | ReSpec_variant | bron | ReSpec versie | ReSpec_script_url | organisatieconfig | domeinpad |
 | ---------- | -------------- | ---- | ------------- | ----------------- | ----------------- | --------- |
 """.format(table_text(organisation))
                 )

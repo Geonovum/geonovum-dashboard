@@ -95,7 +95,10 @@ jobs:
           fi
 
       - name: Generate HTML snapshot
-        run: npx respec --localhost --src index.html --out snapshot.html --timeout 60
+        run:  |
+          set -euo pipefail
+
+          npx --yes respec@37.3.2 --localhost --haltonerror --disable-sandbox --timeout 120 --src index.html --out snapshot.html
 
       - name: Prepare HTML for validation
         run: |
