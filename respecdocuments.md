@@ -3,7 +3,7 @@
 
 ## repos niet in IGNORED_REPOS
 - Aantal documenten 208
-- IGNORED_REPOS: docs.geostandaarden.nl, geobag, rost
+- IGNORED_REPOS: rost, geobag, docs.geostandaarden.nl
 | ReSpec variant | aantal | bron | onderliggende ReSpec versie | script |
 | -------------- | ------ | ---- | --------------------------- | ------ |
 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | 151 | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js |
