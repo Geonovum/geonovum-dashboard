@@ -1,9 +1,9 @@
 # Welke versie van ReSpec zit in welk repo  
-- Automatisch bijgewerkt op 2026-12-27. 
+- Automatisch bijgewerkt op 2026-12-28. 
 
 ## repos niet in IGNORED_REPOS
 - Aantal documenten 208
-- IGNORED_REPOS: rost, geobag, docs.geostandaarden.nl
+- IGNORED_REPOS: geobag, docs.geostandaarden.nl, rost
 | ReSpec variant | aantal | bron | onderliggende ReSpec versie | script |
 | -------------- | ------ | ---- | --------------------------- | ------ |
 | respec-nlgov @ gitdocumentatie.logius.nl (37.2.0) | 151 | gitdocumentatie.logius.nl | 37.2.0 | https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js |
