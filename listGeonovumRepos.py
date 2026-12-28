@@ -924,7 +924,7 @@ def write_pages_urls(repos):
 def repo_loc_link(repo, location):
     if repo == "docs.geostandaarden.nl":
         return "[{}_{}]({})".format(repo, location.split("/")[6], location)
-    else
+    else:
         return "[{}]({})".format(repo, location)
 
 
