@@ -6,8 +6,7 @@ env:
 jobs:
   build:
     name: Snapshot + Checks
-    # keep older ubuntu for now: ubuntu-22.04 respec failed
-    # try newer ubuntu-24.04 with node 24 and newer respec
+    # ubuntu-24.04 with node 24 and respec@37.3.2
     runs-on: ubuntu-24.04
     permissions:
       contents: write
