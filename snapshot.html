@@ -27,21 +27,22 @@ dfn{cursor:pointer}
   
   
   
+  
+  
+  
 <link rel="shortcut icon" type="image/x-icon" href="https://docs.geostandaarden.nl/media/Geonovum.ico">
-  
-  
-  
-  
-<title>Dashboard Geonovum informatiemodellen</title>
   
 
   
+
   
 <style>
-div.imageinfo img {max-width: none;}
-</style>
-  
-<style>
+
+    /* De volgende regel zorgt ervoor dat plaatjes uit Imvertor niet geschaald
+    worden, zodat de imagemap die op deze plaatjes zit werkt. */
+    div.imageinfo img {
+      max-width: none;
+    }
 
     :root {
       --dashboard-border: #d7dde5;
@@ -203,6 +204,7 @@ div.imageinfo img {max-width: none;}
   
 </style>
 
+<title>Dashboard Geonovum informatiemodellen</title>
 <style id="respec-mainstyle">
 @keyframes pop{
 0%{transform:scale(1,1)}
@@ -271,14 +273,6 @@ img.license{float:left;padding-right:5px;background:0 0}
     white-space: nowrap;
     z-index: 1;
     background-color: #80CC28;
-  }
-</style>
-<script type="text/javascript">
-   /* Any custom mermaid.js scripts will go here. */
-  </script>
-<style>
-
-  /* Any custom mermaid.js scripts will go here. */
   }
 </style>
 <script id="initialUserConfig" type="application/json">{
@@ -1509,7 +1503,7 @@ img.license{float:left;padding-right:5px;background:0 0}
     <h2>
       Geonovum Algemeen<br>
       Levend document
-      <time class="dt-published" datetime="2026-12-28">28 december 2026</time>
+      <time class="dt-published" datetime="2026-12-29">29 december 2026</time>
     </h2>
     <dl>
       
@@ -1549,17 +1543,17 @@ img.license{float:left;padding-right:5px;background:0 0}
           </p>
     <hr title="Separator for header">
   </div>
-<section id="abstract" class="introductory"><h2>Samenvatting</h2><p>Dit is een levend document met informatie over informatiemodellen binnen Geonovum.</p>
+  <section id="abstract" class="introductory"><h2>Samenvatting</h2><p>Dit is een levend document met informatie over informatiemodellen binnen Geonovum.</p>
 </section>
-<section id="sotd" class="introductory"><h2>Status van dit document</h2><p>Dit is een levend document dat regelmatig gewijzigd wordt.</p></section><nav id="toc"><h2 class="introductory" id="inhoudsopgave">Inhoudsopgave</h2><ol class="toc"><li class="tocline"><a class="tocxref" href="#abstract">Samenvatting</a></li><li class="tocline"><a class="tocxref" href="#sotd">Status van dit document</a></li><li class="tocline"><a class="tocxref" href="#dashboard-overzicht"><bdi class="secno">1. </bdi>Dashboard overzicht</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#actielijsten"><bdi class="secno">1.1 </bdi>Actielijsten</a></li></ol></li><li class="tocline"><a class="tocxref" href="#overzicht-informatiemodellen"><bdi class="secno">2. </bdi>Overzicht informatiemodellen</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#in-welke-projecten-beheren-we-informatiemodellen"><bdi class="secno">2.1 </bdi>In welke projecten beheren we informatiemodellen</a></li><li class="tocline"><a class="tocxref" href="#welke-modellen-hebben-we"><bdi class="secno">2.2 </bdi>Welke modellen hebben we</a></li></ol></li><li class="tocline"><a class="tocxref" href="#overzicht-conceptenbibliotheken"><bdi class="secno">3. </bdi>Overzicht conceptenbibliotheken</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#aandachtspunten"><bdi class="secno">3.1 </bdi>Aandachtspunten</a></li></ol></li><li class="tocline"><a class="tocxref" href="#modellen-in-subversion"><bdi class="secno">4. </bdi>Modellen in Subversion</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#acties"><bdi class="secno">4.1 </bdi>Acties</a></li><li class="tocline"><a class="tocxref" href="#in-de-mappen-zitten-beheerde-uml-modellen-in-bestanden"><bdi class="secno">4.2 </bdi>In de mappen zitten beheerde UML modellen in bestanden</a></li></ol></li><li class="tocline"><a class="tocxref" href="#welke-versie-van-respec-zit-in-welk-repo"><bdi class="secno">5. </bdi>Welke versie van ReSpec zit in welk repo</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#repos-niet-in-ignored_repos"><bdi class="secno">5.1 </bdi>repos niet in IGNORED_REPOS</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#organisatieconfiguraties"><bdi class="secno">5.1.1 </bdi>Organisatieconfiguraties</a></li><li class="tocline"><a class="tocxref" href="#organisatie-respec-variants"><bdi class="secno">5.1.2 </bdi>organisatie ReSpec-variants</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#broprogramma"><bdi class="secno">5.1.2.1 </bdi>BROprogramma</a></li><li class="tocline"><a class="tocxref" href="#geonovum"><bdi class="secno">5.1.2.2 </bdi>Geonovum</a></li></ol></li></ol></li><li class="tocline"><a class="tocxref" href="#repos-in-ignored_repos"><bdi class="secno">5.2 </bdi>repos in IGNORED_REPOS</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#organisatieconfiguraties-0"><bdi class="secno">5.2.1 </bdi>Organisatieconfiguraties</a></li><li class="tocline"><a class="tocxref" href="#organisatie-respec-variants-0"><bdi class="secno">5.2.2 </bdi>organisatie ReSpec-variants</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#geonovum-0"><bdi class="secno">5.2.2.1 </bdi>Geonovum</a></li></ol></li></ol></li></ol></li><li class="tocline"><a class="tocxref" href="#overzicht-github-repos"><bdi class="secno">6. </bdi>Overzicht GitHub repos</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#repo-beheer"><bdi class="secno">6.1 </bdi>Repo beheer</a></li><li class="tocline"><a class="tocxref" href="#publicatie-en-workflows"><bdi class="secno">6.2 </bdi>Publicatie en workflows</a></li><li class="tocline"><a class="tocxref" href="#releases"><bdi class="secno">6.3 </bdi>Releases</a></li><li class="tocline"><a class="tocxref" href="#beschrijvingen"><bdi class="secno">6.4 </bdi>Beschrijvingen</a></li></ol></li><li class="tocline"><a class="tocxref" href="#broken-links"><bdi class="secno">7. </bdi>Broken links</a></li></ol></nav>
+  <section id="sotd" class="introductory"><h2>Status van dit document</h2><p>Dit is een levend document dat regelmatig gewijzigd wordt.</p></section><nav id="toc"><h2 class="introductory" id="inhoudsopgave">Inhoudsopgave</h2><ol class="toc"><li class="tocline"><a class="tocxref" href="#abstract">Samenvatting</a></li><li class="tocline"><a class="tocxref" href="#sotd">Status van dit document</a></li><li class="tocline"><a class="tocxref" href="#dashboard-overzicht"><bdi class="secno">1. </bdi>Dashboard overzicht</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#actielijsten"><bdi class="secno">1.1 </bdi>Actielijsten</a></li></ol></li><li class="tocline"><a class="tocxref" href="#overzicht-informatiemodellen"><bdi class="secno">2. </bdi>Overzicht informatiemodellen</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#in-welke-projecten-beheren-we-informatiemodellen"><bdi class="secno">2.1 </bdi>In welke projecten beheren we informatiemodellen</a></li><li class="tocline"><a class="tocxref" href="#welke-modellen-hebben-we"><bdi class="secno">2.2 </bdi>Welke modellen hebben we</a></li></ol></li><li class="tocline"><a class="tocxref" href="#overzicht-conceptenbibliotheken"><bdi class="secno">3. </bdi>Overzicht conceptenbibliotheken</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#aandachtspunten"><bdi class="secno">3.1 </bdi>Aandachtspunten</a></li></ol></li><li class="tocline"><a class="tocxref" href="#modellen-in-subversion"><bdi class="secno">4. </bdi>Modellen in Subversion</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#acties"><bdi class="secno">4.1 </bdi>Acties</a></li><li class="tocline"><a class="tocxref" href="#in-de-mappen-zitten-beheerde-uml-modellen-in-bestanden"><bdi class="secno">4.2 </bdi>In de mappen zitten beheerde UML modellen in bestanden</a></li></ol></li><li class="tocline"><a class="tocxref" href="#welke-versie-van-respec-zit-in-welk-repo"><bdi class="secno">5. </bdi>Welke versie van ReSpec zit in welk repo</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#repos-niet-in-ignored_repos"><bdi class="secno">5.1 </bdi>repos niet in IGNORED_REPOS</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#organisatieconfiguraties"><bdi class="secno">5.1.1 </bdi>Organisatieconfiguraties</a></li><li class="tocline"><a class="tocxref" href="#organisatie-respec-variants"><bdi class="secno">5.1.2 </bdi>organisatie ReSpec-variants</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#broprogramma"><bdi class="secno">5.1.2.1 </bdi>BROprogramma</a></li><li class="tocline"><a class="tocxref" href="#geonovum"><bdi class="secno">5.1.2.2 </bdi>Geonovum</a></li></ol></li></ol></li><li class="tocline"><a class="tocxref" href="#repos-in-ignored_repos"><bdi class="secno">5.2 </bdi>repos in IGNORED_REPOS</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#organisatieconfiguraties-0"><bdi class="secno">5.2.1 </bdi>Organisatieconfiguraties</a></li><li class="tocline"><a class="tocxref" href="#organisatie-respec-variants-0"><bdi class="secno">5.2.2 </bdi>organisatie ReSpec-variants</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#geonovum-0"><bdi class="secno">5.2.2.1 </bdi>Geonovum</a></li></ol></li></ol></li></ol></li><li class="tocline"><a class="tocxref" href="#overzicht-github-repos"><bdi class="secno">6. </bdi>Overzicht GitHub repos</a><ol class="toc"><li class="tocline"><a class="tocxref" href="#repo-beheer"><bdi class="secno">6.1 </bdi>Repo beheer</a></li><li class="tocline"><a class="tocxref" href="#publicatie-en-workflows"><bdi class="secno">6.2 </bdi>Publicatie en workflows</a></li><li class="tocline"><a class="tocxref" href="#releases"><bdi class="secno">6.3 </bdi>Releases</a></li><li class="tocline"><a class="tocxref" href="#beschrijvingen"><bdi class="secno">6.4 </bdi>Beschrijvingen</a></li></ol></li><li class="tocline"><a class="tocxref" href="#broken-links"><bdi class="secno">7. </bdi>Broken links</a></li></ol></nav>
 
-<section id="dashboard-overzicht"><div class="header-wrapper"><h2 id="x1-dashboard-overzicht"><bdi class="secno">1. </bdi>Dashboard overzicht</h2><a class="self-link" href="#dashboard-overzicht" aria-label="Permalink for Section 1."></a></div>
-<p>Automatisch bijgewerkt op 2026-12-28.</p>
+  <section id="dashboard-overzicht"><div class="header-wrapper"><h2 id="x1-dashboard-overzicht"><bdi class="secno">1. </bdi>Dashboard overzicht</h2><a class="self-link" href="#dashboard-overzicht" aria-label="Permalink for Section 1."></a></div>
+<p>Automatisch bijgewerkt op 2026-12-29.</p>
 <div class="dashboard-kpis">
 <div><strong>207</strong><span>repos</span></div>
 <div><strong>208</strong><span>ReSpec documenten</span></div>
-<div><strong>1281</strong><span>open issues</span></div>
-<div><strong>129</strong><span>open PR's</span></div>
+<div><strong>1280</strong><span>open issues</span></div>
+<div><strong>133</strong><span>open PR's</span></div>
 <div><strong>174 / 207 (84%)</strong><span>Pages repos</span></div>
 <div><strong>142 / 207 (69%)</strong><span>met workflow</span></div>
 </div><table>
@@ -1802,20 +1796,20 @@ img.license{float:left;padding-right:5px;background:0 0}
 </tr>
 <tr>
 <td>Geonovum</td>
-<td><a href="https://github.com/Geonovum/ogc-checker">ogc-checker</a></td>
-<td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
-<td>2026-12-16</td>
-<td><a href="https://github.com/joostfarla">joostfarla</a> (commit)</td>
-<td>10</td>
-<td>6</td>
-</tr>
-<tr>
-<td>Geonovum</td>
 <td><a href="https://github.com/Geonovum/standards-checker">standards-checker</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-16</td>
 <td><a href="https://github.com/joostfarla">joostfarla</a> (commit)</td>
 <td>3</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Geonovum</td>
+<td><a href="https://github.com/Geonovum/ogc-checker">ogc-checker</a></td>
+<td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
+<td>2026-12-16</td>
+<td><a href="https://github.com/joostfarla">joostfarla</a> (commit)</td>
+<td>10</td>
 <td>6</td>
 </tr>
 <tr>
@@ -1943,7 +1937,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <tr>
 <td>Geonovum</td>
 <td><a href="https://github.com/Geonovum/presentatie_kennissessie_publicatieproces">presentatie_kennissessie_publicatieproces</a></td>
-<td>2026-12-22</td>
+<td>2026-12-28</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td><span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ...</td>
 </tr>
@@ -2082,7 +2076,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 </tr>
 </tbody></table>
 </section></section>
-<section id="overzicht-informatiemodellen"><div class="header-wrapper"><h2 id="x2-overzicht-informatiemodellen"><bdi class="secno">2. </bdi>Overzicht informatiemodellen</h2><a class="self-link" href="#overzicht-informatiemodellen" aria-label="Permalink for Section 2."></a></div>
+  <section id="overzicht-informatiemodellen"><div class="header-wrapper"><h2 id="x2-overzicht-informatiemodellen"><bdi class="secno">2. </bdi>Overzicht informatiemodellen</h2><a class="self-link" href="#overzicht-informatiemodellen" aria-label="Permalink for Section 2."></a></div>
 <section id="in-welke-projecten-beheren-we-informatiemodellen"><div class="header-wrapper"><h3 id="x2-1-in-welke-projecten-beheren-we-informatiemodellen"><bdi class="secno">2.1 </bdi>In welke projecten beheren we informatiemodellen</h3><a class="self-link" href="#in-welke-projecten-beheren-we-informatiemodellen" aria-label="Permalink for Section 2.1"></a></div>
 <table>
 <thead>
@@ -2730,7 +2724,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 </tr>
 </tbody></table>
 </section></section>
-<section id="overzicht-conceptenbibliotheken"><div class="header-wrapper"><h2 id="x3-overzicht-conceptenbibliotheken"><bdi class="secno">3. </bdi>Overzicht conceptenbibliotheken</h2><a class="self-link" href="#overzicht-conceptenbibliotheken" aria-label="Permalink for Section 3."></a></div>
+  <section id="overzicht-conceptenbibliotheken"><div class="header-wrapper"><h2 id="x3-overzicht-conceptenbibliotheken"><bdi class="secno">3. </bdi>Overzicht conceptenbibliotheken</h2><a class="self-link" href="#overzicht-conceptenbibliotheken" aria-label="Permalink for Section 3."></a></div>
 <div class="dashboard-table-filter"><label for="dashboard-table-filter-8">Filter tabel</label><input id="dashboard-table-filter-8" type="search" placeholder="Typ om rijen te filteren"><span aria-live="polite">41 / 41 rijen</span></div><table data-dashboard-filter-ready="true">
 <thead>
 <tr>
@@ -2955,7 +2949,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <li>Er is onduidelijkheid over of er versienummers in een conceptenbibliotheek moet.</li>
 </ul>
 </section></section>
-<section id="modellen-in-subversion"><div class="header-wrapper"><h2 id="x4-modellen-in-subversion"><bdi class="secno">4. </bdi>Modellen in Subversion</h2><a class="self-link" href="#modellen-in-subversion" aria-label="Permalink for Section 4."></a></div>
+  <section id="modellen-in-subversion"><div class="header-wrapper"><h2 id="x4-modellen-in-subversion"><bdi class="secno">4. </bdi>Modellen in Subversion</h2><a class="self-link" href="#modellen-in-subversion" aria-label="Permalink for Section 4."></a></div>
 <p>Dit zijn de mappen in <code>svn.geostandaarden.nl</code>. Aan iedere map is een team toegekend.</p>
 <div class="dashboard-table-filter"><label for="dashboard-table-filter-9">Filter tabel</label><input id="dashboard-table-filter-9" type="search" placeholder="Typ om rijen te filteren"><span aria-live="polite">22 / 22 rijen</span></div><table data-dashboard-filter-ready="true">
 <thead>
@@ -3491,14 +3485,14 @@ img.license{float:left;padding-right:5px;background:0 0}
 </tr>
 </tbody></table>
 </section></section>
-<section id="welke-versie-van-respec-zit-in-welk-repo"><div class="header-wrapper"><h2 id="x5-welke-versie-van-respec-zit-in-welk-repo"><bdi class="secno">5. </bdi>Welke versie van ReSpec zit in welk repo</h2><a class="self-link" href="#welke-versie-van-respec-zit-in-welk-repo" aria-label="Permalink for Section 5."></a></div>
+  <section id="welke-versie-van-respec-zit-in-welk-repo"><div class="header-wrapper"><h2 id="x5-welke-versie-van-respec-zit-in-welk-repo"><bdi class="secno">5. </bdi>Welke versie van ReSpec zit in welk repo</h2><a class="self-link" href="#welke-versie-van-respec-zit-in-welk-repo" aria-label="Permalink for Section 5."></a></div>
 <ul>
-<li>Automatisch bijgewerkt op 2026-12-28.</li>
+<li>Automatisch bijgewerkt op 2026-12-29.</li>
 </ul>
 <section id="repos-niet-in-ignored_repos"><div class="header-wrapper"><h3 id="x5-1-repos-niet-in-ignored_repos"><bdi class="secno">5.1 </bdi>repos niet in IGNORED_REPOS</h3><a class="self-link" href="#repos-niet-in-ignored_repos" aria-label="Permalink for Section 5.1"></a></div>
 <ul>
 <li>Aantal documenten 208</li>
-<li>IGNORED_REPOS: rost, geobag, docs.geostandaarden.nl<table>
+<li>IGNORED_REPOS: docs.geostandaarden.nl, geobag, rost<table>
 <thead>
 <tr>
 <th>ReSpec variant</th>
@@ -5622,7 +5616,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 </tr>
 </thead>
 <tbody><tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/eu/VerkenningDataspaces">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/eu/VerkenningDataspaces">docs.geostandaarden.nl eu</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5631,7 +5625,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/imev/cv-bd-IMEV-wijzigingsprotocol-20221212">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/imev/cv-bd-IMEV-wijzigingsprotocol-20221212">docs.geostandaarden.nl imev</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5640,7 +5634,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/imev/def-bd-IMEV-wijzigingsprotocol-20230208">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/imev/def-bd-IMEV-wijzigingsprotocol-20230208">docs.geostandaarden.nl imev</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5649,7 +5643,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/imev/vv-bd-IMEV-wijzigingsprotocol-20230208">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/imev/vv-bd-IMEV-wijzigingsprotocol-20230208">docs.geostandaarden.nl imev</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5658,7 +5652,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/img/cv-bd-IMG-wijzigingsprotocol-20221114">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/img/cv-bd-IMG-wijzigingsprotocol-20221114">docs.geostandaarden.nl img</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5667,7 +5661,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/cv-wa-waTAMomver-20221114">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/cv-wa-waTAMomver-20221114">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5676,7 +5670,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/cv-wa-waTAMpbesluit-20221114">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/cv-wa-waTAMpbesluit-20221114">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5685,7 +5679,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/cv-wa-waTAMreaint-20221114">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/cv-wa-waTAMreaint-20221114">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5694,7 +5688,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/cv-wa-waTAMvbbesluit-20221114">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/cv-wa-waTAMvbbesluit-20221114">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5703,7 +5697,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-doo-20221216">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-doo-20221216">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5712,7 +5706,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-doo-20240403">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-doo-20240403">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5721,7 +5715,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMomplan-20220907">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMomplan-20220907">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5730,7 +5724,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMomplan-20230530">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMomplan-20230530">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5739,7 +5733,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMomplan-20240110">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMomplan-20240110">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5748,7 +5742,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMomplan-20251216">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMomplan-20251216">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5757,7 +5751,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMomver-20230313">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMomver-20230313">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5766,7 +5760,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMomver-20230530">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMomver-20230530">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5775,7 +5769,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMomver-20240110">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMomver-20240110">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5784,7 +5778,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMomver-20251216">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMomver-20251216">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5793,7 +5787,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMpbesluit-20230510">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMpbesluit-20230510">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5802,7 +5796,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMpbesluit-20240110">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMpbesluit-20240110">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5811,7 +5805,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMpbesluit-20251216">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-hr-HRTAMpbesluit-20251216">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5820,7 +5814,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-pr-PRPCP2008-20221215">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-pr-PRPCP2008-20221215">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5829,7 +5823,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-pr-PRPCP2008-20231220">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-pr-PRPCP2008-20231220">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5838,7 +5832,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-pr-STRI2006-20221215">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-pr-STRI2006-20221215">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5847,7 +5841,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waBEVRP-20140101">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waBEVRP-20140101">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5856,7 +5850,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waCHWbp-20160324">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waCHWbp-20160324">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5865,7 +5859,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waCHWbp-20231220">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waCHWbp-20231220">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5874,7 +5868,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waIMROPT-20130611">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waIMROPT-20130611">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5883,7 +5877,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waSTRIIMRO-20180901">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waSTRIIMRO-20180901">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5892,7 +5886,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waSTRIxml-20130611">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waSTRIxml-20130611">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5901,7 +5895,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMinstr-20230510">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMinstr-20230510">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5910,7 +5904,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMinstr-20240110">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMinstr-20240110">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5919,7 +5913,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMomplan-20220907">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMomplan-20220907">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5928,7 +5922,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMomplan-20230530">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMomplan-20230530">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5937,7 +5931,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMomplan-20240110">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMomplan-20240110">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5946,7 +5940,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMomplan-20251216">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMomplan-20251216">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5955,7 +5949,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMomver-20221212">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMomver-20221212">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5964,7 +5958,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMomver-20230530">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMomver-20230530">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5973,7 +5967,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMomver-20240110">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMomver-20240110">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5982,7 +5976,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMpbesluit-20221212">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMpbesluit-20221212">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -5991,7 +5985,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMpbesluit-20230530">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMpbesluit-20230530">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -6000,7 +5994,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMpbesluit-20240110">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMpbesluit-20240110">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -6009,7 +6003,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMpbesluit-20251216">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMpbesluit-20251216">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -6018,7 +6012,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMreaint-20221212">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMreaint-20221212">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -6027,7 +6021,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMreaint-20230530">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMreaint-20230530">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -6036,7 +6030,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMreaint-20240110">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMreaint-20240110">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -6045,7 +6039,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMreaint-20251216">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMreaint-20251216">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -6054,7 +6048,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMvbbesluit-20221212">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMvbbesluit-20221212">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -6063,7 +6057,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMvbbesluit-20230530">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMvbbesluit-20230530">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -6072,7 +6066,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMvbbesluit-20240110">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMvbbesluit-20240110">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -6081,7 +6075,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMvbbesluit-20251216">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/def-wa-waTAMvbbesluit-20251216">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -6090,7 +6084,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/STRI2006">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/STRI2006">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -6099,7 +6093,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/waBEVRP">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/waBEVRP">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -6108,7 +6102,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/waIMROPT">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/waIMROPT">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -6117,7 +6111,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/waSTRIIMRO">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/waSTRIIMRO">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -6126,7 +6120,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/waSTRIxml">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/ro/waSTRIxml">docs.geostandaarden.nl ro</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -6135,7 +6129,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/vtm/cv-al-vrk-20211125">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/vtm/cv-al-vrk-20211125">docs.geostandaarden.nl vtm</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -6144,7 +6138,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/vtm/vrk">docs.geostandaarden.nl_main</a></td>
+<td><a href="https://github.com/Geonovum/docs.geostandaarden.nl/tree/main/vtm/vrk">docs.geostandaarden.nl vtm</a></td>
 <td>respec-geonovum @ tools.geostandaarden.nl (24.5.2)</td>
 <td>tools.geostandaarden.nl</td>
 <td>24.5.2</td>
@@ -6514,7 +6508,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 </tr>
 </tbody></table>
 </section></section></section></section>
-<section id="overzicht-github-repos"><div class="header-wrapper"><h2 id="x6-overzicht-github-repos"><bdi class="secno">6. </bdi>Overzicht GitHub repos</h2><a class="self-link" href="#overzicht-github-repos" aria-label="Permalink for Section 6."></a></div>
+  <section id="overzicht-github-repos"><div class="header-wrapper"><h2 id="x6-overzicht-github-repos"><bdi class="secno">6. </bdi>Overzicht GitHub repos</h2><a class="self-link" href="#overzicht-github-repos" aria-label="Permalink for Section 6."></a></div>
 <p>Op dit dashboard zie je in een oogopslag alle openbare niet-gearchiveerde GitHub repositories van Geonovum en BROprogramma.</p>
 <p>De tabellen zijn opgesplitst, zodat beheer, publicatie en releases apart te scannen zijn.</p>
 <section id="repo-beheer"><div class="header-wrapper"><h3 id="x6-1-repo-beheer"><bdi class="secno">6.1 </bdi>Repo beheer</h3><a class="self-link" href="#repo-beheer" aria-label="Permalink for Section 6.1"></a></div>
@@ -6539,7 +6533,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/metadata-team">Metadata team</a></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-08-14</td>
-<td>501</td>
+<td>502</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>14</td>
 <td>1</td>
@@ -6551,7 +6545,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/metadata-team">Metadata team</a></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-08-14</td>
-<td>501</td>
+<td>502</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>5</td>
 <td>1</td>
@@ -6563,7 +6557,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/imkl-team">IMKL Team</a></td>
 <td><span class="dashboard-badge dashboard-badge--danger">slapend</span></td>
 <td>2024-12-04</td>
-<td>754</td>
+<td>755</td>
 <td><a href="https://github.com/PalmJanssen">PalmJanssen</a> (commit)</td>
 <td>31</td>
 <td>0</td>
@@ -6575,7 +6569,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/raamwerkgeostandaarden">RaamwerkGeostandaarden</a>, <a href="https://github.com/orgs/Geonovum/teams/ro-beheerteam">ro-beheerteam</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-15</td>
-<td>13</td>
+<td>14</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -6587,7 +6581,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/ro-beheerteam">ro-beheerteam</a>, <a href="https://github.com/orgs/Geonovum/teams/technisch-register">technisch register</a></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-08-14</td>
-<td>501</td>
+<td>502</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -6599,7 +6593,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/imgeo-team">IMGeo team</a>, <a href="https://github.com/orgs/Geonovum/teams/technisch-register">technisch register</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-11</td>
-<td>17</td>
+<td>18</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -6611,7 +6605,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/etf-validatie-projecten-nl">ETF Validatie projecten NL</a></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-01-08</td>
-<td>719</td>
+<td>720</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>22</td>
 <td>0</td>
@@ -6623,7 +6617,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/ro-beheerteam">ro-beheerteam</a>, <a href="https://github.com/orgs/Geonovum/teams/technisch-register">technisch register</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-15</td>
-<td>13</td>
+<td>14</td>
 <td><a href="https://github.com/MVS11">MVS11</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -6635,7 +6629,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/imgeo-team">IMGeo team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-23</td>
-<td>5</td>
+<td>6</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>180</td>
 <td>4</td>
@@ -6647,7 +6641,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-15</td>
-<td>13</td>
+<td>14</td>
 <td><a href="https://github.com/fterpstra">fterpstra</a> (commit)</td>
 <td>120</td>
 <td>5</td>
@@ -6659,7 +6653,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/respec-team">ReSpec team</a></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-10-15</td>
-<td>439</td>
+<td>440</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>5</td>
 <td>0</td>
@@ -6671,7 +6665,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--danger">slapend</span></td>
 <td>2024-04-23</td>
-<td>979</td>
+<td>980</td>
 <td><a href="https://github.com/PalmJanssen">PalmJanssen</a> (commit)</td>
 <td>3</td>
 <td>0</td>
@@ -6683,7 +6677,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/mim-team">MIM team</a></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-10-16</td>
-<td>438</td>
+<td>439</td>
 <td><a href="https://github.com/architolk">architolk</a> (commit)</td>
 <td>260</td>
 <td>0</td>
@@ -6695,7 +6689,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/basisprogramma-team">Basisprogramma team</a></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-06-04</td>
-<td>572</td>
+<td>573</td>
 <td><a href="https://github.com/TanjaRonzhina">TanjaRonzhina</a> (commit)</td>
 <td>2</td>
 <td>1</td>
@@ -6707,7 +6701,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/dso-team">DSO team</a>, <a href="https://github.com/orgs/Geonovum/teams/tpod-team">TPOD team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-13</td>
-<td>45</td>
+<td>46</td>
 <td><a href="https://github.com/RubenvanHarn">RubenvanHarn</a> (commit)</td>
 <td>1</td>
 <td>0</td>
@@ -6719,7 +6713,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/img-team">IMG team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-18</td>
-<td>40</td>
+<td>41</td>
 <td><a href="https://github.com/PB-GNM">PB-GNM</a> (commit)</td>
 <td>9</td>
 <td>0</td>
@@ -6731,7 +6725,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-10-10</td>
-<td>444</td>
+<td>445</td>
 <td><a href="https://github.com/lvdbrink">lvdbrink</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -6743,7 +6737,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-19</td>
-<td>39</td>
+<td>40</td>
 <td><a href="https://github.com/fterpstra">fterpstra</a> (commit)</td>
 <td>5</td>
 <td>4</td>
@@ -6755,7 +6749,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-03-19</td>
-<td>284</td>
+<td>285</td>
 <td><a href="https://github.com/PalmJanssen">PalmJanssen</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -6767,7 +6761,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-03-26</td>
-<td>277</td>
+<td>278</td>
 <td><a href="https://github.com/NielsHoffmann">NielsHoffmann</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -6779,7 +6773,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/dso-team">DSO team</a></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-09-09</td>
-<td>475</td>
+<td>476</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -6791,7 +6785,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-05</td>
-<td>53</td>
+<td>54</td>
 <td><a href="https://github.com/gn-bot">gn-bot</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -6803,7 +6797,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-09-24</td>
-<td>95</td>
+<td>96</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>3</td>
 <td>1</td>
@@ -6815,7 +6809,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/imkl-team">IMKL Team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-20</td>
-<td>38</td>
+<td>39</td>
 <td><a href="https://github.com/PalmJanssen">PalmJanssen</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -6827,7 +6821,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-10-15</td>
-<td>74</td>
+<td>75</td>
 <td><a href="https://github.com/cocorulinda">cocorulinda</a> (commit)</td>
 <td>10</td>
 <td>0</td>
@@ -6839,7 +6833,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-10-14</td>
-<td>440</td>
+<td>441</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>1</td>
 <td>0</td>
@@ -6851,7 +6845,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-04-25</td>
-<td>612</td>
+<td>613</td>
 <td><a href="https://github.com/RolfJonker">RolfJonker</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -6863,7 +6857,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-10-23</td>
-<td>431</td>
+<td>432</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>2</td>
 <td>0</td>
@@ -6875,7 +6869,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-16</td>
-<td>12</td>
+<td>13</td>
 <td><a href="https://github.com/PB-GNM">PB-GNM</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -6887,7 +6881,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/imev-team">IMEV team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-21</td>
-<td>7</td>
+<td>8</td>
 <td><a href="https://github.com/PB-GNM">PB-GNM</a> (commit)</td>
 <td>1</td>
 <td>1</td>
@@ -6899,7 +6893,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-08-07</td>
-<td>143</td>
+<td>144</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>1</td>
 <td>0</td>
@@ -6911,7 +6905,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/hr-crs-gebruik_admin">HR-CRS-Gebruik_admin</a></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-08-08</td>
-<td>507</td>
+<td>508</td>
 <td><a href="https://github.com/lvdbrink">lvdbrink</a> (commit)</td>
 <td>3</td>
 <td>0</td>
@@ -6923,7 +6917,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/ogc-api-testbed-admins">ogc-api-testbed-admins</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-18</td>
-<td>40</td>
+<td>41</td>
 <td><a href="https://github.com/PB-GNM">PB-GNM</a> (commit)</td>
 <td>7</td>
 <td>0</td>
@@ -6935,7 +6929,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-03-10</td>
-<td>293</td>
+<td>294</td>
 <td><a href="https://github.com/tontb">tontb</a> (commit)</td>
 <td>1</td>
 <td>1</td>
@@ -6947,7 +6941,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/standaardenbeheerplanteam">Standaardenbeheerplanteam</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-10-15</td>
-<td>74</td>
+<td>75</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>1</td>
 <td>0</td>
@@ -6959,7 +6953,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/standaardenbeheerplanteam">Standaardenbeheerplanteam</a></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-06-26</td>
-<td>185</td>
+<td>186</td>
 <td><a href="https://github.com/lvdbrink">lvdbrink</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -6971,7 +6965,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/raamwerkgeostandaarden">RaamwerkGeostandaarden</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-09-23</td>
-<td>96</td>
+<td>97</td>
 <td><a href="https://github.com/lvdbrink">lvdbrink</a> (commit)</td>
 <td>2</td>
 <td>1</td>
@@ -6983,7 +6977,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/dso-team">DSO team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-10-21</td>
-<td>68</td>
+<td>69</td>
 <td><a href="https://github.com/ADorrepaal">ADorrepaal</a> (commit)</td>
 <td>4</td>
 <td>2</td>
@@ -6995,7 +6989,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/dso-team">DSO team</a>, <a href="https://github.com/orgs/Geonovum/teams/tpod-team">TPOD team</a></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-06-30</td>
-<td>181</td>
+<td>182</td>
 <td><a href="https://github.com/ArjanDorrepaal">ArjanDorrepaal</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -7007,7 +7001,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-10-23</td>
-<td>431</td>
+<td>432</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>11</td>
 <td>0</td>
@@ -7019,7 +7013,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/disgeo-implementatie">disgeo-implementatie</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-03</td>
-<td>55</td>
+<td>56</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7031,7 +7025,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/basisprogramma-team">Basisprogramma team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-08-25</td>
-<td>125</td>
+<td>126</td>
 <td><a href="https://github.com/PalmJanssen">PalmJanssen</a> (commit)</td>
 <td>9</td>
 <td>2</td>
@@ -7043,7 +7037,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-03-18</td>
-<td>285</td>
+<td>286</td>
 <td><a href="https://github.com/gn-bot">gn-bot</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7055,7 +7049,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/img-team">IMG team</a></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-11-19</td>
-<td>404</td>
+<td>405</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7067,7 +7061,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-15</td>
-<td>13</td>
+<td>14</td>
 <td><a href="https://github.com/MVS11">MVS11</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7079,7 +7073,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-18</td>
-<td>10</td>
+<td>11</td>
 <td><a href="https://github.com/PalmJanssen">PalmJanssen</a> (commit)</td>
 <td>1</td>
 <td>0</td>
@@ -7091,7 +7085,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/imev-team">IMEV team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-21</td>
-<td>7</td>
+<td>8</td>
 <td><a href="https://github.com/PalmJanssen">PalmJanssen</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7103,7 +7097,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--danger">slapend</span></td>
 <td>2024-05-06</td>
-<td>966</td>
+<td>967</td>
 <td><a href="https://github.com/adbgnm">adbgnm</a> (commit)</td>
 <td>24</td>
 <td>1</td>
@@ -7115,7 +7109,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/wau">WaU</a></td>
 <td><span class="dashboard-badge dashboard-badge--danger">slapend</span></td>
 <td>2024-09-20</td>
-<td>829</td>
+<td>830</td>
 <td><a href="https://github.com/joostfarla">joostfarla</a> (commit)</td>
 <td>3</td>
 <td>0</td>
@@ -7127,7 +7121,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/dso-cim-team">DSO CIM team</a>, <a href="https://github.com/orgs/Geonovum/teams/dso-team">DSO team</a>, <a href="https://github.com/orgs/Geonovum/teams/tpod-team">TPOD team</a></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-06-17</td>
-<td>194</td>
+<td>195</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7139,7 +7133,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/dso-cim-team">DSO CIM team</a>, <a href="https://github.com/orgs/Geonovum/teams/dso-team">DSO team</a>, <a href="https://github.com/orgs/Geonovum/teams/tpod-team">TPOD team</a></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-03-20</td>
-<td>283</td>
+<td>284</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7151,7 +7145,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/dso-cim-team">DSO CIM team</a>, <a href="https://github.com/orgs/Geonovum/teams/dso-team">DSO team</a>, <a href="https://github.com/orgs/Geonovum/teams/tpod-team">TPOD team</a></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-06-17</td>
-<td>194</td>
+<td>195</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7163,7 +7157,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/dso-cim-team">DSO CIM team</a>, <a href="https://github.com/orgs/Geonovum/teams/dso-team">DSO team</a>, <a href="https://github.com/orgs/Geonovum/teams/tpod-team">TPOD team</a></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-06-17</td>
-<td>194</td>
+<td>195</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>1</td>
 <td>0</td>
@@ -7175,7 +7169,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/dso-cim-team">DSO CIM team</a>, <a href="https://github.com/orgs/Geonovum/teams/dso-team">DSO team</a>, <a href="https://github.com/orgs/Geonovum/teams/tpod-team">TPOD team</a></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-03-20</td>
-<td>283</td>
+<td>284</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7187,7 +7181,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/basisprogramma-team">Basisprogramma team</a>, <a href="https://github.com/orgs/Geonovum/teams/iedereen">Iedereen</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-22</td>
-<td>6</td>
+<td>7</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7199,7 +7193,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/dso-cim-team">DSO CIM team</a>, <a href="https://github.com/orgs/Geonovum/teams/tpod-team">TPOD team</a></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-06-16</td>
-<td>195</td>
+<td>196</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7211,7 +7205,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/dso-cim-team">DSO CIM team</a>, <a href="https://github.com/orgs/Geonovum/teams/tpod-team">TPOD team</a></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-03-20</td>
-<td>283</td>
+<td>284</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7223,7 +7217,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/dso-cim-team">DSO CIM team</a>, <a href="https://github.com/orgs/Geonovum/teams/tpod-team">TPOD team</a></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-03-20</td>
-<td>283</td>
+<td>284</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7235,7 +7229,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/dso-cim-team">DSO CIM team</a>, <a href="https://github.com/orgs/Geonovum/teams/tpod-team">TPOD team</a></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-04-18</td>
-<td>619</td>
+<td>620</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7247,7 +7241,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/dso-cim-team">DSO CIM team</a>, <a href="https://github.com/orgs/Geonovum/teams/tpod-team">TPOD team</a></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-03-20</td>
-<td>283</td>
+<td>284</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7259,7 +7253,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/dso-cim-team">DSO CIM team</a>, <a href="https://github.com/orgs/Geonovum/teams/tpod-team">TPOD team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-12</td>
-<td>46</td>
+<td>47</td>
 <td><a href="https://github.com/ADorrepaal">ADorrepaal</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -7271,7 +7265,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/eu-team">EU team</a></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-04-15</td>
-<td>257</td>
+<td>258</td>
 <td><a href="https://github.com/PB-GNM">PB-GNM</a> (commit)</td>
 <td>3</td>
 <td>0</td>
@@ -7283,7 +7277,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-16</td>
-<td>12</td>
+<td>13</td>
 <td><a href="https://github.com/joostfarla">joostfarla</a> (commit)</td>
 <td>10</td>
 <td>6</td>
@@ -7295,7 +7289,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-09-19</td>
-<td>100</td>
+<td>101</td>
 <td><a href="https://github.com/lathoub">lathoub</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7307,7 +7301,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/eu-team">EU team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-16</td>
-<td>12</td>
+<td>13</td>
 <td><a href="https://github.com/idevisser">idevisser</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7319,7 +7313,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-10-06</td>
-<td>83</td>
+<td>84</td>
 <td><a href="https://github.com/NielsHoffmann">NielsHoffmann</a> (commit)</td>
 <td>35</td>
 <td>0</td>
@@ -7331,7 +7325,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-08-28</td>
-<td>487</td>
+<td>488</td>
 <td><a href="https://github.com/MichelGrothe">MichelGrothe</a> (commit)</td>
 <td>1</td>
 <td>0</td>
@@ -7343,7 +7337,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--danger">slapend</span></td>
 <td>2024-09-27</td>
-<td>822</td>
+<td>823</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7355,7 +7349,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/digital-twins-team">Digital Twins team</a>, <a href="https://github.com/orgs/Geonovum/teams/nldt-architectuur">NLDT-Architectuur</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-09-14</td>
-<td>105</td>
+<td>106</td>
 <td><a href="https://github.com/NielsHoffmann">NielsHoffmann</a> (commit)</td>
 <td>13</td>
 <td>0</td>
@@ -7367,7 +7361,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-12</td>
-<td>46</td>
+<td>47</td>
 <td><a href="https://github.com/RolfJonker">RolfJonker</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7379,9 +7373,9 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/nl-sbb">NL-SBB</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-27</td>
-<td>31</td>
+<td>32</td>
 <td><a href="https://github.com/fterpstra">fterpstra</a> (commit)</td>
-<td>34</td>
+<td>33</td>
 <td>0</td>
 <td><span class="dashboard-badge dashboard-badge--attention">1/3</span> mist LICENSE, CODEOWNERS</td>
 </tr>
@@ -7391,7 +7385,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/raamwerkgeostandaarden">RaamwerkGeostandaarden</a></td>
 <td><span class="dashboard-badge dashboard-badge--danger">slapend</span></td>
 <td>2024-12-11</td>
-<td>747</td>
+<td>748</td>
 <td><a href="https://github.com/lvdbrink">lvdbrink</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7403,7 +7397,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/imkl-team">IMKL Team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-10-08</td>
-<td>81</td>
+<td>82</td>
 <td><a href="https://github.com/PalmJanssen">PalmJanssen</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7415,7 +7409,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-07-23</td>
-<td>523</td>
+<td>524</td>
 <td><a href="https://github.com/gwolbers">gwolbers</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7427,7 +7421,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--danger">slapend</span></td>
 <td>2024-09-25</td>
-<td>824</td>
+<td>825</td>
 <td><a href="https://github.com/GN-BOT-WORKFLOW">GN-BOT-WORKFLOW</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7439,7 +7433,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--danger">slapend</span></td>
 <td>2024-08-02</td>
-<td>878</td>
+<td>879</td>
 <td><a href="https://github.com/lvdbrink">lvdbrink</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7451,7 +7445,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--danger">slapend</span></td>
 <td>2024-08-02</td>
-<td>878</td>
+<td>879</td>
 <td><a href="https://github.com/lvdbrink">lvdbrink</a> (commit)</td>
 <td>1</td>
 <td>0</td>
@@ -7463,7 +7457,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--danger">slapend</span></td>
 <td>2024-09-30</td>
-<td>819</td>
+<td>820</td>
 <td><a href="https://github.com/PalmJanssen">PalmJanssen</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7475,7 +7469,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--danger">slapend</span></td>
 <td>2024-10-01</td>
-<td>818</td>
+<td>819</td>
 <td><a href="https://github.com/PalmJanssen">PalmJanssen</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7487,7 +7481,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-07</td>
-<td>21</td>
+<td>22</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>2</td>
 <td>1</td>
@@ -7499,7 +7493,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-03</td>
-<td>55</td>
+<td>56</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>4</td>
 <td>0</td>
@@ -7511,7 +7505,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-16</td>
-<td>42</td>
+<td>43</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>1</td>
 <td>0</td>
@@ -7523,7 +7517,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-12-22</td>
-<td>371</td>
+<td>372</td>
 <td><a href="https://github.com/NielsHoffmann">NielsHoffmann</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7535,7 +7529,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/dtaas-team">DTAAS team</a></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-05-15</td>
-<td>592</td>
+<td>593</td>
 <td><a href="https://github.com/RolfJonker">RolfJonker</a> (commit)</td>
 <td>48</td>
 <td>0</td>
@@ -7547,7 +7541,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-09-24</td>
-<td>95</td>
+<td>96</td>
 <td><a href="https://github.com/MichelGrothe">MichelGrothe</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7559,7 +7553,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--danger">slapend</span></td>
 <td>2024-12-09</td>
-<td>749</td>
+<td>750</td>
 <td><a href="https://github.com/PalmJanssen">PalmJanssen</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7571,7 +7565,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-13</td>
-<td>45</td>
+<td>46</td>
 <td><a href="https://github.com/RubenvanHarn">RubenvanHarn</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7583,7 +7577,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/digital-twins-team">Digital Twins team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-07</td>
-<td>21</td>
+<td>22</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>4</td>
 <td>0</td>
@@ -7595,7 +7589,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/architectuur-team">Architectuur team</a></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-02-19</td>
-<td>312</td>
+<td>313</td>
 <td><a href="https://github.com/NielsHoffmann">NielsHoffmann</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7607,7 +7601,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/ibro-team">IBRO team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-09</td>
-<td>19</td>
+<td>20</td>
 <td><a href="https://github.com/lvdbrink">lvdbrink</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7619,7 +7613,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/visiedocumentteam">visiedocumentteam</a></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-10-10</td>
-<td>444</td>
+<td>445</td>
 <td><a href="https://github.com/lvdbrink">lvdbrink</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7631,7 +7625,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-10-10</td>
-<td>444</td>
+<td>445</td>
 <td><a href="https://github.com/lvdbrink">lvdbrink</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7643,7 +7637,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/mim2-0">mim2.0</a></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-10-21</td>
-<td>433</td>
+<td>434</td>
 <td><a href="https://github.com/PalmJanssen">PalmJanssen</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7655,7 +7649,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-10-22</td>
-<td>67</td>
+<td>68</td>
 <td><a href="https://github.com/architolk">architolk</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7667,7 +7661,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/mim-metamodel-werkgroep">MIM metamodel werkgroep</a>, <a href="https://github.com/orgs/Geonovum/teams/mim2-0">mim2.0</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-17</td>
-<td>11</td>
+<td>12</td>
 <td><a href="https://github.com/PalmJanssen">PalmJanssen</a> (commit)</td>
 <td>63</td>
 <td>4</td>
@@ -7679,7 +7673,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/mim2-0">mim2.0</a></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-08-25</td>
-<td>490</td>
+<td>491</td>
 <td><a href="https://github.com/architolk">architolk</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -7691,7 +7685,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-03-19</td>
-<td>649</td>
+<td>650</td>
 <td><a href="https://github.com/GN-BOT-WORKFLOW">GN-BOT-WORKFLOW</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7703,7 +7697,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/respec-team">ReSpec team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-16</td>
-<td>42</td>
+<td>43</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>1</td>
 <td>0</td>
@@ -7715,7 +7709,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/ibro-team">IBRO team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-16</td>
-<td>12</td>
+<td>13</td>
 <td><a href="https://github.com/pmaria">pmaria</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7727,7 +7721,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-08-13</td>
-<td>137</td>
+<td>138</td>
 <td><a href="https://github.com/NielsHoffmann">NielsHoffmann</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7739,7 +7733,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-09-22</td>
-<td>97</td>
+<td>98</td>
 <td><a href="https://github.com/gn-bot">gn-bot</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7751,7 +7745,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-04-22</td>
-<td>615</td>
+<td>616</td>
 <td><a href="https://github.com/adbgnm">adbgnm</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7763,7 +7757,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/dtaas-team">DTAAS team</a>, <a href="https://github.com/orgs/Geonovum/teams/dtaas-testbed2">DTaaS-Testbed2</a></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-05-22</td>
-<td>220</td>
+<td>221</td>
 <td><a href="https://github.com/NielsHoffmann">NielsHoffmann</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7775,7 +7769,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-05-08</td>
-<td>599</td>
+<td>600</td>
 <td><a href="https://github.com/gwolbers">gwolbers</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7787,7 +7781,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-07-03</td>
-<td>543</td>
+<td>544</td>
 <td><a href="https://github.com/NielsHoffmann">NielsHoffmann</a> (commit)</td>
 <td>1</td>
 <td>0</td>
@@ -7799,7 +7793,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/zon-da">ZON-DA</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-10-26</td>
-<td>63</td>
+<td>64</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>31</td>
 <td>0</td>
@@ -7811,7 +7805,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/mim2-0">mim2.0</a></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-07-03</td>
-<td>543</td>
+<td>544</td>
 <td><a href="https://github.com/dgreefhorst">dgreefhorst</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7823,7 +7817,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/mim2-0">mim2.0</a></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-08-22</td>
-<td>493</td>
+<td>494</td>
 <td><a href="https://github.com/plbt5">plbt5</a> (commit)</td>
 <td>1</td>
 <td>0</td>
@@ -7835,7 +7829,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-10-15</td>
-<td>439</td>
+<td>440</td>
 <td><a href="https://github.com/adbgnm">adbgnm</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7847,7 +7841,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-16</td>
-<td>42</td>
+<td>43</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7859,7 +7853,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-22</td>
-<td>6</td>
+<td>7</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7871,7 +7865,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/beheerportaal-test">beheerportaal-test</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-08</td>
-<td>20</td>
+<td>21</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7883,7 +7877,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/vth-team">VTH team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-15</td>
-<td>13</td>
+<td>14</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>53</td>
 <td>0</td>
@@ -7895,7 +7889,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/ibro-team">IBRO team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-17</td>
-<td>11</td>
+<td>12</td>
 <td><a href="https://github.com/pmaria">pmaria</a> (commit)</td>
 <td>10</td>
 <td>0</td>
@@ -7907,7 +7901,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-10-16</td>
-<td>438</td>
+<td>439</td>
 <td><a href="https://github.com/gwolbers">gwolbers</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7919,7 +7913,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/basisprogramma-team">Basisprogramma team</a>, <a href="https://github.com/orgs/Geonovum/teams/digital-twins-team">Digital Twins team</a>, <a href="https://github.com/orgs/Geonovum/teams/nldt-architectuur">NLDT-Architectuur</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-09</td>
-<td>19</td>
+<td>20</td>
 <td><a href="https://github.com/fterpstra">fterpstra</a> (commit)</td>
 <td>5</td>
 <td>0</td>
@@ -7931,7 +7925,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/beheerportaal-test">beheerportaal-test</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-15</td>
-<td>13</td>
+<td>14</td>
 <td><a href="https://github.com/MVS11">MVS11</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7943,7 +7937,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/basisprogramma-team">Basisprogramma team</a></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-09-10</td>
-<td>474</td>
+<td>475</td>
 <td><a href="https://github.com/lathoub">lathoub</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7955,7 +7949,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-08-15</td>
-<td>500</td>
+<td>501</td>
 <td><a href="https://github.com/gwolbers">gwolbers</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7967,7 +7961,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/beheerportaal-test">beheerportaal-test</a></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-08-28</td>
-<td>487</td>
+<td>488</td>
 <td><a href="https://github.com/GN-BOT-WORKFLOW">GN-BOT-WORKFLOW</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -7978,7 +7972,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/Geonovum/geonovum-dashboard">geonovum-dashboard</a></td>
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
-<td>2026-12-28</td>
+<td>2026-12-29</td>
 <td>0</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>2</td>
@@ -7991,7 +7985,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/mim2-0">mim2.0</a></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-05-01</td>
-<td>241</td>
+<td>242</td>
 <td><a href="https://github.com/fzand">fzand</a> (commit)</td>
 <td>11</td>
 <td>0</td>
@@ -8003,7 +7997,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/bestuurlijke-gebieden-team">Bestuurlijke gebieden team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-21</td>
-<td>7</td>
+<td>8</td>
 <td><a href="https://github.com/pmaria">pmaria</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8015,7 +8009,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/vth-team">VTH team</a></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-12-17</td>
-<td>376</td>
+<td>377</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8027,7 +8021,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-10-07</td>
-<td>447</td>
+<td>448</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8039,7 +8033,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-10-08</td>
-<td>446</td>
+<td>447</td>
 <td><a href="https://github.com/SilvyGEONOVUM">SilvyGEONOVUM</a> (commit)</td>
 <td>0</td>
 <td>5</td>
@@ -8051,7 +8045,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-10-08</td>
-<td>446</td>
+<td>447</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8063,10 +8057,10 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-16</td>
-<td>12</td>
+<td>13</td>
 <td><a href="https://github.com/joostfarla">joostfarla</a> (commit)</td>
 <td>3</td>
-<td>6</td>
+<td>10</td>
 <td><span class="dashboard-badge dashboard-badge--warning">3/7</span> mist CONTRIBUTING, SECURITY, dependabot ...</td>
 </tr>
 <tr>
@@ -8075,7 +8069,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-16</td>
-<td>42</td>
+<td>43</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8087,7 +8081,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-11-10</td>
-<td>413</td>
+<td>414</td>
 <td><a href="https://github.com/PB-GNM">PB-GNM</a> (commit)</td>
 <td>2</td>
 <td>0</td>
@@ -8099,7 +8093,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-16</td>
-<td>12</td>
+<td>13</td>
 <td><a href="https://github.com/fterpstra">fterpstra</a> (commit)</td>
 <td>1</td>
 <td>2</td>
@@ -8111,7 +8105,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/3d-standaard-team">3d-standaard team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-16</td>
-<td>42</td>
+<td>43</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>1</td>
 <td>0</td>
@@ -8123,7 +8117,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/transparantieapp">TransparantieApp</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-09-16</td>
-<td>103</td>
+<td>104</td>
 <td><a href="https://github.com/fterpstra">fterpstra</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8135,7 +8129,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-11-24</td>
-<td>399</td>
+<td>400</td>
 <td></td>
 <td>0</td>
 <td>0</td>
@@ -8147,7 +8141,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/digital-twins-team">Digital Twins team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-07-06</td>
-<td>175</td>
+<td>176</td>
 <td><a href="https://github.com/lathoub">lathoub</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8159,7 +8153,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-12-01</td>
-<td>392</td>
+<td>393</td>
 <td><a href="https://github.com/gwolbers">gwolbers</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8171,7 +8165,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-24</td>
-<td>4</td>
+<td>5</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8183,7 +8177,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-04-15</td>
-<td>257</td>
+<td>258</td>
 <td><a href="https://github.com/lathoub">lathoub</a> (commit)</td>
 <td>1</td>
 <td>0</td>
@@ -8195,7 +8189,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-27</td>
-<td>31</td>
+<td>32</td>
 <td><a href="https://github.com/fterpstra">fterpstra</a> (commit)</td>
 <td>6</td>
 <td>0</td>
@@ -8207,7 +8201,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/basisprogramma-team">Basisprogramma team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-17</td>
-<td>41</td>
+<td>42</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8219,7 +8213,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-10</td>
-<td>18</td>
+<td>19</td>
 <td><a href="https://github.com/lathoub">lathoub</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8231,7 +8225,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-16</td>
-<td>42</td>
+<td>43</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8243,7 +8237,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/basisprogramma-team">Basisprogramma team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-17</td>
-<td>41</td>
+<td>42</td>
 <td><a href="https://github.com/gn-bot">gn-bot</a> (commit)</td>
 <td>1</td>
 <td>0</td>
@@ -8255,7 +8249,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/dtaas-team">DTAAS team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-10-13</td>
-<td>76</td>
+<td>77</td>
 <td><a href="https://github.com/NielsHoffmann">NielsHoffmann</a> (commit)</td>
 <td>6</td>
 <td>2</td>
@@ -8267,7 +8261,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-10</td>
-<td>18</td>
+<td>19</td>
 <td><a href="https://github.com/lathoub">lathoub</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8279,7 +8273,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-04-08</td>
-<td>264</td>
+<td>265</td>
 <td><a href="https://github.com/GN-BOT-WORKFLOW">GN-BOT-WORKFLOW</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8291,7 +8285,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-09</td>
-<td>49</td>
+<td>50</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>3</td>
 <td>3</td>
@@ -8303,7 +8297,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/transparantieapp">TransparantieApp</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-09-16</td>
-<td>103</td>
+<td>104</td>
 <td><a href="https://github.com/fterpstra">fterpstra</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8315,7 +8309,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/transparantieapp">TransparantieApp</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-09-16</td>
-<td>103</td>
+<td>104</td>
 <td><a href="https://github.com/fterpstra">fterpstra</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -8327,7 +8321,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-15</td>
-<td>13</td>
+<td>14</td>
 <td><a href="https://github.com/MVS11">MVS11</a> (commit)</td>
 <td>0</td>
 <td>4</td>
@@ -8339,7 +8333,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-09-22</td>
-<td>97</td>
+<td>98</td>
 <td><a href="https://github.com/fterpstra">fterpstra</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8351,7 +8345,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-16</td>
-<td>42</td>
+<td>43</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8363,7 +8357,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-17</td>
-<td>11</td>
+<td>12</td>
 <td><a href="https://github.com/pmaria">pmaria</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8375,7 +8369,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/mim2-0">mim2.0</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-16</td>
-<td>12</td>
+<td>13</td>
 <td><a href="https://github.com/architolk">architolk</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -8387,7 +8381,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/mim2-0">mim2.0</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-30</td>
-<td>28</td>
+<td>29</td>
 <td><a href="https://github.com/PalmJanssen">PalmJanssen</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8399,7 +8393,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/mim2-0">mim2.0</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-30</td>
-<td>28</td>
+<td>29</td>
 <td><a href="https://github.com/PalmJanssen">PalmJanssen</a> (commit)</td>
 <td>1</td>
 <td>0</td>
@@ -8411,7 +8405,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/mim2-0">mim2.0</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-08-28</td>
-<td>122</td>
+<td>123</td>
 <td><a href="https://github.com/melsk-r">melsk-r</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -8423,7 +8417,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-05-18</td>
-<td>224</td>
+<td>225</td>
 <td><a href="https://github.com/SaurabhITC">SaurabhITC</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8435,7 +8429,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/orgs/Geonovum/teams/dtaas-team">DTAAS team</a></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-07-20</td>
-<td>161</td>
+<td>162</td>
 <td><a href="https://github.com/KlaasvanVeelen">KlaasvanVeelen</a> (commit)</td>
 <td>2</td>
 <td>0</td>
@@ -8447,7 +8441,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-08-13</td>
-<td>137</td>
+<td>138</td>
 <td><a href="https://github.com/gn-bot">gn-bot</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8459,7 +8453,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-27</td>
-<td>31</td>
+<td>32</td>
 <td><a href="https://github.com/NielsHoffmann">NielsHoffmann</a> (commit)</td>
 <td>0</td>
 <td>6</td>
@@ -8471,7 +8465,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-08-25</td>
-<td>125</td>
+<td>126</td>
 <td><a href="https://github.com/PalmJanssen">PalmJanssen</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8483,7 +8477,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-10-15</td>
-<td>74</td>
+<td>75</td>
 <td><a href="https://github.com/wilkoquak">wilkoquak</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8495,7 +8489,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-09-10</td>
-<td>109</td>
+<td>110</td>
 <td><a href="https://github.com/lathoub">lathoub</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8507,7 +8501,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-11</td>
-<td>47</td>
+<td>48</td>
 <td><a href="https://github.com/TanjaRonzhina">TanjaRonzhina</a> (commit)</td>
 <td>1</td>
 <td>3</td>
@@ -8519,7 +8513,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-09-24</td>
-<td>95</td>
+<td>96</td>
 <td><a href="https://github.com/NielsHoffmann">NielsHoffmann</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8531,7 +8525,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-18</td>
-<td>10</td>
+<td>11</td>
 <td><a href="https://github.com/NielsHoffmann">NielsHoffmann</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8543,7 +8537,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-09-30</td>
-<td>89</td>
+<td>90</td>
 <td><a href="https://github.com/RolfJonker">RolfJonker</a> (commit)</td>
 <td>0</td>
 <td>4</td>
@@ -8555,7 +8549,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-22</td>
-<td>6</td>
+<td>7</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>12</td>
 <td>13</td>
@@ -8567,7 +8561,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-10-20</td>
-<td>69</td>
+<td>70</td>
 <td><a href="https://github.com/dwur">dwur</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8579,7 +8573,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-10-20</td>
-<td>69</td>
+<td>70</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8591,7 +8585,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-10-20</td>
-<td>69</td>
+<td>70</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8603,7 +8597,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-06</td>
-<td>52</td>
+<td>53</td>
 <td><a href="https://github.com/fterpstra">fterpstra</a> (commit)</td>
 <td>0</td>
 <td>2</td>
@@ -8615,7 +8609,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-02</td>
-<td>56</td>
+<td>57</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8627,7 +8621,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-22</td>
-<td>6</td>
+<td>7</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8639,7 +8633,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-22</td>
-<td>6</td>
+<td>7</td>
 <td><a href="https://github.com/RubenvanHarn">RubenvanHarn</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8651,7 +8645,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-08</td>
-<td>20</td>
+<td>21</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8662,8 +8656,8 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/Geonovum/presentatie_kennissessie_publicatieproces">presentatie_kennissessie_publicatieproces</a></td>
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
-<td>2026-12-22</td>
-<td>6</td>
+<td>2026-12-28</td>
+<td>1</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8675,7 +8669,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-15</td>
-<td>13</td>
+<td>14</td>
 <td><a href="https://github.com/MVS11">MVS11</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8687,7 +8681,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-15</td>
-<td>13</td>
+<td>14</td>
 <td><a href="https://github.com/MVS11">MVS11</a> (commit)</td>
 <td>0</td>
 <td>0</td>
@@ -8699,7 +8693,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-17</td>
-<td>11</td>
+<td>12</td>
 <td><a href="https://github.com/fterpstra">fterpstra</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -8711,7 +8705,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-18</td>
-<td>10</td>
+<td>11</td>
 <td><a href="https://github.com/theunissenr">theunissenr</a> (commit)</td>
 <td>66</td>
 <td>3</td>
@@ -8723,7 +8717,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-09</td>
-<td>49</td>
+<td>50</td>
 <td><a href="https://github.com/theunissenr">theunissenr</a> (commit)</td>
 <td>14</td>
 <td>0</td>
@@ -8735,7 +8729,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-21</td>
-<td>7</td>
+<td>8</td>
 <td><a href="https://github.com/jacobvosimpronotion">jacobvosimpronotion</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -8747,7 +8741,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--danger">slapend</span></td>
 <td>2024-12-06</td>
-<td>752</td>
+<td>753</td>
 <td><a href="https://github.com/jacobvosimpronotion">jacobvosimpronotion</a> (commit)</td>
 <td>1</td>
 <td>1</td>
@@ -8759,7 +8753,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-17</td>
-<td>11</td>
+<td>12</td>
 <td><a href="https://github.com/jacobvosimpronotion">jacobvosimpronotion</a> (commit)</td>
 <td>0</td>
 <td>2</td>
@@ -8771,7 +8765,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--attention">rustig</span></td>
 <td>2026-06-18</td>
-<td>193</td>
+<td>194</td>
 <td><a href="https://github.com/ArjanLoeffen">ArjanLoeffen</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -8783,7 +8777,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--danger">slapend</span></td>
 <td>2024-12-06</td>
-<td>752</td>
+<td>753</td>
 <td><a href="https://github.com/jacobvosimpronotion">jacobvosimpronotion</a> (commit)</td>
 <td>7</td>
 <td>2</td>
@@ -8795,7 +8789,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--danger">slapend</span></td>
 <td>2024-12-11</td>
-<td>747</td>
+<td>748</td>
 <td><a href="https://github.com/lvdbrink">lvdbrink</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -8807,7 +8801,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-10-16</td>
-<td>73</td>
+<td>74</td>
 <td><a href="https://github.com/jacobvosimpronotion">jacobvosimpronotion</a> (commit)</td>
 <td>1</td>
 <td>1</td>
@@ -8819,7 +8813,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-10-16</td>
-<td>73</td>
+<td>74</td>
 <td><a href="https://github.com/theunissenr">theunissenr</a> (commit)</td>
 <td>23</td>
 <td>1</td>
@@ -8831,7 +8825,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-22</td>
-<td>6</td>
+<td>7</td>
 <td><a href="https://github.com/theunissenr">theunissenr</a> (commit)</td>
 <td>1</td>
 <td>0</td>
@@ -8843,7 +8837,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-10-28</td>
-<td>61</td>
+<td>62</td>
 <td><a href="https://github.com/jacobvosimpronotion">jacobvosimpronotion</a> (commit)</td>
 <td>1</td>
 <td>1</td>
@@ -8855,7 +8849,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--danger">slapend</span></td>
 <td>2024-12-06</td>
-<td>752</td>
+<td>753</td>
 <td><a href="https://github.com/jacobvosimpronotion">jacobvosimpronotion</a> (commit)</td>
 <td>1</td>
 <td>1</td>
@@ -8867,7 +8861,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--danger">slapend</span></td>
 <td>2024-12-06</td>
-<td>752</td>
+<td>753</td>
 <td><a href="https://github.com/jacobvosimpronotion">jacobvosimpronotion</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -8879,7 +8873,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--danger">slapend</span></td>
 <td>2024-12-06</td>
-<td>752</td>
+<td>753</td>
 <td><a href="https://github.com/jacobvosimpronotion">jacobvosimpronotion</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -8891,7 +8885,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-10-30</td>
-<td>59</td>
+<td>60</td>
 <td><a href="https://github.com/theunissenr">theunissenr</a> (commit)</td>
 <td>13</td>
 <td>1</td>
@@ -8903,7 +8897,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-09</td>
-<td>19</td>
+<td>20</td>
 <td><a href="https://github.com/theunissenr">theunissenr</a> (commit)</td>
 <td>23</td>
 <td>1</td>
@@ -8915,7 +8909,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-16</td>
-<td>12</td>
+<td>13</td>
 <td><a href="https://github.com/jacobvosimpronotion">jacobvosimpronotion</a> (commit)</td>
 <td>10</td>
 <td>1</td>
@@ -8927,7 +8921,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-10-15</td>
-<td>74</td>
+<td>75</td>
 <td><a href="https://github.com/jacobvosimpronotion">jacobvosimpronotion</a> (commit)</td>
 <td>1</td>
 <td>1</td>
@@ -8939,7 +8933,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--warning">stil</span></td>
 <td>2025-09-17</td>
-<td>467</td>
+<td>468</td>
 <td><a href="https://github.com/theunissenr">theunissenr</a> (commit)</td>
 <td>3</td>
 <td>1</td>
@@ -8951,7 +8945,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-10-21</td>
-<td>68</td>
+<td>69</td>
 <td><a href="https://github.com/dwur">dwur</a> (commit)</td>
 <td>0</td>
 <td>2</td>
@@ -8963,7 +8957,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--danger">slapend</span></td>
 <td>2024-12-06</td>
-<td>752</td>
+<td>753</td>
 <td><a href="https://github.com/jacobvosimpronotion">jacobvosimpronotion</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -8975,7 +8969,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-10-15</td>
-<td>74</td>
+<td>75</td>
 <td><a href="https://github.com/jacobvosimpronotion">jacobvosimpronotion</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -8987,7 +8981,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-11-06</td>
-<td>52</td>
+<td>53</td>
 <td><a href="https://github.com/theunissenr">theunissenr</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -8999,7 +8993,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-17</td>
-<td>11</td>
+<td>12</td>
 <td><a href="https://github.com/jacobvosimpronotion">jacobvosimpronotion</a> (commit)</td>
 <td>0</td>
 <td>3</td>
@@ -9011,7 +9005,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-17</td>
-<td>11</td>
+<td>12</td>
 <td><a href="https://github.com/jacobvosimpronotion">jacobvosimpronotion</a> (commit)</td>
 <td>0</td>
 <td>1</td>
@@ -9874,7 +9868,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/Geonovum/geonovum-dashboard">geonovum-dashboard</a></td>
 <td><a href="https://geonovum.github.io/geonovum-dashboard/">pages</a></td>
 <td>4</td>
-<td>2026-12-28</td>
+<td>2026-12-29</td>
 </tr>
 <tr>
 <td>Geonovum</td>
@@ -10273,7 +10267,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/Geonovum/presentatie_kennissessie_publicatieproces">presentatie_kennissessie_publicatieproces</a></td>
 <td><a href="https://geonovum.github.io/presentatie_kennissessie_publicatieproces/">pages</a></td>
 <td>0</td>
-<td>2026-12-22</td>
+<td>2026-12-28</td>
 </tr>
 <tr>
 <td>Geonovum</td>
@@ -12028,8 +12022,8 @@ img.license{float:left;padding-right:5px;background:0 0}
 </tr>
 </tbody></table>
 </section></section>
-<section id="broken-links"><div class="header-wrapper"><h2 id="x7-broken-links"><bdi class="secno">7. </bdi>Broken links</h2><a class="self-link" href="#broken-links" aria-label="Permalink for Section 7."></a></div>
-<p>Laatst bijgewerkt: 2026-12-28 15:52 UTC.</p>
+  <section id="broken-links"><div class="header-wrapper"><h2 id="x7-broken-links"><bdi class="secno">7. </bdi>Broken links</h2><a class="self-link" href="#broken-links" aria-label="Permalink for Section 7."></a></div>
+<p>Laatst bijgewerkt: 2026-12-28 16:09 UTC.</p>
 <p>Controleert het dashboard en de GitHub Pages-startpagina's van repositories. Volledige sites worden niet gecrawld.</p>
 <div class="dashboard-kpis">
 <div><strong>0</strong><span>kapotte links</span></div>
@@ -12040,74 +12034,74 @@ img.license{float:left;padding-right:5px;background:0 0}
 <p><span class="dashboard-badge dashboard-badge--success">0</span> Geen kapotte links gevonden.</p>
 </section>
 
-<script>
-  (function () {
-    function initDashboardTableFilters() {
-      document.querySelectorAll("table").forEach(function (table, index) {
-        var bodyRows = Array.from(table.querySelectorAll("tbody tr"));
-        if (bodyRows.length <= 20) {
-          return;
-        }
+  <script>
+    (function () {
+      function initDashboardTableFilters() {
+        document.querySelectorAll("table").forEach(function (table, index) {
+          var bodyRows = Array.from(table.querySelectorAll("tbody tr"));
+          if (bodyRows.length <= 20) {
+            return;
+          }
 
-        var wrapper = table.previousElementSibling;
-        var input;
-        var counter;
+          var wrapper = table.previousElementSibling;
+          var input;
+          var counter;
 
-        if (wrapper && wrapper.classList.contains("dashboard-table-filter")) {
-          input = wrapper.querySelector("input");
-          counter = wrapper.querySelector("span");
-        } else {
-          wrapper = document.createElement("div");
-          wrapper.className = "dashboard-table-filter";
+          if (wrapper && wrapper.classList.contains("dashboard-table-filter")) {
+            input = wrapper.querySelector("input");
+            counter = wrapper.querySelector("span");
+          } else {
+            wrapper = document.createElement("div");
+            wrapper.className = "dashboard-table-filter";
 
-          var label = document.createElement("label");
-          var inputId = "dashboard-table-filter-" + index;
-          label.setAttribute("for", inputId);
-          label.textContent = "Filter tabel";
+            var label = document.createElement("label");
+            var inputId = "dashboard-table-filter-" + index;
+            label.setAttribute("for", inputId);
+            label.textContent = "Filter tabel";
 
-          input = document.createElement("input");
-          input.id = inputId;
-          input.type = "search";
-          input.placeholder = "Typ om rijen te filteren";
+            input = document.createElement("input");
+            input.id = inputId;
+            input.type = "search";
+            input.placeholder = "Typ om rijen te filteren";
 
-          counter = document.createElement("span");
-          counter.setAttribute("aria-live", "polite");
+            counter = document.createElement("span");
+            counter.setAttribute("aria-live", "polite");
 
-          wrapper.append(label, input, counter);
-          table.parentNode.insertBefore(wrapper, table);
-        }
+            wrapper.append(label, input, counter);
+            table.parentNode.insertBefore(wrapper, table);
+          }
 
-        table.dataset.dashboardFilterReady = "true";
+          table.dataset.dashboardFilterReady = "true";
 
-        function updateRows() {
-          var query = input.value.trim().toLowerCase();
-          var visible = 0;
-          bodyRows.forEach(function (row) {
-            var match = !query || row.textContent.toLowerCase().indexOf(query) !== -1;
-            row.hidden = !match;
-            if (match) {
-              visible += 1;
-            }
-          });
-          counter.textContent = visible + " / " + bodyRows.length + " rijen";
-        }
+          function updateRows() {
+            var query = input.value.trim().toLowerCase();
+            var visible = 0;
+            bodyRows.forEach(function (row) {
+              var match = !query || row.textContent.toLowerCase().indexOf(query) !== -1;
+              row.hidden = !match;
+              if (match) {
+                visible += 1;
+              }
+            });
+            counter.textContent = visible + " / " + bodyRows.length + " rijen";
+          }
 
-        input.oninput = updateRows;
-        updateRows();
+          input.oninput = updateRows;
+          updateRows();
+        });
+      }
+
+      if (document.respec && document.respec.ready) {
+        document.respec.ready.then(initDashboardTableFilters);
+      }
+      window.addEventListener("load", function () {
+        window.setTimeout(initDashboardTableFilters, 0);
       });
-    }
+    }());
+  </script>
 
-    if (document.respec && document.respec.ready) {
-      document.respec.ready.then(initDashboardTableFilters);
-    }
-    window.addEventListener("load", function () {
-      window.setTimeout(initDashboardTableFilters, 0);
-    });
-  }());
-</script>
-
-
-<section id="tof"></section>
+  
+  <section id="tof"></section>
 
 
 

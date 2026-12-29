@@ -1,12 +1,12 @@
 # Dashboard overzicht
 
-Automatisch bijgewerkt op 2026-12-28.
+Automatisch bijgewerkt op 2026-12-29.
 
 <div class="dashboard-kpis">
 <div><strong>207</strong><span>repos</span></div>
 <div><strong>208</strong><span>ReSpec documenten</span></div>
-<div><strong>1281</strong><span>open issues</span></div>
-<div><strong>129</strong><span>open PR's</span></div>
+<div><strong>1280</strong><span>open issues</span></div>
+<div><strong>133</strong><span>open PR's</span></div>
 <div><strong>174 / 207 (84%)</strong><span>Pages repos</span></div>
 <div><strong>142 / 207 (69%)</strong><span>met workflow</span></div>
 </div>
@@ -75,8 +75,8 @@ Repos met de meeste open pull requests en issues.
 | Organisatie | repo | gezondheid | laatste wijziging | contact | open issues | open PR's |
 | ----------- | ---- | ---------- | ----------------- | ------- | ----------- | --------- |
 | Geonovum | [NL-ReSpec-workflows](https://github.com/Geonovum/NL-ReSpec-workflows) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-22 | [zoot-inge](https://github.com/zoot-inge) (commit) | 12 | 13 |
+| Geonovum | [standards-checker](https://github.com/Geonovum/standards-checker) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-16 | [joostfarla](https://github.com/joostfarla) (commit) | 3 | 10 |
 | Geonovum | [ogc-checker](https://github.com/Geonovum/ogc-checker) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-16 | [joostfarla](https://github.com/joostfarla) (commit) | 10 | 6 |
-| Geonovum | [standards-checker](https://github.com/Geonovum/standards-checker) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-16 | [joostfarla](https://github.com/joostfarla) (commit) | 3 | 6 |
 | Geonovum | [DTaaS-Testbed2026-Phase2](https://github.com/Geonovum/DTaaS-Testbed2026-Phase2) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-11-27 | [NielsHoffmann](https://github.com/NielsHoffmann) (commit) | 0 | 6 |
 | Geonovum | [KP-APIs](https://github.com/Geonovum/KP-APIs) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-15 | [fterpstra](https://github.com/fterpstra) (commit) | 120 | 5 |
 | Geonovum | [gitcursus](https://github.com/Geonovum/gitcursus) | <span class="dashboard-badge dashboard-badge--warning">stil</span> | 2025-10-08 | [SilvyGEONOVUM](https://github.com/SilvyGEONOVUM) (commit) | 0 | 5 |
@@ -97,7 +97,7 @@ Repos die afgelopen jaar zijn bijgewerkt, maar nog beheerbestanden missen.
 | BROprogramma | [generiek](https://github.com/BROprogramma/generiek) | 2026-12-17 | [jacobvosimpronotion](https://github.com/jacobvosimpronotion) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [uml2json](https://github.com/Geonovum/uml2json) | 2026-12-18 | [PalmJanssen](https://github.com/PalmJanssen) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [TPOD](https://github.com/Geonovum/TPOD) | 2026-11-13 | [RubenvanHarn](https://github.com/RubenvanHarn) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
-| Geonovum | [presentatie_kennissessie_publicatieproces](https://github.com/Geonovum/presentatie_kennissessie_publicatieproces) | 2026-12-22 | [zoot-inge](https://github.com/zoot-inge) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
+| Geonovum | [presentatie_kennissessie_publicatieproces](https://github.com/Geonovum/presentatie_kennissessie_publicatieproces) | 2026-12-28 | [zoot-inge](https://github.com/zoot-inge) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [imev](https://github.com/Geonovum/imev) | 2026-12-21 | [PalmJanssen](https://github.com/PalmJanssen) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [imro-dev](https://github.com/Geonovum/imro-dev) | 2026-12-15 | [MVS11](https://github.com/MVS11) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
 | Geonovum | [nLDT-Cook](https://github.com/Geonovum/nLDT-Cook) | 2026-12-10 | [lathoub](https://github.com/lathoub) (commit) | <span class="dashboard-badge dashboard-badge--warning">1/7</span> mist LICENSE, CONTRIBUTING, SECURITY ... |
