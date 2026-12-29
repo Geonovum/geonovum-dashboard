@@ -1,4 +1,4 @@
-let respecConfig = {
+var respecConfig = {
   useLogo: true,
   useLabel: true,
   // title is verplicht! Neem hieronder de titel van het document op
