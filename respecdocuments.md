@@ -1,5 +1,5 @@
 # Welke versie van ReSpec zit in welk repo  
-- Automatisch bijgewerkt op 2026-12-29. 
+- Automatisch bijgewerkt op 2026-12-30. 
 
 ## repos niet in IGNORED_REPOS
 - Aantal documenten 208
