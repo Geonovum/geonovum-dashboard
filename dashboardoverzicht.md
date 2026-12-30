@@ -4,8 +4,8 @@ Automatisch bijgewerkt op 2026-12-30.
 
 <div class="dashboard-kpis">
 <div><strong>207</strong><span>repos</span></div>
-<div><strong>208</strong><span>ReSpec documenten</span></div>
-<div><strong>1280</strong><span>open issues</span></div>
+<div><strong>207</strong><span>ReSpec documenten</span></div>
+<div><strong>1281</strong><span>open issues</span></div>
 <div><strong>133</strong><span>open PR's</span></div>
 <div><strong>174 / 207 (84%)</strong><span>Pages repos</span></div>
 <div><strong>142 / 207 (69%)</strong><span>met workflow</span></div>
@@ -62,9 +62,9 @@ Automatisch bijgewerkt op 2026-12-30.
 | --------- | ------ | ------- |
 | Repos stiler dan 1 jaar | 62 | 30% |
 | Repos stiler dan 2 jaar | 19 | 9% |
-| Niet-ReSpec repos zonder SECURITY.md | 47 | 98% |
-| Niet-ReSpec repos zonder publiccode.yml | 44 | 92% |
-| ReSpec documenten met migratie-aandacht | 55 | 26% |
+| Niet-ReSpec repos zonder SECURITY.md | 48 | 98% |
+| Niet-ReSpec repos zonder publiccode.yml | 45 | 92% |
+| ReSpec documenten met migratie-aandacht | 55 | 27% |
 
 ## Actielijsten
 
@@ -74,7 +74,7 @@ Repos met de meeste open pull requests en issues.
 
 | Organisatie | repo | gezondheid | laatste wijziging | contact | open issues | open PR's |
 | ----------- | ---- | ---------- | ----------------- | ------- | ----------- | --------- |
-| Geonovum | [NL-ReSpec-workflows](https://github.com/Geonovum/NL-ReSpec-workflows) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-22 | [zoot-inge](https://github.com/zoot-inge) (commit) | 12 | 13 |
+| Geonovum | [NL-ReSpec-workflows](https://github.com/Geonovum/NL-ReSpec-workflows) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-22 | [zoot-inge](https://github.com/zoot-inge) (commit) | 13 | 13 |
 | Geonovum | [standards-checker](https://github.com/Geonovum/standards-checker) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-16 | [joostfarla](https://github.com/joostfarla) (commit) | 3 | 10 |
 | Geonovum | [ogc-checker](https://github.com/Geonovum/ogc-checker) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-12-16 | [joostfarla](https://github.com/joostfarla) (commit) | 10 | 6 |
 | Geonovum | [DTaaS-Testbed2026-Phase2](https://github.com/Geonovum/DTaaS-Testbed2026-Phase2) | <span class="dashboard-badge dashboard-badge--success">actief</span> | 2026-11-27 | [NielsHoffmann](https://github.com/NielsHoffmann) (commit) | 0 | 6 |

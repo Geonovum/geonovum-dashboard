@@ -27,6 +27,9 @@ dfn{cursor:pointer}
   
   
   
+<link rel="shortcut icon" type="image/x-icon" href="https://docs.geostandaarden.nl/media/Geonovum.ico">
+  
+  
   
   
   
@@ -292,6 +295,7 @@ img.license{float:left;padding-right:5px;background:0 0}
   ],
   "postProcess": [
     null,
+    null,
     null
   ],
   "latestVersion": [
@@ -336,6 +340,8 @@ img.license{float:left;padding-right:5px;background:0 0}
       "vv": "Proposed recommendation",
       "def": "Recommendation",
       "ld": "Living document",
+      "eo": "Outdated version",
+      "tg": "Rescinded version",
       "no": "Norm",
       "st": "Standard",
       "im": "Information model",
@@ -352,6 +358,8 @@ img.license{float:left;padding-right:5px;background:0 0}
       "vv": "Versie ter vaststelling",
       "def": "Vastgestelde versie",
       "ld": "Levend document",
+      "eo": "Verouderde versie",
+      "tg": "Teruggetrokken versie",
       "no": "Norm",
       "st": "Standaard",
       "im": "Informatiemodel",
@@ -370,7 +378,9 @@ img.license{float:left;padding-right:5px;background:0 0}
       "wv": "Dit is een werkversie die op elk moment kan worden gewijzigd, verwijderd of vervangen door andere documenten. Het is geen stabiel document.",
       "cv": "Dit is een consultatieversie.",
       "vv": "Dit is de definitieve conceptversie van dit document. Wijzigingen naar aanleiding van consultaties zijn doorgevoerd.",
-      "ld": "Dit is een levend document dat regelmatig gewijzigd wordt."
+      "ld": "Dit is een levend document dat regelmatig gewijzigd wordt.",
+      "eo": "Dit is een verouderde versie.",
+      "tg": "Dit is een teruggetrokken versie."
     },
     "en": {
       "sotd": "Status of this document",
@@ -378,15 +388,19 @@ img.license{float:left;padding-right:5px;background:0 0}
       "wv": "This is a working draft that can be changed, removed or replaced by other documents at any time. It is not a stable document.",
       "cv": "This is a stable draft, published for public comment.",
       "vv": "This is the final draft of this document. Edits resulting from consultations have been applied.",
-      "ld": "This is a living document, which is updated regularly."
+      "ld": "This is a living document, which is updated regularly.",
+      "eo": "This is an outdated version.",
+      "tg": "This is a rescinded version."
     }
   },
   "labelColor": {
     "def": "#045D9F",
     "wv": "#EE0000",
-    "cv": "#045D9F",
+    "cv": "#030303",
     "vv": "#045D9F",
-    "ld": "#80CC28"
+    "ld": "#80CC28",
+    "eo": "#444",
+    "tg": "#222"
   },
   "licenses": {
     "cc0": {
@@ -1138,7 +1152,7 @@ img.license{float:left;padding-right:5px;background:0 0}
       "id": "MIM"
     },
     "NEN3610": {
-      "title": "NEN 3610:2022 nl - Basismodel geo-informatie - Termen, definities, relaties en algemene regels voor de uitwisseling van informatie over aan de aarde gerelateerde ruimtelijke objecten",
+      "title": "NEN 3610:2022 nl - BBasismodel geo-informatie - Termen, definities, relaties en algemene regels voor de uitwisseling van informatie over aan de aarde gerelateerde ruimtelijke objecten",
       "href": "https://www.nen.nl/nen-3610-2022-nl-296137",
       "status": "Definitief",
       "publisher": "NEN",
@@ -1202,7 +1216,7 @@ img.license{float:left;padding-right:5px;background:0 0}
       "id": "NLISO19119"
     },
     "NL-SBB-20241010": {
-      "title": "NL-SBB - Standaard voor het beschrijven van begrippen",
+      "title": "NNL-SBB - Standaard voor het beschrijven van begrippen",
       "href": "https://docs.geostandaarden.nl/nl-sbb/def-st-nl-sbb-20241010/",
       "status": "Vastgestelde versie",
       "publisher": "Geonovum",
@@ -1478,6 +1492,7 @@ img.license{float:left;padding-right:5px;background:0 0}
   "specType": "AL",
   "pubDomain": "geonovum",
   "shortName": "dashboard-geonovum",
+  "edDraftURI": "https://geonovum.github.io/geonovum-dashboard",
   "editors": [
     {
       "name": "Team Architectuur",
@@ -1491,8 +1506,7 @@ img.license{float:left;padding-right:5px;background:0 0}
       "company": "Geonovum",
       "companyURL": "https://www.geonovum.nl"
     }
-  ],
-  "github": "https://github.com/Geonovum/geonovum-dashboard"
+  ]
 }</script>
 <link rel="stylesheet" href="https://tools.geostandaarden.nl/respec/style/base.css"></head>
 
@@ -1508,7 +1522,7 @@ img.license{float:left;padding-right:5px;background:0 0}
     <dl>
       
       
-      <dt>Laatste werkversie:</dt><dd><a href="https://geonovum.github.io/geonovum-dashboard/">https://geonovum.github.io/geonovum-dashboard/</a></dd>
+      <dt>Laatste werkversie:</dt><dd><a href="https://geonovum.github.io/geonovum-dashboard">https://geonovum.github.io/geonovum-dashboard</a></dd>
       
       
       
@@ -1522,17 +1536,7 @@ img.license{float:left;padding-right:5px;background:0 0}
       <dt>Auteur:</dt><dd class="editor p-author h-card vcard">
     <span class="p-name fn">Team Architectuur</span> (<a class="p-org org h-org" href="https://www.geonovum.nl">Geonovum</a>)
   </dd>
-      <dt>Doe mee:</dt><dd>
-    <a href="https://github.com/Geonovum/geonovum-dashboard/">GitHub Geonovum/geonovum-dashboard</a>
-  </dd><dd>
-    <a href="https://github.com/Geonovum/geonovum-dashboard/issues/">Alle issues</a>
-  </dd><dd>
-    <a href="https://github.com/Geonovum/geonovum-dashboard/issues/new/choose">Dien een melding in</a>
-  </dd><dd>
-    <a href="https://github.com/Geonovum/geonovum-dashboard/commits/">Revisiehistorie</a>
-  </dd><dd>
-    <a href="https://github.com/Geonovum/geonovum-dashboard/pulls/">Pull requests</a>
-  </dd>
+      
     </dl>
     
     
@@ -1551,8 +1555,8 @@ img.license{float:left;padding-right:5px;background:0 0}
 <p>Automatisch bijgewerkt op 2026-12-30.</p>
 <div class="dashboard-kpis">
 <div><strong>207</strong><span>repos</span></div>
-<div><strong>208</strong><span>ReSpec documenten</span></div>
-<div><strong>1280</strong><span>open issues</span></div>
+<div><strong>207</strong><span>ReSpec documenten</span></div>
+<div><strong>1281</strong><span>open issues</span></div>
 <div><strong>133</strong><span>open PR's</span></div>
 <div><strong>174 / 207 (84%)</strong><span>Pages repos</span></div>
 <div><strong>142 / 207 (69%)</strong><span>met workflow</span></div>
@@ -1572,7 +1576,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td>26</td>
 </tr>
 </tbody></table>
-<div class="dashboard-table-filter"><label for="dashboard-table-filter-1">Filter tabel</label><input id="dashboard-table-filter-1" type="search" placeholder="Typ om rijen te filteren"><span aria-live="polite">39 / 39 rijen</span></div><table data-dashboard-filter-ready="true">
+<table>
 <thead>
 <tr>
 <th>GitHub team</th>
@@ -1756,18 +1760,18 @@ img.license{float:left;padding-right:5px;background:0 0}
 </tr>
 <tr>
 <td>Niet-ReSpec repos zonder SECURITY.md</td>
-<td>47</td>
+<td>48</td>
 <td>98%</td>
 </tr>
 <tr>
 <td>Niet-ReSpec repos zonder publiccode.yml</td>
-<td>44</td>
+<td>45</td>
 <td>92%</td>
 </tr>
 <tr>
 <td>ReSpec documenten met migratie-aandacht</td>
 <td>55</td>
-<td>26%</td>
+<td>27%</td>
 </tr>
 </tbody></table>
 <section id="actielijsten"><div class="header-wrapper"><h3 id="x1-1-actielijsten"><bdi class="secno">1.1 </bdi>Actielijsten</h3><a class="self-link" href="#actielijsten" aria-label="Permalink for Section 1.1"></a></div>
@@ -1791,7 +1795,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
 <td>2026-12-22</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
-<td>12</td>
+<td>13</td>
 <td>13</td>
 </tr>
 <tr>
@@ -2188,7 +2192,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 </tr>
 </tbody></table>
 </section><section id="welke-modellen-hebben-we"><div class="header-wrapper"><h3 id="x2-2-welke-modellen-hebben-we"><bdi class="secno">2.2 </bdi>Welke modellen hebben we</h3><a class="self-link" href="#welke-modellen-hebben-we" aria-label="Permalink for Section 2.2"></a></div>
-<div class="dashboard-table-filter"><label for="dashboard-table-filter-7">Filter tabel</label><input id="dashboard-table-filter-7" type="search" placeholder="Typ om rijen te filteren"><span aria-live="polite">58 / 58 rijen</span></div><table data-dashboard-filter-ready="true">
+<table>
 <thead>
 <tr>
 <th>project</th>
@@ -2725,7 +2729,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 </tbody></table>
 </section></section>
   <section id="overzicht-conceptenbibliotheken"><div class="header-wrapper"><h2 id="x3-overzicht-conceptenbibliotheken"><bdi class="secno">3. </bdi>Overzicht conceptenbibliotheken</h2><a class="self-link" href="#overzicht-conceptenbibliotheken" aria-label="Permalink for Section 3."></a></div>
-<div class="dashboard-table-filter"><label for="dashboard-table-filter-8">Filter tabel</label><input id="dashboard-table-filter-8" type="search" placeholder="Typ om rijen te filteren"><span aria-live="polite">41 / 41 rijen</span></div><table data-dashboard-filter-ready="true">
+<table>
 <thead>
 <tr>
 <th>locatie</th>
@@ -2951,7 +2955,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 </section></section>
   <section id="modellen-in-subversion"><div class="header-wrapper"><h2 id="x4-modellen-in-subversion"><bdi class="secno">4. </bdi>Modellen in Subversion</h2><a class="self-link" href="#modellen-in-subversion" aria-label="Permalink for Section 4."></a></div>
 <p>Dit zijn de mappen in <code>svn.geostandaarden.nl</code>. Aan iedere map is een team toegekend.</p>
-<div class="dashboard-table-filter"><label for="dashboard-table-filter-9">Filter tabel</label><input id="dashboard-table-filter-9" type="search" placeholder="Typ om rijen te filteren"><span aria-live="polite">22 / 22 rijen</span></div><table data-dashboard-filter-ready="true">
+<table>
 <thead>
 <tr>
 <th>Folder</th>
@@ -3096,7 +3100,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 </tr>
 </tbody></table>
 </section><section id="in-de-mappen-zitten-beheerde-uml-modellen-in-bestanden"><div class="header-wrapper"><h3 id="x4-2-in-de-mappen-zitten-beheerde-uml-modellen-in-bestanden"><bdi class="secno">4.2 </bdi>In de mappen zitten beheerde UML modellen in bestanden</h3><a class="self-link" href="#in-de-mappen-zitten-beheerde-uml-modellen-in-bestanden" aria-label="Permalink for Section 4.2"></a></div>
-<div class="dashboard-table-filter"><label for="dashboard-table-filter-11">Filter tabel</label><input id="dashboard-table-filter-11" type="search" placeholder="Typ om rijen te filteren"><span aria-live="polite">47 / 47 rijen</span></div><table data-dashboard-filter-ready="true">
+<table>
 <thead>
 <tr>
 <th>Folder</th>
@@ -3491,8 +3495,8 @@ img.license{float:left;padding-right:5px;background:0 0}
 </ul>
 <section id="repos-niet-in-ignored_repos"><div class="header-wrapper"><h3 id="x5-1-repos-niet-in-ignored_repos"><bdi class="secno">5.1 </bdi>repos niet in IGNORED_REPOS</h3><a class="self-link" href="#repos-niet-in-ignored_repos" aria-label="Permalink for Section 5.1"></a></div>
 <ul>
-<li>Aantal documenten 208</li>
-<li>IGNORED_REPOS: geobag, docs.geostandaarden.nl, rost<table>
+<li>Aantal documenten 207</li>
+<li>IGNORED_REPOS: docs.geostandaarden.nl, rost, geobag<table>
 <thead>
 <tr>
 <th>ReSpec variant</th>
@@ -3504,7 +3508,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 </thead>
 <tbody><tr>
 <td>respec-nlgov @ gitdocumentatie.logius.nl (37.2.0)</td>
-<td>151</td>
+<td>150</td>
 <td>gitdocumentatie.logius.nl</td>
 <td>37.2.0</td>
 <td><a href="https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js">https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js</a></td>
@@ -3545,7 +3549,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <tbody><tr>
 <td><a href="https://tools.geostandaarden.nl/respec/config/geonovum-config.js">https://tools.geostandaarden.nl/respec/config/geonovum-config.js</a></td>
 <td></td>
-<td>119</td>
+<td>118</td>
 </tr>
 <tr>
 <td><a href="https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js">https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js</a></td>
@@ -3627,7 +3631,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 </thead>
 <tbody><tr>
 <td>Geonovum</td>
-<td>182</td>
+<td>181</td>
 </tr>
 <tr>
 <td>BROprogramma</td>
@@ -3636,7 +3640,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 </tbody></table>
 </section><section id="organisatie-respec-variants"><div class="header-wrapper"><h4 id="x5-1-2-organisatie-respec-variants"><bdi class="secno">5.1.2 </bdi>organisatie ReSpec-variants</h4><a class="self-link" href="#organisatie-respec-variants" aria-label="Permalink for Section 5.1.2"></a></div>
 <section id="broprogramma"><div class="header-wrapper"><h5 id="x5-1-2-1-broprogramma"><bdi class="secno">5.1.2.1 </bdi>BROprogramma</h5><a class="self-link" href="#broprogramma" aria-label="Permalink for Section 5.1.2.1"></a></div>
-<div class="dashboard-table-filter"><label for="dashboard-table-filter-15">Filter tabel</label><input id="dashboard-table-filter-15" type="search" placeholder="Typ om rijen te filteren"><span aria-live="polite">26 / 26 rijen</span></div><table data-dashboard-filter-ready="true">
+<table>
 <thead>
 <tr>
 <th>repo_doc_path_as_link</th>
@@ -3884,7 +3888,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 </tr>
 </tbody></table>
 </section><section id="geonovum"><div class="header-wrapper"><h5 id="x5-1-2-2-geonovum"><bdi class="secno">5.1.2.2 </bdi>Geonovum</h5><a class="self-link" href="#geonovum" aria-label="Permalink for Section 5.1.2.2"></a></div>
-<div class="dashboard-table-filter"><label for="dashboard-table-filter-16">Filter tabel</label><input id="dashboard-table-filter-16" type="search" placeholder="Typ om rijen te filteren"><span aria-live="polite">182 / 182 rijen</span></div><table data-dashboard-filter-ready="true">
+<table>
 <thead>
 <tr>
 <th>repo_doc_path_as_link</th>
@@ -4591,15 +4595,6 @@ img.license{float:left;padding-right:5px;background:0 0}
 </tr>
 <tr>
 <td><a href="https://github.com/Geonovum/geonovum-allemodellen">geonovum-allemodellen</a></td>
-<td>respec-nlgov @ gitdocumentatie.logius.nl (37.2.0)</td>
-<td>gitdocumentatie.logius.nl</td>
-<td>37.2.0</td>
-<td><a href="https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js">https://gitdocumentatie.logius.nl/publicatie/respec/builds/respec-nlgov.js</a></td>
-<td><a href="https://tools.geostandaarden.nl/respec/config/geonovum-config.js">https://tools.geostandaarden.nl/respec/config/geonovum-config.js</a></td>
-<td></td>
-</tr>
-<tr>
-<td><a href="https://github.com/Geonovum/geonovum-dashboard">geonovum-dashboard</a></td>
 <td>respec-nlgov @ gitdocumentatie.logius.nl (37.2.0)</td>
 <td>gitdocumentatie.logius.nl</td>
 <td>37.2.0</td>
@@ -5603,7 +5598,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 </tbody></table>
 </section><section id="organisatie-respec-variants-0"><div class="header-wrapper"><h4 id="x5-2-2-organisatie-respec-variants"><bdi class="secno">5.2.2 </bdi>organisatie ReSpec-variants</h4><a class="self-link" href="#organisatie-respec-variants-0" aria-label="Permalink for Section 5.2.2"></a></div>
 <section id="geonovum-0"><div class="header-wrapper"><h5 id="x5-2-2-1-geonovum"><bdi class="secno">5.2.2.1 </bdi>Geonovum</h5><a class="self-link" href="#geonovum-0" aria-label="Permalink for Section 5.2.2.1"></a></div>
-<div class="dashboard-table-filter"><label for="dashboard-table-filter-20">Filter tabel</label><input id="dashboard-table-filter-20" type="search" placeholder="Typ om rijen te filteren"><span aria-live="polite">99 / 99 rijen</span></div><table data-dashboard-filter-ready="true">
+<table>
 <thead>
 <tr>
 <th>repo_doc_path_as_link</th>
@@ -6512,7 +6507,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <p>Op dit dashboard zie je in een oogopslag alle openbare niet-gearchiveerde GitHub repositories van Geonovum en BROprogramma.</p>
 <p>De tabellen zijn opgesplitst, zodat beheer, publicatie en releases apart te scannen zijn.</p>
 <section id="repo-beheer"><div class="header-wrapper"><h3 id="x6-1-repo-beheer"><bdi class="secno">6.1 </bdi>Repo beheer</h3><a class="self-link" href="#repo-beheer" aria-label="Permalink for Section 6.1"></a></div>
-<div class="dashboard-table-filter"><label for="dashboard-table-filter-21">Filter tabel</label><input id="dashboard-table-filter-21" type="search" placeholder="Typ om rijen te filteren"><span aria-live="polite">207 / 207 rijen</span></div><table data-dashboard-filter-ready="true">
+<table>
 <thead>
 <tr>
 <th>Organisatie</th>
@@ -7972,12 +7967,12 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/Geonovum/geonovum-dashboard">geonovum-dashboard</a></td>
 <td></td>
 <td><span class="dashboard-badge dashboard-badge--success">actief</span></td>
-<td>2026-12-29</td>
-<td>1</td>
+<td>2026-12-30</td>
+<td>0</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
 <td>2</td>
 <td>0</td>
-<td><span class="dashboard-badge dashboard-badge--attention">2/3</span> mist CODEOWNERS</td>
+<td><span class="dashboard-badge dashboard-badge--warning">2/7</span> mist CONTRIBUTING, SECURITY, publiccode ...</td>
 </tr>
 <tr>
 <td>Geonovum</td>
@@ -8551,7 +8546,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td>2026-12-22</td>
 <td>8</td>
 <td><a href="https://github.com/zoot-inge">zoot-inge</a> (commit)</td>
-<td>12</td>
+<td>13</td>
 <td>13</td>
 <td><span class="dashboard-badge dashboard-badge--attention">2/3</span> mist CODEOWNERS</td>
 </tr>
@@ -9013,7 +9008,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 </tr>
 </tbody></table>
 </section><section id="publicatie-en-workflows"><div class="header-wrapper"><h3 id="x6-2-publicatie-en-workflows"><bdi class="secno">6.2 </bdi>Publicatie en workflows</h3><a class="self-link" href="#publicatie-en-workflows" aria-label="Permalink for Section 6.2"></a></div>
-<div class="dashboard-table-filter"><label for="dashboard-table-filter-22">Filter tabel</label><input id="dashboard-table-filter-22" type="search" placeholder="Typ om rijen te filteren"><span aria-live="polite">207 / 207 rijen</span></div><table data-dashboard-filter-ready="true">
+<table>
 <thead>
 <tr>
 <th>Organisatie</th>
@@ -9868,7 +9863,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 <td><a href="https://github.com/Geonovum/geonovum-dashboard">geonovum-dashboard</a></td>
 <td><a href="https://geonovum.github.io/geonovum-dashboard/">pages</a></td>
 <td>4</td>
-<td>2026-12-29</td>
+<td>2026-12-30</td>
 </tr>
 <tr>
 <td>Geonovum</td>
@@ -10474,7 +10469,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 </tr>
 </tbody></table>
 </section><section id="releases"><div class="header-wrapper"><h3 id="x6-3-releases"><bdi class="secno">6.3 </bdi>Releases</h3><a class="self-link" href="#releases" aria-label="Permalink for Section 6.3"></a></div>
-<div class="dashboard-table-filter"><label for="dashboard-table-filter-23">Filter tabel</label><input id="dashboard-table-filter-23" type="search" placeholder="Typ om rijen te filteren"><span aria-live="polite">82 / 82 rijen</span></div><table data-dashboard-filter-ready="true">
+<table>
 <thead>
 <tr>
 <th>Organisatie</th>
@@ -10977,7 +10972,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 </tr>
 </tbody></table>
 </section><section id="beschrijvingen"><div class="header-wrapper"><h3 id="x6-4-beschrijvingen"><bdi class="secno">6.4 </bdi>Beschrijvingen</h3><a class="self-link" href="#beschrijvingen" aria-label="Permalink for Section 6.4"></a></div>
-<div class="dashboard-table-filter"><label for="dashboard-table-filter-24">Filter tabel</label><input id="dashboard-table-filter-24" type="search" placeholder="Typ om rijen te filteren"><span aria-live="polite">207 / 207 rijen</span></div><table data-dashboard-filter-ready="true">
+<table>
 <thead>
 <tr>
 <th>Organisatie</th>
@@ -12023,7 +12018,7 @@ img.license{float:left;padding-right:5px;background:0 0}
 </tbody></table>
 </section></section>
   <section id="broken-links"><div class="header-wrapper"><h2 id="x7-broken-links"><bdi class="secno">7. </bdi>Broken links</h2><a class="self-link" href="#broken-links" aria-label="Permalink for Section 7."></a></div>
-<p>Laatst bijgewerkt: 2026-12-29 12:34 UTC.</p>
+<p>Laatst bijgewerkt: 2026-12-30 11:55 UTC.</p>
 <p>Controleert het dashboard en de GitHub Pages-startpagina's van repositories. Volledige sites worden niet gecrawld.</p>
 <div class="dashboard-kpis">
 <div><strong>0</strong><span>kapotte links</span></div>
