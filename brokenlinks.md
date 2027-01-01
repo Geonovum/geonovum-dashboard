@@ -1,6 +1,6 @@
 # Broken links
 
-Laatst bijgewerkt: 2026-12-31 12:21 UTC.
+Laatst bijgewerkt: 2027-01-01 12:51 UTC.
 
 Controleert het dashboard en de GitHub Pages-startpagina's van repositories. Volledige sites worden niet gecrawld.
 
